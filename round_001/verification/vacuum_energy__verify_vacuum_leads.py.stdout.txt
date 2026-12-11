@@ -1,0 +1,281 @@
+{
+  "problem": "PC-109",
+  "claim": "Exploratory mathematical checks only; no full solution and no confirmed novelty",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "spectral_filter": {
+    "random_mixtures": 10000,
+    "max_jensen_violation": 0.0,
+    "minimum_jensen_margin": 1.9965857855908098e-09,
+    "max_variance_identity_residual": 3.5778671692021646e-16,
+    "linear_program": {
+      "a": 1.0,
+      "b": 100.0,
+      "epsilon": 0.01,
+      "max_F_b": 0.5025125628140703,
+      "sharp_analytic_bound": 0.5025125628140703
+    },
+    "examples": [
+      {
+        "epsilon": "0.000001",
+        "delta": "0.01",
+        "required_squared_momentum_ratio": "98999901.0",
+        "required_momentum_ratio": "9949.86939612777027932677372581065978741113437",
+        "status": "illustrative inputs, not an observational cosmology bound"
+      },
+      {
+        "epsilon": "1.0e-55",
+        "delta": "0.01",
+        "required_squared_momentum_ratio": "9.9e+56",
+        "required_momentum_ratio": "31464265445104546409743605410.3981279542581557",
+        "status": "illustrative inputs, not an observational cosmology bound"
+      }
+    ]
+  },
+  "twist_threshold": {
+    "theta_root_radians": "1.54012710492949034600272221059416727923959855",
+    "twist_alpha": "0.245118841739338552471367922507336610765868389",
+    "Re_Li3_at_root": "-0.0844403113850314609911025448698771394800625507",
+    "potential_small_mass_coefficient": "0.0140733852308385768318504241449795232466770918",
+    "source_small_mass_coefficient": "0.0422201556925157304955512724349385697400312754",
+    "mass_threshold_rows": [
+      {
+        "x_mL": "0",
+        "C": "1.21708326819431014219322563269531921532373219e-68",
+        "S": "6.08541634097155071096612816347659607661866097e-68",
+        "S_div_x_squared": null
+      },
+      {
+        "x_mL": ".0001",
+        "C": "0.000000000140733850929324427274579460027759071497136416",
+        "S": "0.000000000422201555545984859964605059299569149360674252",
+        "S_div_x_squared": "0.0422201555545984859964605059299569149360674252"
+      },
+      {
+        "x_mL": ".01",
+        "C": "0.00000140720171336807864359546407518785429535989624",
+        "S": "0.00000422187765558868607399875490966635934812619056",
+        "S_div_x_squared": "0.0422187765558868607399875490966635934812619056"
+      },
+      {
+        "x_mL": ".1",
+        "C": "0.00013946221202830416430626023866215730106311571",
+        "S": "0.000420825957186579820483716265550893178591750584",
+        "S_div_x_squared": "0.0420825957186579820483716265550893178591750584"
+      },
+      {
+        "x_mL": "1",
+        "C": "0.00808015027580404328065759670407076639608643114",
+        "S": "0.0312742179223582658116615420795835842698668947",
+        "S_div_x_squared": "0.0312742179223582658116615420795835842698668947"
+      },
+      {
+        "x_mL": "10",
+        "C": "0.0000617092709809457373551404605990182470200641953",
+        "S": "0.000818825834361046040353413440254119896226995832",
+        "S_div_x_squared": "0.00000818825834361046040353413440254119896226995832"
+      }
+    ],
+    "paired_periodic_mass_splitting": [
+      {
+        "mass_split_mL": ".001",
+        "fraction_of_uncancelled_massless_source": "0.000000115924776409691654903114807851607127121776432"
+      },
+      {
+        "mass_split_mL": ".01",
+        "fraction_of_uncancelled_massless_source": "0.0000115919738615760775076842818471124566858004535"
+      },
+      {
+        "mass_split_mL": ".1",
+        "fraction_of_uncancelled_massless_source": "0.0011559914634780151347331929684735728151772831"
+      },
+      {
+        "mass_split_mL": "1",
+        "fraction_of_uncancelled_massless_source": "0.101750618505420253516568374296661131729664528"
+      }
+    ],
+    "exact_rational_certificate": {
+      "zeta3_upper": "337009247470517424938579/280346265322438720204800",
+      "zeta5_upper": "105378769732508011/101625502003200000",
+      "Li3_upper_at_any_massless_zero": "-38631/4000000"
+    }
+  },
+  "clock_identity": [
+    {
+      "N": 2,
+      "x": "0",
+      "sum_twists": "0.0648079846964606203957103429035646355035675575",
+      "unfolded_circle": "0.0648079846964606203957103429035646355035675575",
+      "abs_residual": "5.93472984109987421717077641847622322138810365e-67"
+    },
+    {
+      "N": 2,
+      "x": ".1",
+      "sum_twists": "0.0643171785525723278393057656032966835760560314",
+      "unfolded_circle": "0.0643171785525723278393057656032966835760560314",
+      "abs_residual": "1.33531421424747169886342469415715022481232332e-66"
+    },
+    {
+      "N": 2,
+      "x": "1",
+      "sum_twists": "0.0370357353014741745424534924541123245993544729",
+      "unfolded_circle": "0.0370357353014741745424534924541123245993544729",
+      "abs_residual": "2.96736492054993710858538820923811161069405182e-67"
+    },
+    {
+      "N": 3,
+      "x": "0",
+      "sum_twists": "0.0128015772239922213127329072402102983710750731",
+      "unfolded_circle": "0.0128015772239922213127329072402102983710750731",
+      "abs_residual": "3.52374584315305031644514849847025753769918654e-67"
+    },
+    {
+      "N": 3,
+      "x": ".1",
+      "sum_twists": "0.0125874437740802924706726223187186327718490556",
+      "unfolded_circle": "0.0125874437740802924706726223187186327718490556",
+      "abs_residual": "1.11276184520622641571952057846429185401026943e-67"
+    },
+    {
+      "N": 3,
+      "x": "1",
+      "sum_twists": "0.00432099263765812044887955074234984143474330982",
+      "unfolded_circle": "0.00432099263765812044887955074234984143474330982",
+      "abs_residual": "6.49111076370298742503053670770836914839323836e-67"
+    },
+    {
+      "N": 7,
+      "x": "0",
+      "sum_twists": "0.000431873284108025791891447516225337012935060774",
+      "unfolded_circle": "0.000431873284108025791891447516225337012935060774",
+      "abs_residual": "5.18651341289089593451770294618591031330099019e-66"
+    },
+    {
+      "N": 7,
+      "x": ".1",
+      "sum_twists": "0.000396347619406903331658524287809190970763670839",
+      "unfolded_circle": "0.000396347619406903331658524287809190970763670839",
+      "abs_residual": "5.07639635529236311212879205560871476524789061e-66"
+    },
+    {
+      "N": 7,
+      "x": "1",
+      "sum_twists": "0.00000924248889612303425619409217147699108034255501",
+      "unfolded_circle": "0.00000924248889612303425619409217147699108034255501",
+      "abs_residual": "5.98426440566105633382105130099737944242843709e-66"
+    },
+    {
+      "N": 16,
+      "x": "0",
+      "sum_twists": "0.0000158222618887843311512964704354405848397381732",
+      "unfolded_circle": "0.0000158222618887843311512964704354405848397381732",
+      "abs_residual": "8.24269643384596543800362059742904938577997628e-66"
+    },
+    {
+      "N": 16,
+      "x": ".1",
+      "sum_twists": "0.000010794194674717942592144653463745571731635947",
+      "unfolded_circle": "0.000010794194674717942592144653463745571731635947",
+      "abs_residual": "1.2000966253782469951342520267294718955015279e-65"
+    },
+    {
+      "N": 16,
+      "x": "1",
+      "sum_twists": "0.000000000175721736059802359360028772318039448118273793",
+      "unfolded_circle": "0.000000000175721736059802359360028772318039448118273793",
+      "abs_residual": "1.73789721116067649328024376012086677028122e-66"
+    }
+  ],
+  "symbolic": {
+    "winding_source_polynomial": "(x**3 + 6*x**2 + 15*x + 15)*exp(-x)/3",
+    "small_x_potential_kernel": "1 - x**2/6 + x**4/24 - x**5/45 + O(x**6)",
+    "lapse_Q_squared": "2*k*v/(2*a - 3)",
+    "a_1_Q_squared": "-2*k*v",
+    "Q_domain_observation": "For real flux and positive kappa^2, pure vacuum cancellation requires V <= 0. The August follow-up explicitly acknowledges this; it is not a new criticism."
+  },
+  "positive_candidate": {
+    "status": "dimensional candidate only: coefficient assumed one, not calculated",
+    "M4_reduced_GeV": "2435000000000000000.0",
+    "rho_GeV4": "1.0e-47",
+    "one_over_L_GeV": "0.0197469331156301025406135979797464032897264621",
+    "M5_GeV_using_M4_squared_equals_M5_cubed_L": "489214358817.583768942950699169435081115812734",
+    "balanced_free_dof": {
+      "graviton_bosonic": 5,
+      "vector_bosonic": 3,
+      "two_Dirac_fermions": 8
+    },
+    "missing": [
+      "nonlinear constraint and ghost analysis",
+      "symmetry protection of spectrum and speeds",
+      "two-loop coefficient and sign including all sectors",
+      "radion stabilization",
+      "observational cosmology",
+      "UV completion or controlled gravitational EFT matching"
+    ]
+  },
+  "radion_repair": {
+    "scope": "standard dynamical-radion completion only, not a proof about all projectable-lapse completions",
+    "Einstein_frame_potential": "B*L_ref^2*m^6*(a/x^9-C(x,0)/x^6), a=A*m^3/B, x=m*L",
+    "zero_energy_stationary_x": "4.46118588281519605251057524167633652677119005",
+    "a_at_zero_energy_stationary_point": "12.415690987436279121427501939751553021358874",
+    "peak_stationarity_function_x": "4.99186956939414534988491063949566302020253514",
+    "maximum_a_for_two_stationary_points": "12.7398025662503132142631576031577560518991296",
+    "positive_minimum_example": {
+      "x": "4.72652772610467070119774294058599977348686259",
+      "a": "12.6606638488195698145207444533804651195357877",
+      "reduced_V": "0.000000280428059615668273557991780501713286598589564"
+    },
+    "x_1_stable_minimum": {
+      "a": "0.615052034166884890196861857329117568157700364",
+      "reduced_V": "-0.263317699774603777366862802384574025654858171"
+    },
+    "interpretation": "Controlled gravitational a~(m/M5)^3 is parametrically small. Its small-x minimum is negative. The positive-minimum example needs an unsuppressed relative amplitude, or suppression of the one-loop coefficient by another mechanism. This one-threshold repair does not give a controlled positive vacuum."
+  },
+  "two_threshold_radion": {
+    "status": "constructive positive minimum of a conditional one-modulus EFT potential, not a complete PC-109 model",
+    "a": "1.0e-40",
+    "Jordan_frame_potential": "A/L^7+B/L^4*[2 C(r m L,0)-C(m L,0)]",
+    "Einstein_frame_normalization": "V_E/(B*L_ref^2*m^6)=a/x^9+[2 C(r*x,0)-C(x,0)]/x^6; a=A*m^3/B",
+    "positive_minimum": {
+      "r": "1.00649800458406713214808965898563177187581488",
+      "x_mL": "109.696609295072356045396048315991671724106292",
+      "reduced_V": "6.36012434948224313224561570459445137859652138e-60",
+      "second_derivative": "3.30355845209330198555074612718685728597642773e-59",
+      "fraction_of_positive_power_term": "0.146286564613378369928708823863059330712386674"
+    },
+    "zero_energy_stationary_endpoint": {
+      "r": "1.00650800458406713214808965898563177187581488",
+      "x": "109.517177517149670569914904289445315608648565"
+    },
+    "saddle_endpoint": {
+      "r": "1.00640582276889223020857457846627453450553897",
+      "x": "112.187021856721683821989505642131747043027095"
+    },
+    "nearby_positive_minima": [
+      {
+        "delta_r": "-1e-6",
+        "x": "109.714749196506183358195838057821038948167091",
+        "reduced_V": "6.93374933040626226199878014778617771065216311e-60",
+        "second_derivative": "3.23567183995359242777732415981514728495690214e-59"
+      },
+      {
+        "delta_r": "1e-6",
+        "x": "109.678507297304035370684977399597437368725988",
+        "reduced_V": "5.77571378839442951156325552093889813798548439e-60",
+        "second_derivative": "3.37261008197841564971509292487687194349471692e-59"
+      }
+    ],
+    "remaining_failure_modes": [
+      "gravitational 2-loop coefficient and its sign are assumed, not calculated",
+      "full nonlinear projectable-lapse/constraint spectrum is not established",
+      "mass protection, all-sector loop corrections and heavy-threshold matching unproved",
+      "no cosmological evolution or observational fit",
+      "the displayed small a is a theoretical input, not a measured value"
+    ],
+    "novelty": "competing exponential potentials and loop-suppressed vacuum energy have prior art; combination with the 2026 lapse proposal requires a separate novelty review"
+  }
+}

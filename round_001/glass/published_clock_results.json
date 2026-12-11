@@ -1,0 +1,295 @@
+{
+  "status": "Descriptive replication / diagnostic only; not a new physical resolution.",
+  "source": "Ghimenti et al. public Figure 3 means; DOI 10.1073/pnas.2520818123",
+  "probes_in_mean_diameter_units": {
+    "a": 0.15,
+    "b": 0.2,
+    "c": 0.3
+  },
+  "procedure": "Equal-weight decreasing PAVA, interpolation in log10(time), observable-specific baseline inversions at the same reported simulation time.",
+  "limitations": [
+    "No independent trajectories or standard errors: no significance level is assigned.",
+    "An exact common clock for all times is stronger than the authors' asymptotic slow-sector conjecture.",
+    "Finite rate, density, probe and time coverage cannot decide an asymptotic glass theory.",
+    "Top-hat collective overlaps are not automatically positive-weight autocorrelations; the resolvent theorem is not applied to these data."
+  ],
+  "pchip": [
+    {
+      "swap_probability": 5e-05,
+      "grid_points": 81,
+      "reference_probe_overlap_window": [
+        0.2,
+        0.6
+      ],
+      "median_max_to_min_clock_ratio": 1.084263860594225,
+      "p95_max_to_min_clock_ratio": 1.1702345325640833,
+      "max_to_min_clock_ratio": 1.189098152483436,
+      "rms_overlap_residual_using_probe_03_clock": 0.009658241865853859,
+      "max_abs_overlap_residual_using_probe_03_clock": 0.02064729117526079,
+      "median_acceleration_probe_03": 3.2475691538096534
+    },
+    {
+      "swap_probability": 0.0001,
+      "grid_points": 81,
+      "reference_probe_overlap_window": [
+        0.2,
+        0.6
+      ],
+      "median_max_to_min_clock_ratio": 1.087627959161884,
+      "p95_max_to_min_clock_ratio": 1.197423659828864,
+      "max_to_min_clock_ratio": 1.1990950629770332,
+      "rms_overlap_residual_using_probe_03_clock": 0.010972407542239894,
+      "max_abs_overlap_residual_using_probe_03_clock": 0.02076582072026162,
+      "median_acceleration_probe_03": 4.991951204161814
+    },
+    {
+      "swap_probability": 0.0005,
+      "grid_points": 81,
+      "reference_probe_overlap_window": [
+        0.2,
+        0.6
+      ],
+      "median_max_to_min_clock_ratio": 1.1180315719349412,
+      "p95_max_to_min_clock_ratio": 1.2745099580392403,
+      "max_to_min_clock_ratio": 1.280584116574856,
+      "rms_overlap_residual_using_probe_03_clock": 0.012810945674028022,
+      "max_abs_overlap_residual_using_probe_03_clock": 0.021800078186205746,
+      "median_acceleration_probe_03": 13.810107491541716
+    },
+    {
+      "swap_probability": 0.001,
+      "grid_points": 81,
+      "reference_probe_overlap_window": [
+        0.2,
+        0.6
+      ],
+      "median_max_to_min_clock_ratio": 1.127001673488722,
+      "p95_max_to_min_clock_ratio": 1.2630931254543152,
+      "max_to_min_clock_ratio": 1.2680092255894988,
+      "rms_overlap_residual_using_probe_03_clock": 0.014824840020973853,
+      "max_abs_overlap_residual_using_probe_03_clock": 0.02828133841597419,
+      "median_acceleration_probe_03": 23.094125607331012
+    },
+    {
+      "swap_probability": 0.01,
+      "grid_points": 81,
+      "reference_probe_overlap_window": [
+        0.2,
+        0.6
+      ],
+      "median_max_to_min_clock_ratio": 1.1538994000048663,
+      "p95_max_to_min_clock_ratio": 1.3917948416098123,
+      "max_to_min_clock_ratio": 1.3939855620823978,
+      "rms_overlap_residual_using_probe_03_clock": 0.019388718225037214,
+      "max_abs_overlap_residual_using_probe_03_clock": 0.03387143178000912,
+      "median_acceleration_probe_03": 133.04613959796848
+    },
+    {
+      "swap_probability": 0.1,
+      "grid_points": 81,
+      "reference_probe_overlap_window": [
+        0.2,
+        0.6
+      ],
+      "median_max_to_min_clock_ratio": 1.1913867913825138,
+      "p95_max_to_min_clock_ratio": 1.3804399144656312,
+      "max_to_min_clock_ratio": 1.3837671106105753,
+      "rms_overlap_residual_using_probe_03_clock": 0.02011831582949584,
+      "max_abs_overlap_residual_using_probe_03_clock": 0.036626199467570064,
+      "median_acceleration_probe_03": 608.1780822596647
+    }
+  ],
+  "linear_sensitivity": [
+    {
+      "swap_probability": 5e-05,
+      "grid_points": 81,
+      "reference_probe_overlap_window": [
+        0.2,
+        0.6
+      ],
+      "median_max_to_min_clock_ratio": 1.091941280102033,
+      "p95_max_to_min_clock_ratio": 1.1620362195884566,
+      "max_to_min_clock_ratio": 1.1807709796397168,
+      "rms_overlap_residual_using_probe_03_clock": 0.009586268928773005,
+      "max_abs_overlap_residual_using_probe_03_clock": 0.01971717467992304,
+      "median_acceleration_probe_03": 3.2578520632364882
+    },
+    {
+      "swap_probability": 0.0001,
+      "grid_points": 81,
+      "reference_probe_overlap_window": [
+        0.2,
+        0.6
+      ],
+      "median_max_to_min_clock_ratio": 1.095709252843784,
+      "p95_max_to_min_clock_ratio": 1.1972591574461224,
+      "max_to_min_clock_ratio": 1.203853386664721,
+      "rms_overlap_residual_using_probe_03_clock": 0.010920425646662462,
+      "max_abs_overlap_residual_using_probe_03_clock": 0.01979381975075689,
+      "median_acceleration_probe_03": 5.002314155976529
+    },
+    {
+      "swap_probability": 0.0005,
+      "grid_points": 81,
+      "reference_probe_overlap_window": [
+        0.2,
+        0.6
+      ],
+      "median_max_to_min_clock_ratio": 1.1341383999760444,
+      "p95_max_to_min_clock_ratio": 1.2553510677568904,
+      "max_to_min_clock_ratio": 1.2723623549725842,
+      "rms_overlap_residual_using_probe_03_clock": 0.012632959807466754,
+      "max_abs_overlap_residual_using_probe_03_clock": 0.0217080348073323,
+      "median_acceleration_probe_03": 13.879151570798232
+    },
+    {
+      "swap_probability": 0.001,
+      "grid_points": 81,
+      "reference_probe_overlap_window": [
+        0.2,
+        0.6
+      ],
+      "median_max_to_min_clock_ratio": 1.1286801629092447,
+      "p95_max_to_min_clock_ratio": 1.266328295917978,
+      "max_to_min_clock_ratio": 1.2717205312039372,
+      "rms_overlap_residual_using_probe_03_clock": 0.014760948686933617,
+      "max_abs_overlap_residual_using_probe_03_clock": 0.028017802789195995,
+      "median_acceleration_probe_03": 22.95094465097594
+    },
+    {
+      "swap_probability": 0.01,
+      "grid_points": 81,
+      "reference_probe_overlap_window": [
+        0.2,
+        0.6
+      ],
+      "median_max_to_min_clock_ratio": 1.1566755467719314,
+      "p95_max_to_min_clock_ratio": 1.3824610087550004,
+      "max_to_min_clock_ratio": 1.3944612934341434,
+      "rms_overlap_residual_using_probe_03_clock": 0.019216796771262975,
+      "max_abs_overlap_residual_using_probe_03_clock": 0.03365232220234021,
+      "median_acceleration_probe_03": 132.4176809276117
+    },
+    {
+      "swap_probability": 0.1,
+      "grid_points": 81,
+      "reference_probe_overlap_window": [
+        0.2,
+        0.6
+      ],
+      "median_max_to_min_clock_ratio": 1.193543925932581,
+      "p95_max_to_min_clock_ratio": 1.3723761025065957,
+      "max_to_min_clock_ratio": 1.3841747728360128,
+      "rms_overlap_residual_using_probe_03_clock": 0.020116879354748186,
+      "max_abs_overlap_residual_using_probe_03_clock": 0.036246986103753265,
+      "median_acceleration_probe_03": 604.5165089208405
+    }
+  ],
+  "regularization": {
+    "a:0.0": {
+      "largest_pava_correction": 0.0011494143032958481,
+      "min_overlap": 0.03929248026283883,
+      "max_overlap": 0.9999323873939238
+    },
+    "a:0.1": {
+      "largest_pava_correction": 0.0,
+      "min_overlap": 0.0013618082540734476,
+      "max_overlap": 0.9998985810908856
+    },
+    "a:0.01": {
+      "largest_pava_correction": 0.0,
+      "min_overlap": 0.027257436381269786,
+      "max_overlap": 0.9999323873939238
+    },
+    "a:0.001": {
+      "largest_pava_correction": 0.0,
+      "min_overlap": 0.012348856741460931,
+      "max_overlap": 0.9999323873939238
+    },
+    "a:0.0001": {
+      "largest_pava_correction": 0.0,
+      "min_overlap": 0.0030183171029410987,
+      "max_overlap": 0.9998309684848093
+    },
+    "a:0.0005": {
+      "largest_pava_correction": 0.0009465764850672288,
+      "min_overlap": -0.0004299258069466648,
+      "max_overlap": 0.9999323873939238
+    },
+    "a:5e-05": {
+      "largest_pava_correction": 0.0023157317581109504,
+      "min_overlap": 0.007818812134353474,
+      "max_overlap": 0.9998985810908856
+    },
+    "b:0.0": {
+      "largest_pava_correction": 0.0009998236695669682,
+      "min_overlap": 0.08409256531991072,
+      "max_overlap": 1.0
+    },
+    "b:0.1": {
+      "largest_pava_correction": 0.0,
+      "min_overlap": 0.002451791198008595,
+      "max_overlap": 1.0
+    },
+    "b:0.01": {
+      "largest_pava_correction": 0.0,
+      "min_overlap": 0.056235409285072466,
+      "max_overlap": 1.0
+    },
+    "b:0.001": {
+      "largest_pava_correction": 0.0,
+      "min_overlap": 0.026585465980665468,
+      "max_overlap": 1.0
+    },
+    "b:0.0001": {
+      "largest_pava_correction": 0.0,
+      "min_overlap": 0.006864806015408709,
+      "max_overlap": 1.0
+    },
+    "b:0.0005": {
+      "largest_pava_correction": 0.00012066837391328422,
+      "min_overlap": -0.0005476798106930451,
+      "max_overlap": 1.0
+    },
+    "b:5e-05": {
+      "largest_pava_correction": 0.0010343003478280322,
+      "min_overlap": 0.016311415858905824,
+      "max_overlap": 1.0
+    },
+    "c:0.0": {
+      "largest_pava_correction": 0.00026274045956120595,
+      "min_overlap": 0.19331172044395634,
+      "max_overlap": 1.0
+    },
+    "c:0.1": {
+      "largest_pava_correction": 0.0,
+      "min_overlap": 0.0041385895597919374,
+      "max_overlap": 1.0
+    },
+    "c:0.01": {
+      "largest_pava_correction": 0.0,
+      "min_overlap": 0.13622197201641387,
+      "max_overlap": 1.0
+    },
+    "c:0.001": {
+      "largest_pava_correction": 0.0,
+      "min_overlap": 0.06768424642227017,
+      "max_overlap": 1.0
+    },
+    "c:0.0001": {
+      "largest_pava_correction": 0.0,
+      "min_overlap": 0.01896465834932466,
+      "max_overlap": 1.0
+    },
+    "c:0.0005": {
+      "largest_pava_correction": 0.0005630152704885847,
+      "min_overlap": 0.0025621468024239038,
+      "max_overlap": 1.0
+    },
+    "c:5e-05": {
+      "largest_pava_correction": 0.0013324694734897502,
+      "min_overlap": 0.03885786457325465,
+      "max_overlap": 1.0
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "cycles_checked": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "total_ternary_patterns": 29504,
+  "five_cycle_cat_gain_vs_edge_sources": 1.118033988749895,
+  "five_cycle_worst_pair_vs_independent": 0.2917960675006306
+}

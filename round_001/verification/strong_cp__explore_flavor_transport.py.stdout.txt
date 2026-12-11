@@ -1,0 +1,12 @@
+A_leading_principal_minors ['3', '11', '48']
+det_Mu 10
+det_Md 1008
+Im_det_commutator 640120320
+threshold_det 399*I*epsilon + 1008
+threshold_phase_derivative 19/48
+words 1 count 2 nonreal 0
+words 2 count 4 nonreal 0
+words 3 count 8 nonreal 0
+words 4 count 16 nonreal 0
+words 5 count 32 nonreal 0
+words 6 count 64 nonreal 12

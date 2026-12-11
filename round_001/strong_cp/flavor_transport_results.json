@@ -1,0 +1,278 @@
+{
+  "description": "Illustrative exact matrices; no quark-mass or CKM fit",
+  "A": "Matrix([[3, I, 1], [-I, 4, 1], [1, 1, 5]])",
+  "Mu": "Matrix([[1, 0, 0], [0, 2, 0], [0, 0, 5]])",
+  "Md": "Matrix([[3, I, 1], [-3*I, 12, 3], [7, 7, 35]])",
+  "A_leading_principal_minors": [
+    "3",
+    "11",
+    "48"
+  ],
+  "det_Mu": "10",
+  "det_Md": "1008",
+  "Im_det_commutator": "640120320",
+  "threshold_det": "399*I*epsilon + 1008",
+  "threshold_phase_derivative": "19/48",
+  "trace_word_enumeration": [
+    {
+      "length": 1,
+      "words_tested": 2,
+      "nonreal_traces": []
+    },
+    {
+      "length": 2,
+      "words_tested": 4,
+      "nonreal_traces": []
+    },
+    {
+      "length": 3,
+      "words_tested": 8,
+      "nonreal_traces": []
+    },
+    {
+      "length": 4,
+      "words_tested": 16,
+      "nonreal_traces": []
+    },
+    {
+      "length": 5,
+      "words_tested": 32,
+      "nonreal_traces": []
+    },
+    {
+      "length": 6,
+      "words_tested": 64,
+      "nonreal_traces": [
+        [
+          "uududd",
+          "-320060160"
+        ],
+        [
+          "uuddud",
+          "320060160"
+        ],
+        [
+          "uduudd",
+          "320060160"
+        ],
+        [
+          "ududdu",
+          "-320060160"
+        ],
+        [
+          "udduud",
+          "-320060160"
+        ],
+        [
+          "uddudu",
+          "320060160"
+        ],
+        [
+          "duudud",
+          "-320060160"
+        ],
+        [
+          "duuddu",
+          "320060160"
+        ],
+        [
+          "duduud",
+          "320060160"
+        ],
+        [
+          "dudduu",
+          "-320060160"
+        ],
+        [
+          "dduudu",
+          "-320060160"
+        ],
+        [
+          "dduduu",
+          "320060160"
+        ]
+      ]
+    }
+  ],
+  "universal_word_reversal_enumeration": [
+    {
+      "alphabet_size": 2,
+      "length": 1,
+      "exceptions": []
+    },
+    {
+      "alphabet_size": 2,
+      "length": 2,
+      "exceptions": []
+    },
+    {
+      "alphabet_size": 2,
+      "length": 3,
+      "exceptions": []
+    },
+    {
+      "alphabet_size": 2,
+      "length": 4,
+      "exceptions": []
+    },
+    {
+      "alphabet_size": 2,
+      "length": 5,
+      "exceptions": []
+    },
+    {
+      "alphabet_size": 2,
+      "length": 6,
+      "exceptions": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "alphabet_size": 3,
+      "length": 1,
+      "exceptions": []
+    },
+    {
+      "alphabet_size": 3,
+      "length": 2,
+      "exceptions": []
+    },
+    {
+      "alphabet_size": 3,
+      "length": 3,
+      "exceptions": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ]
+    }
+  ],
+  "algebraic_mixed_space_cubic_trace_not_a_physical_invariant": "282",
+  "mixed_space_trace_after_left_rephasing": "-966",
+  "common_left_spurion_T": "Matrix([[3, 3*I, 7], [-3*I, 36, 21], [7, 21, 245]])",
+  "common_left_spurion_cubic_invariant": "8112",
+  "common_left_spurion_cubic_invariant_after_rephasing": "8112",
+  "interpretation": "Real quark determinants and nonzero weak-CP invariant coexist, but generic threshold correction leaks into theta. Numerical trace evaluation is an exact example. The separate cyclic-reversal enumeration proves trace reality for all binary Hermitian words of length at most five."
+}

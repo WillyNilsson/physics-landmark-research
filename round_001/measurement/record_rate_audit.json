@@ -1,0 +1,77 @@
+{
+  "status": "Exact finite-dimensional stress test; PC-308 remains unresolved.",
+  "covariance_trace": 1,
+  "cycle5": {
+    "pairs": 496,
+    "minimum_exact": "14/5 - 6*sqrt(5)/5",
+    "minimum_numeric": 0.11671842700025237,
+    "minimum_witness": [
+      [
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ]
+    ],
+    "rate_multiplicities": {
+      "2/5": 80,
+      "2/5 + 2*sqrt(5)/5": 40,
+      "4/5": 80,
+      "2/5 + 4*sqrt(5)/5": 20,
+      "4/5 + 2*sqrt(5)/5": 40,
+      "2/5 + 6*sqrt(5)/5": 10,
+      "2*sqrt(5)": 1,
+      "6/5 - 2*sqrt(5)/5": 40,
+      "6/5": 40,
+      "8/5 - 2*sqrt(5)/5": 40,
+      "2*sqrt(5)/5 + 6/5": 30,
+      "2 - 4*sqrt(5)/5": 20,
+      "2 - 2*sqrt(5)/5": 30,
+      "2*sqrt(5)/5 + 8/5": 10,
+      "14/5 - 6*sqrt(5)/5": 10,
+      "16/5 - 6*sqrt(5)/5": 5
+    }
+  },
+  "independent": {
+    "pairs": 496,
+    "minimum_exact": "2/5",
+    "minimum_numeric": 0.4,
+    "minimum_witness": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "rate_multiplicities": {
+      "2/5": 80,
+      "4/5": 160,
+      "6/5": 160,
+      "8/5": 80,
+      "2": 16
+    }
+  },
+  "cycle_to_independent_minimum_ratio_exact": "7 - 3*sqrt(5)",
+  "cycle_to_independent_minimum_ratio_numeric": 0.2917960675006309,
+  "universal_theorem": "At fixed trace(C)=c>0, min over all distinct binary records of Gamma_C <= 2c/n. Uniform independent C=(c/n)I attains this bound. This holds for any allowed graph because diagonal covariance is feasible.",
+  "nonuniform_energy_version": "For every nonzero transverse field h_i, max_C min_pair Gamma_C / epsilon(C) = 1/sum_i |h_i|. A constant diagonal covariance attains the bound.",
+  "proof": "Pairs differing at one site have rate 2*C_ii. Thus the minimum over all pairs is at most 2*min_i C_ii <= 2*trace(C)/n. For uniform diagonal C, every distinct pair differs at one or more sites, with rate 2*c*HammingDistance/n, so the minimum equals 2*c/n.",
+  "interpretation": "The C5 advantage concerns the specified opposite-cat coherence. It does not improve the worst-case distinction of arbitrary pointer records, and in this example makes that rate smaller."
+}

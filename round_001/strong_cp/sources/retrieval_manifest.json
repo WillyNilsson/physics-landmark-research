@@ -1,0 +1,20 @@
+[
+  {
+    "arxiv_version": "2001.07152v5",
+    "url": "https://arxiv.org/html/2001.07152v5",
+    "sha256": "eded148a6958dec7da7bbb949a0a73b9f8a31673f385fd09f55a620e65108f3a",
+    "bytes": 1591634
+  },
+  {
+    "arxiv_version": "2510.18951v1",
+    "url": "https://arxiv.org/html/2510.18951v1",
+    "sha256": "43afb8aaf1d26c2856e06f0d24ea2855801015132c8143f98fdb41398c27812e",
+    "bytes": 758528
+  },
+  {
+    "arxiv_version": "2609.00620v1",
+    "url": "https://arxiv.org/html/2609.00620v1",
+    "sha256": "e2e49719cff451416373de50c564932f70a47bab2531be98f12f76438a286888",
+    "bytes": 2283706
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "manifest_created_utc": "2026-12-11T12:24:50.561991+00:00",
+  "source_reads": "See PC109_Exploration.md for the portions actually read; retrieval alone is not represented as a full reading.",
+  "sources": [
+    {
+      "filename": "lapse_2026.html",
+      "url": "https://arxiv.org/html/2604.08659v1",
+      "bytes": 172128,
+      "sha256": "71bf279716f9bc176eda819e90573d978af65a29425935fcbb84621a6e0891c8",
+      "status": "retrieved for private analysis; source text not part of deliverable"
+    },
+    {
+      "filename": "lapse_bulk_2026.pdf",
+      "url": "https://arxiv.org/pdf/2608.12460",
+      "bytes": 508214,
+      "sha256": "f84100f78c788db20b4ced67c6a62ec9bece961d2dd16ac28bcc158505066fca",
+      "status": "retrieved for private analysis; source text not part of deliverable"
+    },
+    {
+      "filename": "degravitation_2007.pdf",
+      "url": "https://arxiv.org/pdf/hep-th/0703027",
+      "bytes": 458958,
+      "sha256": "391d533f5162008aa6e1513449e0a27a0138180a282810fdb1c590406309a696",
+      "status": "retrieved for private analysis; source text not part of deliverable"
+    },
+    {
+      "filename": "no_go_2017.pdf",
+      "url": "https://arxiv.org/pdf/1706.04778",
+      "bytes": 203593,
+      "sha256": "a65d1baeb59e451358a1764d60ddafdcc8ca3522caaa6011524b77c049aca760",
+      "status": "retrieved for private analysis; source text not part of deliverable"
+    },
+    {
+      "filename": "etude_2017.pdf",
+      "url": "https://arxiv.org/pdf/1705.08950",
+      "bytes": 244076,
+      "sha256": "6c8847ffdf0db6f6ef28a2b0e4be7e693e96b4f2a3b3b15c18aabc8338c5c70e",
+      "status": "retrieved for private analysis; source text not part of deliverable"
+    },
+    {
+      "filename": "framid_2021.pdf",
+      "url": "https://arxiv.org/pdf/2101.11620",
+      "bytes": 324180,
+      "sha256": "08912b50dd3046fd30ccf6ad2ac5188dd7366142b93cdb7ca6ec8ae12e086544",
+      "status": "retrieved for private analysis; source text not part of deliverable"
+    },
+    {
+      "filename": "weinberg_1989.pdf",
+      "url": "https://isidore.co/misc/Physics%20papers%20and%20books/Recent%20Papers/Dark%20Energy%20Reviews/1.%20Weinberg%20(1989).pdf",
+      "bytes": 4554664,
+      "sha256": "307cf3fc7b1e1eeba74c3db97b675843a4d86e2c909d87f2870d59404b245d3f",
+      "status": "retrieved for private analysis; source text not part of deliverable"
+    }
+  ]
+}

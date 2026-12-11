@@ -1,0 +1,66 @@
+{
+  "sector_independent_power_series_checks": [
+    {
+      "x": 2,
+      "K": 1,
+      "theta": "3.14159265359",
+      "truncated": "-0.12203025594420427878362596724365877",
+      "exact": "0.018315638888734180293718021273241242",
+      "relative_error": "7.6626262226246568214479205507452591",
+      "bound": "42.898082641637215038489163542049283",
+      "bound_holds": true
+    },
+    {
+      "x": 100,
+      "K": 60,
+      "theta": "1.0",
+      "truncated": "-0.00000000039996405637704154440381392609719271",
+      "exact": "1.085382486178694613357792599581867e-20",
+      "relative_error": "36850056222.67303692021856491835428",
+      "bound": "2581403898940.5830990906508652751864",
+      "bound_holds": true
+    },
+    {
+      "x": 100,
+      "K": 60,
+      "theta": "3.14159265359",
+      "truncated": "0.00000000066265741279567258808893836728567414",
+      "exact": "1.3838965267367375306486814569790847e-87",
+      "relative_error": "4.7883450821156063435321999041459481e+77",
+      "bound": "2.0245809766357640475044823851606482e+79",
+      "bound_holds": true
+    }
+  ],
+  "rational_negative_bracket_upper_bound": "-23/32",
+  "exact_flavor_checks": {
+    "positive_minors": [
+      "3",
+      "11",
+      "48"
+    ],
+    "det_up": "10",
+    "det_down": "1008",
+    "det_commutator": "640120320*I",
+    "finite_threshold_det": "399*I*e + 1008",
+    "cubic_imaginary_trace": "282"
+  },
+  "binary_nonreversal_word_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 12
+  },
+  "status": "Core mathematical claims pass. Clarify shared flavor representation for cubic invariant and real CP-even coefficients in trace-word interpretation.",
+  "cubic_flavor_representation_check": {
+    "left_rephasing": "diag(i,1,1); right-handed basis fixed",
+    "original_Im_Tr_AHuHd": 282,
+    "rephased_Im_Tr_AHuHd": -966,
+    "common_left_spurion": "T=Y_d A Y_d^dagger; Y_d=diag(1,3,7)",
+    "original_Im_Tr_THuHd": 8112,
+    "rephased_Im_Tr_THuHd": 8112,
+    "interpretation": "A Hu Hd is algebraically valid but not automatically a flavor invariant when A is the right-handed kinetic normalization matrix."
+  },
+  "resolution": "Root corrected source files; updated note, code assertions and JSON fields independently inspected. Both interpretation findings resolved."
+}

@@ -1,0 +1,134 @@
+{
+  "repository": "https://github.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization",
+  "commit": "20430a5bde665468c95e8aea38977a72a68d523a",
+  "paper": "https://doi.org/10.1073/pnas.2520818123",
+  "files": [
+    {
+      "path": "fig3/fig3a_ps0.00e+00.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3a_ps0.00e+00.txt",
+      "bytes": 3250,
+      "sha256": "1e82962a479ef100120cfbd4b25cdfd6a27b5c692f0d9f660ca9f6a901661bbf"
+    },
+    {
+      "path": "fig3/fig3a_ps1.00e-01.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3a_ps1.00e-01.txt",
+      "bytes": 2450,
+      "sha256": "f9d7d87298f087bae748ac845e9efbe319df24c3f5b73cdd431810c144bd91fe"
+    },
+    {
+      "path": "fig3/fig3a_ps1.00e-02.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3a_ps1.00e-02.txt",
+      "bytes": 2450,
+      "sha256": "551af63ea1ad5cf5ace17cc635a8ef8c4c6082b64643664d5f9fac4196fa61d5"
+    },
+    {
+      "path": "fig3/fig3a_ps1.00e-03.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3a_ps1.00e-03.txt",
+      "bytes": 2850,
+      "sha256": "291251984c8a92b8862b9b91b7cdc031a28f5f894a2e748a4c298294a398c6e7"
+    },
+    {
+      "path": "fig3/fig3a_ps1.00e-04.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3a_ps1.00e-04.txt",
+      "bytes": 3250,
+      "sha256": "831930f6b8c02da31e90c12c03d21ec9d5b2b9f09620c96737302e758c14437d"
+    },
+    {
+      "path": "fig3/fig3a_ps5.00e-04.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3a_ps5.00e-04.txt",
+      "bytes": 3252,
+      "sha256": "5bf2b9a808348977c028799dd0be5953e2a3261af8d56370ff765364cb21142a"
+    },
+    {
+      "path": "fig3/fig3a_ps5.00e-05.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3a_ps5.00e-05.txt",
+      "bytes": 3250,
+      "sha256": "d9df456fe4a76e137f7cc22f81d17d6c61b366d4854f699d0904f7bc8620c311"
+    },
+    {
+      "path": "fig3/fig3b_ps0.00e+00.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3b_ps0.00e+00.txt",
+      "bytes": 3250,
+      "sha256": "edf915b7af0cf6d62e6390d77797abeeb8495df015b190b31258a2ad5f29519a"
+    },
+    {
+      "path": "fig3/fig3b_ps1.00e-01.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3b_ps1.00e-01.txt",
+      "bytes": 2450,
+      "sha256": "98fdc2654407fb52dede13af0ce726a4f76b1f315e8da9a7471843088584be80"
+    },
+    {
+      "path": "fig3/fig3b_ps1.00e-02.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3b_ps1.00e-02.txt",
+      "bytes": 2450,
+      "sha256": "a1cf39d7776e8b2e534c404671facc815e0edcd53c07b8ae00b4ee22b3069fcc"
+    },
+    {
+      "path": "fig3/fig3b_ps1.00e-03.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3b_ps1.00e-03.txt",
+      "bytes": 2850,
+      "sha256": "d0d68168656ea8dbbe2355ce95c9b2327a6dd13d60e12780f4d5777f77bdbeb6"
+    },
+    {
+      "path": "fig3/fig3b_ps1.00e-04.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3b_ps1.00e-04.txt",
+      "bytes": 3250,
+      "sha256": "e144488c95489701fb6cbb065f59a03864d9314905022bd9f2a4370c82986036"
+    },
+    {
+      "path": "fig3/fig3b_ps5.00e-04.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3b_ps5.00e-04.txt",
+      "bytes": 3251,
+      "sha256": "98c6bf38c704dcd82d4e703f6f4bcd5d81b60d22e50cdee1dea585fb4e47827d"
+    },
+    {
+      "path": "fig3/fig3b_ps5.00e-05.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3b_ps5.00e-05.txt",
+      "bytes": 3250,
+      "sha256": "bd35e333b9b071174527c05a170c2a6cec6043080df947f89bda4db1bce81fcd"
+    },
+    {
+      "path": "fig3/fig3c_ps0.00e+00.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3c_ps0.00e+00.txt",
+      "bytes": 3250,
+      "sha256": "3e179ce65f6185aa12961cd0a5cc3af594b52fe699f61f210be5d55491c620bc"
+    },
+    {
+      "path": "fig3/fig3c_ps1.00e-01.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3c_ps1.00e-01.txt",
+      "bytes": 2450,
+      "sha256": "5bba991496f51f94d9e8ad8446ea1f2a9ac0fe3096f2ba27c08c76fad9091589"
+    },
+    {
+      "path": "fig3/fig3c_ps1.00e-02.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3c_ps1.00e-02.txt",
+      "bytes": 2450,
+      "sha256": "07a5da9a9873a6e2df72b763540de35fca00cf6701e1fb6caa5e89c13befe868"
+    },
+    {
+      "path": "fig3/fig3c_ps1.00e-03.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3c_ps1.00e-03.txt",
+      "bytes": 2850,
+      "sha256": "2ce38d3d322601b0821e9dde3d4a4d940e89cdb569aa53f4a67097601ebabf35"
+    },
+    {
+      "path": "fig3/fig3c_ps1.00e-04.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3c_ps1.00e-04.txt",
+      "bytes": 3250,
+      "sha256": "5adc36af9d2850169afa9999fac419e7317894cb48ea06164ebc7cbed14747f7"
+    },
+    {
+      "path": "fig3/fig3c_ps5.00e-04.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3c_ps5.00e-04.txt",
+      "bytes": 3250,
+      "sha256": "56ae0c1dd3922cd0521390cad8b706af09a3d47eea87fef4f0262729fe4eaea4"
+    },
+    {
+      "path": "fig3/fig3c_ps5.00e-05.txt",
+      "url": "https://raw.githubusercontent.com/FedericoGhimenti/CleverAlgorithmsTimeReparametrization/20430a5bde665468c95e8aea38977a72a68d523a/fig3/fig3c_ps5.00e-05.txt",
+      "bytes": 3250,
+      "sha256": "067908df5ddf49d12c27908252aeb8d0fea6bdcbcdf6499da32a158c730e4860"
+    }
+  ],
+  "interpretation": "Published mean overlap curves, not independent trajectories or uncertainty estimates."
+}

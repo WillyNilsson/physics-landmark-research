@@ -1,0 +1,144 @@
+{
+  "retrieved_utc": "2026-12-11T12:05:50.402089+00:00",
+  "source": "https://openrsi.foundation/openrsi-physics/data/commons_founding.json",
+  "catalogue_sha256": "2d692a1d84c2ae1e0c6127eb5cfc5fe662e91e6138283e2b4199bbe972960738",
+  "catalogue_count": 1950,
+  "landmark_count": 13,
+  "selected": [
+    2,
+    109,
+    141,
+    308,
+    911
+  ],
+  "landmarks": [
+    {
+      "id": "PC-000002",
+      "no": 2,
+      "title": "Strong CP problem",
+      "status": "disputed",
+      "tier": "landmark",
+      "verification": "expert",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "PC-000004",
+      "no": 4,
+      "title": "A consistent, testable quantum theory of gravity",
+      "status": "open",
+      "tier": "landmark",
+      "verification": "expert",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "PC-000005",
+      "no": 5,
+      "title": "Black hole information paradox",
+      "status": "partially_resolved",
+      "tier": "landmark",
+      "verification": "expert",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "PC-000100",
+      "no": 100,
+      "title": "Fundamental composition of dark matter",
+      "status": "open",
+      "tier": "landmark",
+      "verification": "expert",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "PC-000107",
+      "no": 107,
+      "title": "Physical origin of late-time cosmic acceleration",
+      "status": "open",
+      "tier": "landmark",
+      "verification": "expert",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "PC-000109",
+      "no": 109,
+      "title": "Cosmological constant problem",
+      "status": "open",
+      "tier": "landmark",
+      "verification": "expert",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "PC-000112",
+      "no": 112,
+      "title": "Origin of the cosmic baryon asymmetry",
+      "status": "open",
+      "tier": "landmark",
+      "verification": "expert",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "PC-000141",
+      "no": 141,
+      "title": "Yang\u2013Mills existence and mass gap",
+      "status": "partially_resolved",
+      "tier": "landmark",
+      "verification": "expert",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "PC-000308",
+      "no": 308,
+      "title": "The quantum measurement problem",
+      "status": "disputed",
+      "tier": "landmark",
+      "verification": "expert",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "PC-000435",
+      "no": 435,
+      "title": "Microscopic pairing mechanism of high-temperature cuprate superconductors",
+      "status": "partially_resolved",
+      "tier": "landmark",
+      "verification": "expert",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "PC-000713",
+      "no": 713,
+      "title": "Three-dimensional Navier\u2013Stokes existence, smoothness and breakdown",
+      "status": "solved",
+      "tier": "landmark",
+      "verification": "lean",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "PC-000911",
+      "no": 911,
+      "title": "Nature of the glass transition",
+      "status": "open",
+      "tier": "landmark",
+      "verification": "expert",
+      "checked": "2026-11-30"
+    },
+    {
+      "id": "PC-000964",
+      "no": 964,
+      "title": "Unforced 3D incompressible Navier\u2013Stokes smoothness on \u211d\u00b3",
+      "status": "disputed",
+      "tier": "landmark",
+      "verification": "lean",
+      "checked": "2026-12-05"
+    }
+  ],
+  "investigation_stages": {
+    "detailed_parallel_investigations": [
+      2,
+      109,
+      308,
+      911
+    ],
+    "second_pass_gap_audit": [
+      141
+    ]
+  }
+}

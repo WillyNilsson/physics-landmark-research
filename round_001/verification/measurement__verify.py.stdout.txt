@@ -1,0 +1,212 @@
+{
+  "status": "exploratory partial results; PC-308 NOT solved",
+  "covariance_frontier": {
+    "cycle5_optimum_exact": "sqrt(5)",
+    "covariance_eigenvalues": {
+      "0": 2,
+      "sqrt(5)/5": 1,
+      "1/2 - sqrt(5)/10": 2
+    },
+    "dual_eigenvalues": {
+      "0": 3,
+      "-5/2 + 5*sqrt(5)/2": 2
+    },
+    "primal_dual_product": "exact zero",
+    "numerical_cases": [
+      {
+        "case": "independent",
+        "gamma_dissipative": 2.0,
+        "energy_drift_operator_norm": 1.4000000000000001,
+        "h_gamma_over_energy_drift": 0.9999999999999999,
+        "drift_formula_residual": 0.0,
+        "coherence_formula_residual": 0.0
+      },
+      {
+        "case": "two_site_channel",
+        "gamma_dissipative": 4.0,
+        "energy_drift_operator_norm": 1.4000000000000001,
+        "h_gamma_over_energy_drift": 1.9999999999999998,
+        "drift_formula_residual": 0.0,
+        "coherence_formula_residual": 0.0
+      },
+      {
+        "case": "cycle5_covariance",
+        "gamma_dissipative": 4.47213595499958,
+        "energy_drift_operator_norm": 1.4000000000000001,
+        "h_gamma_over_energy_drift": 2.2360679774997894,
+        "drift_formula_residual": 0.0,
+        "coherence_formula_residual": 8.881784197001252e-16
+      },
+      {
+        "case": "global",
+        "gamma_dissipative": 10.000000000000002,
+        "energy_drift_operator_norm": 1.4000000000000001,
+        "h_gamma_over_energy_drift": 5.0,
+        "drift_formula_residual": 0.0,
+        "coherence_formula_residual": 1.7763568394002505e-15
+      }
+    ],
+    "nonuniform_hamiltonian_stress_checks": [
+      {
+        "trial": 0,
+        "transverse_fields": [
+          -0.7219656996968735,
+          1.2202161374668636,
+          0.9033352360484919,
+          -1.4428431706492464,
+          1.4195371707171514
+        ],
+        "formula_residual": 0.0,
+        "gamma_over_energy_drift": 2.0741652140779583,
+        "weighted_theta_primal_objective": 2.0741652140779587,
+        "claim": "A feasible weighted point; optimality is not asserted."
+      },
+      {
+        "trial": 1,
+        "transverse_fields": [
+          -1.6394370468762094,
+          -1.3443328953164893,
+          1.0266394442257047,
+          -0.8123925454174061,
+          1.7494847912254017
+        ],
+        "formula_residual": 0.0,
+        "gamma_over_energy_drift": 1.8270666767045871,
+        "weighted_theta_primal_objective": 1.8270666767045873,
+        "claim": "A feasible weighted point; optimality is not asserted."
+      },
+      {
+        "trial": 2,
+        "transverse_fields": [
+          0.7793751971949534,
+          -1.2262746881209876,
+          1.6357263123549284,
+          -0.6514459007997067,
+          -0.3636624263028296
+        ],
+        "formula_residual": 0.0,
+        "gamma_over_energy_drift": 3.038123280211538,
+        "weighted_theta_primal_objective": 3.0381232802115394,
+        "claim": "A feasible weighted point; optimality is not asserted."
+      },
+      {
+        "trial": 3,
+        "transverse_fields": [
+          -1.145078415792845,
+          1.2059670864440022,
+          1.095594623394928,
+          -0.5197920644894968,
+          0.7737855445891
+        ],
+        "formula_residual": 0.0,
+        "gamma_over_energy_drift": 2.5717584322681057,
+        "weighted_theta_primal_objective": 2.571758432268106,
+        "claim": "A feasible weighted point; optimality is not asserted."
+      },
+      {
+        "trial": 4,
+        "transverse_fields": [
+          -0.6376852105233081,
+          1.7194458537613195,
+          1.4174534240148844,
+          -0.6201983344637276,
+          -0.6135223482887794
+        ],
+        "formula_residual": 0.0,
+        "gamma_over_energy_drift": 2.673619345248719,
+        "weighted_theta_primal_objective": 2.673619345248719,
+        "claim": "A feasible weighted point; optimality is not asserted."
+      }
+    ]
+  },
+  "finite_reservoir": {
+    "exact_uniform_checks": [
+      {
+        "M": 1,
+        "commutator": "exact zero",
+        "abort_probability": "1/2",
+        "conditional_plus_fidelity": "1/2",
+        "uniform_effects": "E+- = M/(M+1) * (I +- X_energy_basis)/2; E0=I/(M+1). X_energy_basis is the desired physical pointer axis, denoted Z_S in REPORT.md."
+      },
+      {
+        "M": 2,
+        "commutator": "exact zero",
+        "abort_probability": "1/3",
+        "conditional_plus_fidelity": "3/4",
+        "uniform_effects": "E+- = M/(M+1) * (I +- X_energy_basis)/2; E0=I/(M+1). X_energy_basis is the desired physical pointer axis, denoted Z_S in REPORT.md."
+      },
+      {
+        "M": 3,
+        "commutator": "exact zero",
+        "abort_probability": "1/4",
+        "conditional_plus_fidelity": "5/6",
+        "uniform_effects": "E+- = M/(M+1) * (I +- X_energy_basis)/2; E0=I/(M+1). X_energy_basis is the desired physical pointer axis, denoted Z_S in REPORT.md."
+      },
+      {
+        "M": 5,
+        "commutator": "exact zero",
+        "abort_probability": "1/6",
+        "conditional_plus_fidelity": "9/10",
+        "uniform_effects": "E+- = M/(M+1) * (I +- X_energy_basis)/2; E0=I/(M+1). X_energy_basis is the desired physical pointer axis, denoted Z_S in REPORT.md."
+      }
+    ],
+    "sine_battery_checks": [
+      {
+        "M": 1,
+        "sine_visibility": 0.5,
+        "eigenstate_error_probability": 0.25,
+        "effect_formula_residual": 0.0,
+        "max_ensemble_energy_change": 5.572189060309e-17
+      },
+      {
+        "M": 2,
+        "sine_visibility": 0.7071067811865477,
+        "eigenstate_error_probability": 0.14644660940672616,
+        "effect_formula_residual": 1.5700924586837752e-16,
+        "max_ensemble_energy_change": 1.1149988972869644e-16
+      },
+      {
+        "M": 3,
+        "sine_visibility": 0.8090169943749476,
+        "eigenstate_error_probability": 0.09549150281252622,
+        "effect_formula_residual": 0.0,
+        "max_ensemble_energy_change": 2.3593210541347315e-16
+      },
+      {
+        "M": 7,
+        "sine_visibility": 0.9396926207859085,
+        "eigenstate_error_probability": 0.03015368960704573,
+        "effect_formula_residual": 0.0,
+        "max_ensemble_energy_change": 2.221166433550285e-16
+      },
+      {
+        "M": 15,
+        "sine_visibility": 0.9829730996839018,
+        "eigenstate_error_probability": 0.008513450158049107,
+        "effect_formula_residual": 2.220446049250313e-16,
+        "max_ensemble_energy_change": 6.112577404018103e-16
+      },
+      {
+        "M": 31,
+        "sine_visibility": 0.9954719225730847,
+        "eigenstate_error_probability": 0.00226403871345765,
+        "effect_formula_residual": 7.850462293418876e-17,
+        "max_ensemble_energy_change": 5.554280971841227e-16
+      }
+    ],
+    "scope": "Conservation is [H_total,K]=0 and ensemble conservation of every energy moment, not a proof of trajectory-wise expectation conservation or of physical collapse."
+  },
+  "unraveling_witness": {
+    "p0": 0.3,
+    "gamma": 1.0,
+    "t": 2.0,
+    "both_ensemble_coherence": 0.008393280160910123,
+    "random_phase_every_trajectory_p": 0.3,
+    "collapse_diffusion_limit_p_values": [
+      0,
+      1
+    ],
+    "collapse_diffusion_limit_probability_p_equals_1": 0.3,
+    "epistemic_status": "Analytic standard unraveling counterexample, not an experiment or a new Born-rule derivation."
+  }
+}

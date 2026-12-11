@@ -1,0 +1,92 @@
+{
+  "exact_two_site": {
+    "tau(c,epsilon)": "-(2*c*e - 4*e - 1)/(c + 2*e)",
+    "derivative": "-2*(c - 1)**2/(c + 2*e)**2",
+    "exchange_generator_on_total_excitation": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "stationarity": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "max_spectral_relative_error": 6.699246533187893e-12,
+  "n8_c01_exchange": {
+    "tau_zero": 898.3468348743636,
+    "mean_generalized_rate": 322.6706726701475,
+    "rate_heterogeneity_cv_squared": 2.9178507601838626,
+    "max_spectral_relative_error": 6.699246533187893e-12,
+    "minimum_normalized_curvature_margin": 0.10825166510412246,
+    "instantaneous_generator_action_norm": 9.687326605902168e-16,
+    "rows": [
+      {
+        "epsilon": 0.0,
+        "tau": 898.3468348683508,
+        "speedup": 1.000000000006693,
+        "jensen_floor": 898.3468348743636,
+        "relative_spectral_error": 6.693164518289531e-12
+      },
+      {
+        "epsilon": 1e-06,
+        "tau": 898.0573296449518,
+        "speedup": 1.0003223683164262,
+        "jensen_floor": 898.0570581992982,
+        "relative_spectral_error": 6.699246533187893e-12
+      },
+      {
+        "epsilon": 1e-05,
+        "tau": 895.4833615318829,
+        "speedup": 1.0031976845863246,
+        "jensen_floor": 895.4574562767204,
+        "relative_spectral_error": 6.694127257854072e-12
+      },
+      {
+        "epsilon": 0.0001,
+        "tau": 872.0706394592005,
+        "speedup": 1.0301308107694782,
+        "jensen_floor": 870.2659063344795,
+        "relative_spectral_error": 6.39071642435429e-12
+      },
+      {
+        "epsilon": 0.001,
+        "tau": 721.38366391865,
+        "speedup": 1.2453107546051523,
+        "jensen_floor": 679.1916184705462,
+        "relative_spectral_error": 5.099476019477611e-12
+      },
+      {
+        "epsilon": 0.01,
+        "tau": 336.508706324098,
+        "speedup": 2.6696094870399834,
+        "jensen_floor": 212.54061210332284,
+        "relative_spectral_error": 2.160500794085014e-12
+      },
+      {
+        "epsilon": 0.1,
+        "tau": 75.3658408530787,
+        "speedup": 11.919814397422279,
+        "jensen_floor": 27.004088688187437,
+        "relative_spectral_error": 3.9540675192455264e-13
+      },
+      {
+        "epsilon": 1.0,
+        "tau": 14.682969247552446,
+        "speedup": 61.182913328250145,
+        "jensen_floor": 2.7754965485855685,
+        "relative_spectral_error": 4.7061517250121807e-14
+      },
+      {
+        "epsilon": 10.0,
+        "tau": 6.675138312638214,
+        "speedup": 134.5810068344951,
+        "jensen_floor": 0.2783235624980157,
+        "relative_spectral_error": 6.735379777838785e-13
+      }
+    ]
+  }
+}

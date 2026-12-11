@@ -1,0 +1,7 @@
+PASS: 73 (N,W) cases; 730 random pure-state trace-distance checks; exact W=1 agreement to numerical tolerance.
+{'N': 8, 'W': 2, 'lower': 0.09549150281252627, 'sine_window_error': 0.10398024750267665, 'upper': 0.12061475842818314, 'scaled_error': 1.6636839600428264, 'kkt_residual': 1.1102230246251565e-16}
+{'N': 16, 'W': 2, 'lower': 0.030153689607045786, 'sine_window_error': 0.03177777439795004, 'upper': 0.03405380063219643, 'scaled_error': 2.0337775614688027, 'kkt_residual': 0.0}
+{'N': 32, 'W': 2, 'lower': 0.008513450158049107, 'sine_window_error': 0.008761843751415088, 'upper': 0.009056154853830822, 'scaled_error': 2.2430320003622626, 'kkt_residual': 1.1102230246251565e-16}
+{'N': 64, 'W': 2, 'lower': 0.0022640387134577056, 'sine_window_error': 0.0022982721390036875, 'upper': 0.0023355463353467165, 'scaled_error': 2.353430670339776, 'kkt_residual': 2.220446049250313e-16}
+{'N': 128, 'W': 2, 'lower': 0.0005838865838366791, 'sine_window_error': 0.0005883756944750074, 'upper': 0.0005930603097212828, 'scaled_error': 2.40998684456963, 'kkt_residual': 3.3306690738754696e-16}
+{'N': 256, 'W': 2, 'lower': 0.0001482650774303207, 'sine_window_error': 0.0001488396734784514, 'upper': 0.0001494266605348571, 'scaled_error': 2.4385892102709477, 'kkt_residual': 3.3306690738754696e-16}

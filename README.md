@@ -79,9 +79,13 @@ testing commit `949b0a7d4ce20b7e390b6ddfde0f0a01481126b5`.
 The [retrieved CI record](ci/round_002_github_actions.json) preserves all eighteen
 exit codes and script hashes from the actual job log.
 
-The next combined workflow also runs all six round-003 calculations and preserves
-their generated result files in addition to stdout and script hashes. Its actual
-outcome is recorded after the run completes.
+All twenty-four calculations then passed together in
+[run 48800528888](https://github.com/WillyNilsson/physics-landmark-research/actions/runs/48800528888),
+testing research commit `a21c34854fff162a034524bc6dcf5e8d0f3104a4`.
+The [round-003 CI record](ci/round_003_github_actions.json) contains the actual
+three runner summaries, all exit codes and script hashes retrieved from the job
+log. The six new script hashes match the published local run. Generated result
+files are preserved by the workflow along with stdout.
 
 ## Evidence and publication status
 

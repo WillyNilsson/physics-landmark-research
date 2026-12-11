@@ -1,0 +1,10 @@
+PASS: 80 sizes, exact canonical coefficient identity, all matched derivatives, TV bound, all-charge positivity and exact compressed local-chain enumeration.
+PASS: 8 high-precision real-density benchmarks (analytic bounds proved separately).
+r= 1: pressure gap 0.0079818847968217141, density gap 0.00999999999982320711, log10 TV bound -21.975
+r= 2: pressure gap 0.00802520649561555032, density gap 0.01, log10 TV bound -43.649
+r= 4: pressure gap 0.00804686734500804861, density gap 0.01, log10 TV bound -86.998
+r= 8: pressure gap 0.00805769776970429776, density gap 0.01, log10 TV bound -173.694
+r=16: pressure gap 0.00806311298205242233, density gap 0.01, log10 TV bound -347.088
+r=32: pressure gap 0.00806582058822648462, density gap 0.01, log10 TV bound -693.874
+r=64: pressure gap 0.00806717439131351576, density gap 0.01, log10 TV bound -1387.447
+r=80: pressure gap 0.00806744515193092199, density gap 0.01, log10 TV bound -1734.234

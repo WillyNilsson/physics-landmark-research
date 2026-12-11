@@ -130,10 +130,14 @@ The [round-004 CI record](ci/round_004_github_actions.json) contains all four
 runner summaries from the actual completed job log. Every new script, stdout
 and generated-result hash matches the published local run.
 
-The five round-005 calculations pass locally. Actual combined GitHub Actions
-verification will be recorded after the research commit is published. Historical
-scripts reproduce their stated calculations; a passing run does not reinstate a
-physical interpretation explicitly corrected in a later round.
+All thirty-four calculations passed together in
+[run 48816758319](https://github.com/WillyNilsson/physics-landmark-research/actions/runs/48816758319),
+testing research commit `357a049fa345e2fd96cacd054db2fa900e805b6a`.
+The [round-005 CI record](ci/round_005_github_actions.json) contains all five
+runner summaries extracted from the actual completed job log. Every new script,
+stdout and generated-result hash matches the published local run. Historical
+scripts reproduce their stated calculations; a passing run does not reinstate
+a physical interpretation explicitly corrected in a later round.
 
 ## Evidence and publication status
 

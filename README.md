@@ -101,6 +101,13 @@ three runner summaries, all exit codes and script hashes retrieved from the job
 log. The six new script hashes match the published local run. Generated result
 files are preserved by the workflow along with stdout.
 
+All twenty-nine calculations passed together in
+[run 48807659681](https://github.com/WillyNilsson/physics-landmark-research/actions/runs/48807659681),
+testing research commit `826115fae11919a8572abe2dab7ec586791589d2`.
+The [round-004 CI record](ci/round_004_github_actions.json) contains all four
+runner summaries from the actual completed job log. Every new script, stdout
+and generated-result hash matches the published local run.
+
 ## Evidence and publication status
 
 Analytic proofs, exact algebra, finite numerical tests and interval certificates

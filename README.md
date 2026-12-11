@@ -162,6 +162,16 @@ stdout and generated-result hash matches the published local run. Historical
 scripts reproduce their stated calculations; a passing run does not reinstate
 a physical interpretation explicitly corrected in a later round.
 
+All forty-four calculations passed together in
+[run 48829453838](https://github.com/WillyNilsson/physics-landmark-research/actions/runs/48829453838),
+testing research commit `f565a577ee52e827703049d843872acf8145d0e2`.
+The [round-006 CI record](ci/round_006_github_actions.json) contains all six
+runner summaries extracted from the completed job log. All ten new script
+hashes and all eleven generated-result hashes match the published local run.
+Nine stdout hashes also match; the spectrum program emits wall-clock timing
+lines, so its raw stdout is not expected to be byte-stable across hosts.
+All scientific result files match exactly.
+
 ## Evidence and publication status
 
 Analytic proofs, exact algebra, finite numerical tests and interval certificates

@@ -1,0 +1,8 @@
+PASS 9 exact and numerical checks
+Proper-time Gaussian insertion evaluated with positive total covariance.
+Lambda L=3: bare mean=1.85602902656851, bare compact-minus-uncompact=0.146099397593885
+Lambda L=5: bare mean=5.16422200929396, bare compact-minus-uncompact=0.0100334305621355
+Lambda L=8: bare mean=16.4301373017413, bare compact-minus-uncompact=2.32838595888629e-6
+Lambda L=10: bare mean=28.6698746242486, bare compact-minus-uncompact=2.97772715698289e-8
+Lambda L=20: bare mean=162.094739456516, bare compact-minus-uncompact=5.05456602597575e-12
+These bare differences do not determine the matched renormalized source.

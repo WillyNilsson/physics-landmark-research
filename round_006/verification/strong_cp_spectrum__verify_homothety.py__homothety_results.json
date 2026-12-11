@@ -1,0 +1,107 @@
+{
+  "symbolic": {
+    "singlet_potential_homothety_exact": true,
+    "all_eight_real_singlet_hessian_entries_exact": true,
+    "all_polynomial_coefficients_scale_delta_power_degree_minus_two": true,
+    "full_six_by_six_colored_matrix_unchanged": true,
+    "exotic_E_mass_unchanged": true,
+    "tree_higgs_quartic_unchanged": true
+  },
+  "points": [
+    {
+      "delta": 1.0,
+      "f_vev_GeV": 10000.0,
+      "w_vev_GeV": 100000.0,
+      "u_vev_GeV": 22167.269040196352,
+      "singlet_quartics": 0.5,
+      "eta_and_F_Yukawas": 1.0,
+      "lambda_D": 0.03924872663034547,
+      "lambda_E": 1.0,
+      "g_A_and_T": 0.1,
+      "kinetic_matrix": [
+        [
+          1.0,
+          0.02,
+          -0.005
+        ],
+        [
+          0.02,
+          1.0,
+          0.01
+        ],
+        [
+          -0.005,
+          0.01,
+          1.0
+        ]
+      ],
+      "tree_vector_roots_GeV": [
+        0.0,
+        79.95,
+        79.95,
+        91.39318012735518,
+        634.9338209091354,
+        63784.753444376416
+      ],
+      "tree_physical_scalar_roots_GeV": [
+        125.0,
+        14142.13562373095,
+        31349.252517418903,
+        31732.031640616056,
+        44319.71672196017,
+        44334.538080392704,
+        141511.34292037215
+      ],
+      "epsilon_mixing_yF_f_over_MF": 0.1
+    },
+    {
+      "delta": 0.1,
+      "f_vev_GeV": 100000.0,
+      "w_vev_GeV": 1000000.0,
+      "u_vev_GeV": 221672.6904019635,
+      "singlet_quartics": 0.005,
+      "eta_and_F_Yukawas": 0.1,
+      "lambda_D": 0.003924872663034547,
+      "lambda_E": 0.1,
+      "g_A_and_T": 0.01,
+      "kinetic_matrix": [
+        [
+          1.0,
+          0.002,
+          -0.0005
+        ],
+        [
+          0.002,
+          1.0,
+          0.01
+        ],
+        [
+          -0.0005,
+          0.01,
+          1.0
+        ]
+      ],
+      "tree_vector_roots_GeV": [
+        0.0,
+        79.95,
+        79.95,
+        91.39322089048814,
+        634.8765324644066,
+        63776.994739569294
+      ],
+      "tree_physical_scalar_roots_GeV": [
+        125.0,
+        14142.13562373095,
+        31349.252517418903,
+        31732.031640616056,
+        44319.71672196017,
+        44334.538080392704,
+        141511.34292037215
+      ],
+      "epsilon_mixing_yF_f_over_MF": 0.1
+    }
+  ],
+  "scope": "Exact tree deformation and two vector quadratic forms; no complete loop-angle bound",
+  "not_suppressed": "Pure SM-boson diagrams using the fixed full colored mass mixing",
+  "quality_scaling": "Fixed dimension-five two-scalar mass operators grow as delta^-2"
+}

@@ -1,0 +1,2013 @@
+{
+  "QH:d": {
+    "required_scalar_charge": [
+      0,
+      0
+    ],
+    "kind": "yukawa",
+    "operators": [
+      {
+        "monomial": "(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "(HdagH)^2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*chic",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*chic*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1*eta1c",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1*eta1c*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1*eta2c",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "eta1*eta2c*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "eta1c*eta2*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta2*eta2c*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*eta1c*eta1c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          -2,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*eta1c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "monomial": "chi*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          -2
+        ]
+      },
+      {
+        "monomial": "chic*eta1*eta1",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          2,
+          0
+        ]
+      },
+      {
+        "monomial": "chic*eta1*eta2",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          1,
+          1
+        ]
+      },
+      {
+        "monomial": "chic*eta2*eta2",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          2
+        ]
+      },
+      {
+        "monomial": "X*X*Xc*Xc",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc*chi*chic",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc*eta1*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc*eta1*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "X*Xc*eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "X*Xc*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*chi*chic*chic",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*chic*eta1*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*chic*eta1*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "chi*chic*eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "chi*chic*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1*eta1*eta1c*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1*eta1*eta1c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "eta1*eta1*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          2,
+          -2
+        ]
+      },
+      {
+        "monomial": "eta1*eta1c*eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "eta1*eta1c*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1*eta2*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "eta1c*eta1c*eta2*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -2,
+          2
+        ]
+      },
+      {
+        "monomial": "eta1c*eta2*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "eta2*eta2*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "QH:D": {
+    "required_scalar_charge": [
+      0,
+      -1
+    ],
+    "kind": "yukawa",
+    "operators": [
+      {
+        "monomial": "X*X*eta1c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          -1,
+          0
+        ]
+      },
+      {
+        "monomial": "X*X*eta2c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          -1
+        ]
+      },
+      {
+        "monomial": "X*X*chic*eta1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          0
+        ]
+      },
+      {
+        "monomial": "X*X*chic*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "QH:F": {
+    "required_scalar_charge": [
+      1,
+      0
+    ],
+    "kind": "yukawa",
+    "operators": [
+      {
+        "monomial": "X",
+        "scalar_degree_including_Higgs_pairs": 1,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*X*Xc",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*chi*chic",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*eta1*eta1c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*eta1*eta2c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "X*eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "X*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*chi*eta1c*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -2,
+          0
+        ]
+      },
+      {
+        "monomial": "X*chi*eta1c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "monomial": "X*chi*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          -2
+        ]
+      },
+      {
+        "monomial": "X*chic*eta1*eta1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          2,
+          0
+        ]
+      },
+      {
+        "monomial": "X*chic*eta1*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          1
+        ]
+      },
+      {
+        "monomial": "X*chic*eta2*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "D:d": {
+    "required_scalar_charge": [
+      1,
+      1
+    ],
+    "kind": "mass",
+    "operators": [
+      {
+        "monomial": "Xc*eta1",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          1,
+          0
+        ]
+      },
+      {
+        "monomial": "Xc*eta1*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          0
+        ]
+      },
+      {
+        "monomial": "Xc*eta2",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          0,
+          1
+        ]
+      },
+      {
+        "monomial": "Xc*eta2*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          1
+        ]
+      },
+      {
+        "monomial": "Xc*chi*eta1c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          -1,
+          0
+        ]
+      },
+      {
+        "monomial": "Xc*chi*eta2c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          -1
+        ]
+      },
+      {
+        "monomial": "X*Xc*Xc*eta1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc*Xc*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          1
+        ]
+      },
+      {
+        "monomial": "Xc*chi*chic*eta1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          0
+        ]
+      },
+      {
+        "monomial": "Xc*chi*chic*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          1
+        ]
+      },
+      {
+        "monomial": "Xc*eta1*eta1*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          0
+        ]
+      },
+      {
+        "monomial": "Xc*eta1*eta1*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          2,
+          -1
+        ]
+      },
+      {
+        "monomial": "Xc*eta1*eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          1
+        ]
+      },
+      {
+        "monomial": "Xc*eta1*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          0
+        ]
+      },
+      {
+        "monomial": "Xc*eta1c*eta2*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          2
+        ]
+      },
+      {
+        "monomial": "Xc*eta2*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "D:D": {
+    "required_scalar_charge": [
+      1,
+      0
+    ],
+    "kind": "mass",
+    "operators": [
+      {
+        "monomial": "X*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*X*Xc",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*chi*chic",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*eta1*eta1c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*eta1*eta2c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "X*eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "X*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*chi*eta1c*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -2,
+          0
+        ]
+      },
+      {
+        "monomial": "X*chi*eta1c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "monomial": "X*chi*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          -2
+        ]
+      },
+      {
+        "monomial": "X*chic*eta1*eta1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          2,
+          0
+        ]
+      },
+      {
+        "monomial": "X*chic*eta1*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          1
+        ]
+      },
+      {
+        "monomial": "X*chic*eta2*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "D:F": {
+    "required_scalar_charge": [
+      2,
+      1
+    ],
+    "kind": "mass",
+    "operators": [
+      {
+        "monomial": "eta1*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          1,
+          0
+        ]
+      },
+      {
+        "monomial": "eta2*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          1
+        ]
+      },
+      {
+        "monomial": "chi*eta1c",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          -1,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*eta1c*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*eta2c",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          0,
+          -1
+        ]
+      },
+      {
+        "monomial": "chi*eta2c*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          -1
+        ]
+      },
+      {
+        "monomial": "X*Xc*eta1",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          1,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc*eta2",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          1
+        ]
+      },
+      {
+        "monomial": "chi*chic*eta1",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          1,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*chic*eta2",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          1
+        ]
+      },
+      {
+        "monomial": "eta1*eta1*eta1c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          1,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1*eta1*eta2c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          2,
+          -1
+        ]
+      },
+      {
+        "monomial": "eta1*eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          1
+        ]
+      },
+      {
+        "monomial": "eta1*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          1,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1c*eta2*eta2",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          -1,
+          2
+        ]
+      },
+      {
+        "monomial": "eta2*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          1
+        ]
+      },
+      {
+        "monomial": "X*Xc*chi*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc*chi*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          -1
+        ]
+      },
+      {
+        "monomial": "chi*chi*chic*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*chi*chic*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          -1
+        ]
+      },
+      {
+        "monomial": "chi*eta1*eta1c*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*eta1*eta1c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          -1
+        ]
+      },
+      {
+        "monomial": "chi*eta1*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          -2
+        ]
+      },
+      {
+        "monomial": "chi*eta1c*eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -2,
+          1
+        ]
+      },
+      {
+        "monomial": "chi*eta1c*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*eta2*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          -1
+        ]
+      },
+      {
+        "monomial": "chic*eta1*eta1*eta1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          3,
+          0
+        ]
+      },
+      {
+        "monomial": "chic*eta1*eta1*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          2,
+          1
+        ]
+      },
+      {
+        "monomial": "chic*eta1*eta2*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          2
+        ]
+      },
+      {
+        "monomial": "chic*eta2*eta2*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          3
+        ]
+      }
+    ]
+  },
+  "F:d": {
+    "required_scalar_charge": [
+      -1,
+      0
+    ],
+    "kind": "mass",
+    "operators": [
+      {
+        "monomial": "Xc*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc*Xc",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "Xc*chi*chic",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "Xc*eta1*eta1c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "Xc*eta1*eta2c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "Xc*eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "Xc*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "Xc*chi*eta1c*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -2,
+          0
+        ]
+      },
+      {
+        "monomial": "Xc*chi*eta1c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "monomial": "Xc*chi*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          -2
+        ]
+      },
+      {
+        "monomial": "Xc*chic*eta1*eta1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          2,
+          0
+        ]
+      },
+      {
+        "monomial": "Xc*chic*eta1*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          1
+        ]
+      },
+      {
+        "monomial": "Xc*chic*eta2*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "F:D": {
+    "required_scalar_charge": [
+      -1,
+      -1
+    ],
+    "kind": "mass",
+    "operators": [
+      {
+        "monomial": "X*eta1c",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          -1,
+          0
+        ]
+      },
+      {
+        "monomial": "X*eta1c*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          0
+        ]
+      },
+      {
+        "monomial": "X*eta2c",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          0,
+          -1
+        ]
+      },
+      {
+        "monomial": "X*eta2c*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          -1
+        ]
+      },
+      {
+        "monomial": "X*chic*eta1",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          1,
+          0
+        ]
+      },
+      {
+        "monomial": "X*chic*eta2",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          1
+        ]
+      },
+      {
+        "monomial": "X*X*Xc*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          0
+        ]
+      },
+      {
+        "monomial": "X*X*Xc*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          -1
+        ]
+      },
+      {
+        "monomial": "X*chi*chic*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          0
+        ]
+      },
+      {
+        "monomial": "X*chi*chic*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          -1
+        ]
+      },
+      {
+        "monomial": "X*eta1*eta1c*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          0
+        ]
+      },
+      {
+        "monomial": "X*eta1*eta1c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          -1
+        ]
+      },
+      {
+        "monomial": "X*eta1*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          -2
+        ]
+      },
+      {
+        "monomial": "X*eta1c*eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -2,
+          1
+        ]
+      },
+      {
+        "monomial": "X*eta1c*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          0
+        ]
+      },
+      {
+        "monomial": "X*eta2*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          -1
+        ]
+      }
+    ]
+  },
+  "F:F": {
+    "required_scalar_charge": [
+      0,
+      0
+    ],
+    "kind": "mass",
+    "operators": [
+      {
+        "monomial": "(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "(HdagH)^2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*chic",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*chic*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1*eta1c",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1*eta1c*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1*eta2c",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "eta1*eta2c*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "eta1c*eta2*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta2*eta2c*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*eta1c*eta1c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          -2,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*eta1c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "monomial": "chi*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          -2
+        ]
+      },
+      {
+        "monomial": "chic*eta1*eta1",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          2,
+          0
+        ]
+      },
+      {
+        "monomial": "chic*eta1*eta2",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          1,
+          1
+        ]
+      },
+      {
+        "monomial": "chic*eta2*eta2",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          2
+        ]
+      },
+      {
+        "monomial": "X*X*Xc*Xc",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc*chi*chic",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc*eta1*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc*eta1*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "X*Xc*eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "X*Xc*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*chi*chic*chic",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*chic*eta1*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*chic*eta1*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "chi*chic*eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "chi*chic*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1*eta1*eta1c*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1*eta1*eta1c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "eta1*eta1*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          2,
+          -2
+        ]
+      },
+      {
+        "monomial": "eta1*eta1c*eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "eta1*eta1c*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1*eta2*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "eta1c*eta1c*eta2*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -2,
+          2
+        ]
+      },
+      {
+        "monomial": "eta1c*eta2*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "eta2*eta2*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "E:E": {
+    "required_scalar_charge": [
+      -1,
+      0
+    ],
+    "kind": "mass",
+    "operators": [
+      {
+        "monomial": "Xc*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc*Xc",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "Xc*chi*chic",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "Xc*eta1*eta1c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "Xc*eta1*eta2c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "Xc*eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "Xc*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "Xc*chi*eta1c*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -2,
+          0
+        ]
+      },
+      {
+        "monomial": "Xc*chi*eta1c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "monomial": "Xc*chi*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          -2
+        ]
+      },
+      {
+        "monomial": "Xc*chic*eta1*eta1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          2,
+          0
+        ]
+      },
+      {
+        "monomial": "Xc*chic*eta1*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          1
+        ]
+      },
+      {
+        "monomial": "Xc*chic*eta2*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "QHtilde:u": {
+    "required_scalar_charge": [
+      0,
+      0
+    ],
+    "kind": "yukawa",
+    "operators": [
+      {
+        "monomial": "(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "(HdagH)^2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*chic",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*chic*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1*eta1c",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1*eta1c*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1*eta2c",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "eta1*eta2c*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "eta1c*eta2*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 2,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta2*eta2c*(HdagH)^1",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*eta1c*eta1c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          -2,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*eta1c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "monomial": "chi*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          -2
+        ]
+      },
+      {
+        "monomial": "chic*eta1*eta1",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          2,
+          0
+        ]
+      },
+      {
+        "monomial": "chic*eta1*eta2",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          1,
+          1
+        ]
+      },
+      {
+        "monomial": "chic*eta2*eta2",
+        "scalar_degree_including_Higgs_pairs": 3,
+        "eta_phase_exponents": [
+          0,
+          2
+        ]
+      },
+      {
+        "monomial": "X*X*Xc*Xc",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc*chi*chic",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc*eta1*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "X*Xc*eta1*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "X*Xc*eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "X*Xc*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*chi*chic*chic",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*chic*eta1*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "chi*chic*eta1*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "chi*chic*eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "chi*chic*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1*eta1*eta1c*eta1c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1*eta1*eta1c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "eta1*eta1*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          2,
+          -2
+        ]
+      },
+      {
+        "monomial": "eta1*eta1c*eta1c*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "eta1*eta1c*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      },
+      {
+        "monomial": "eta1*eta2*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          1,
+          -1
+        ]
+      },
+      {
+        "monomial": "eta1c*eta1c*eta2*eta2",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -2,
+          2
+        ]
+      },
+      {
+        "monomial": "eta1c*eta2*eta2*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          -1,
+          1
+        ]
+      },
+      {
+        "monomial": "eta2*eta2*eta2c*eta2c",
+        "scalar_degree_including_Higgs_pairs": 4,
+        "eta_phase_exponents": [
+          0,
+          0
+        ]
+      }
+    ]
+  }
+}

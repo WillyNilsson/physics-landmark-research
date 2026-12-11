@@ -1,0 +1,175 @@
+{
+  "claim": "Completed gaugeless scalar-potential portal/up mass-sector cancellation at a stationary Higgs vacuum",
+  "potential": {
+    "identity": "v c = (M2 - g I) e_h",
+    "tadpole_identity": "t_h = v g",
+    "neutral_G0_singlet_mixing": "0",
+    "generic_goldstone_mass": "lam*v**2 + m2 + 3*v**4*zeta/4",
+    "generic_neutral_hessian": [
+      [
+        "3*lam*v**2 + m2 + 15*v**4*zeta/4",
+        "gamma1*v",
+        "gamma2*v"
+      ],
+      [
+        "gamma1*v",
+        "b1 + k1*v**2/2",
+        "b12 + k12*v**2/2"
+      ],
+      [
+        "gamma2*v",
+        "b12 + k12*v**2/2",
+        "b2"
+      ]
+    ],
+    "generic_cubic_vector": [
+      "v*(2*lam + 3*v**2*zeta)",
+      "gamma1",
+      "gamma2"
+    ],
+    "renormalizable_radial_mass": "m2 + 3 lambda v^2",
+    "renormalizable_charged_mass": "m2 + lambda v^2",
+    "renormalizable_h_Gplus_Gminus_vertex": "2 lambda v"
+  },
+  "resolvent": {
+    "resolvent_identity": "D c = [e_h - (P+g) D e_h]/v",
+    "new_scalar_endpoint_identity": "(D c)_j = -(P+g) D_jh/v, j != h",
+    "exact_mixed_examples": [
+      {
+        "P": "1/7",
+        "D_s1h": "-3283/156328",
+        "Dc_s1": "67/156328",
+        "exact_residual": "0"
+      },
+      {
+        "P": "3",
+        "D_s1h": "-11/1076",
+        "Dc_s1": "33/7532",
+        "exact_residual": "0"
+      },
+      {
+        "P": "100",
+        "D_s1h": "-119/1362965",
+        "Dc_s1": "340/272593",
+        "exact_residual": "0"
+      }
+    ],
+    "one_portal_mixing": "D_sh = -v gamma/[(P+r)(P+B)] + O(gamma^3)"
+  },
+  "integrand": {
+    "completed_background_kernel": "R_bg(g,r)=(P+g)/(P+r) R_common(g,g)",
+    "stationary_integrand_residual": "0 exactly in any d",
+    "general_scalar_spectrum_residual": "0 exactly in any d",
+    "exact_nonzero_graph_example": {
+      "A": "-5/6272",
+      "B": "1/980",
+      "C": "-1/392",
+      "B_cubic": "-11/15680",
+      "C_cubic": "11/6272",
+      "logdet_product": "1/784"
+    },
+    "exact_example_sum": "0"
+  },
+  "hard_mass_order": {
+    "charged_mass_coefficient": "2*epsilon**2 + epsilon - 1",
+    "radial_mass_coefficient": "1 - epsilon",
+    "cubic_lambda_v2_coefficient": "2*epsilon - 2",
+    "completed_hard_inner_coefficient": "2*epsilon**2*(lambda_v2 + m2)",
+    "interpretation": "Potential part proportional to the stationary Higgs equation m2+lambda v2; full derivative/EOM operator matching not asserted."
+  },
+  "topology": {
+    "doublet_component_assignments": [
+      {
+        "U1": "Gminus",
+        "U2": "neutral",
+        "Y": "Gplus",
+        "SU2_sign": -1
+      },
+      {
+        "U1": "Gminus",
+        "U2": "Gplus",
+        "Y": "neutral",
+        "SU2_sign": 1
+      }
+    ],
+    "max_original_Yukawa_vevs": 1,
+    "loop_formula": "L = 2 - n_vev/2 + sum(n_scalar_vertex-2)/2",
+    "permitted_scalar_vertex_classes": [
+      [
+        0,
+        []
+      ],
+      [
+        1,
+        [
+          3
+        ]
+      ]
+    ],
+    "classes": [
+      "neutral-mixing A plus factorized Q wavefunction placement",
+      "one charged-pair cubic B or C plus factorized one-point placements"
+    ],
+    "tadpole_scope": "Stationary tadpole-free scheme, or equivalent full-block one-point treatment; no discarded heavy bridge."
+  },
+  "direct_hard_flavor_scope": {
+    "no_closed_flavor_path_at_original_monomial": true,
+    "remaining_light_flavor_charge": {
+      "Q": 1,
+      "d": -1
+    },
+    "extra_Yd_dagger_allows_closed_paths": [
+      [
+        "F",
+        "Yddag",
+        "U",
+        "Udag",
+        "YB"
+      ],
+      [
+        "U",
+        "Udag",
+        "YB",
+        "F",
+        "Yddag"
+      ],
+      [
+        "Udag",
+        "YB",
+        "F",
+        "Yddag",
+        "U"
+      ],
+      [
+        "YB",
+        "F",
+        "Yddag",
+        "U",
+        "Udag"
+      ],
+      [
+        "Yddag",
+        "U",
+        "Udag",
+        "YB",
+        "F"
+      ]
+    ],
+    "scope": "Same light-field basis above/below threshold; hard Wilson coefficients analytic in light Yukawas; before anomalous light rephasings.",
+    "exclusions": [
+      "extra down Yukawas or Higgs-vev insertions",
+      "other heavy-scalar Yukawa endpoints",
+      "infrared light-mass phases",
+      "dipole matrices",
+      "a claim that every direct topological correction vanishes"
+    ]
+  },
+  "physical_theta": "No total-angle bound or general gauge-complete/direct-topological theorem claimed.",
+  "not_computed": [
+    "external-momentum derivative operator coefficients",
+    "internal additional fermion Higgs-vev insertions",
+    "new-vector or electroweak gauge graphs",
+    "extra down-Yukawa and scalar-Yukawa classes",
+    "higher-loop thresholds"
+  ]
+}

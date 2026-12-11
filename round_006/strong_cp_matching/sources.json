@@ -1,0 +1,83 @@
+{
+  "read_or_rechecked_on": "2026-12-11",
+  "scope": "Primary-source audit for EOM matching, direct-theta scope and prior related cancellations; the mixed-heavy-spectrum identities are explicitly derived in this directory.",
+  "sources": [
+    {
+      "id": "valenti_vecchi",
+      "authors": ["Alessandro Valenti", "Luca Vecchi"],
+      "title": "The CKM Phase and theta-bar in Nelson-Barr Models",
+      "arxiv": "2105.09122v2",
+      "version_date": "2021-07-08",
+      "journal": "JHEP 07 (2021) 203",
+      "doi": "10.1007/JHEP07(2021)203",
+      "url": "https://arxiv.org/html/2105.09122v2",
+      "read": "Sections 2.2-2.3 and appendix B, especially Eqs. (26), (31)-(40), (61)-(65)",
+      "use": "Scope of the surviving SM-plus-multiple-down-singlet sector: analytic nondecoupling two-loop absence does not remove nonanalytic/vev-suppressed two-loop terms or provide a numerical bound for this texture.",
+      "cache_note": "A local primary-source text cache from round002 was also consulted; the copyrighted full-text cache is not redistributed."
+    },
+    {
+      "id": "jenkins_manohar_trott",
+      "authors": ["Elizabeth E. Jenkins", "Aneesh V. Manohar", "Michael Trott"],
+      "title": "Renormalization Group Evolution of the Standard Model Dimension Six Operators I: Formalism and lambda Dependence",
+      "arxiv": "1308.2627v4",
+      "version_date": "2020-07-15",
+      "journal": "JHEP 10 (2013) 087",
+      "url": "https://arxiv.org/html/1308.2627v4",
+      "read": "Sections 2.2, 3 and 4; Eqs. (19), (25), (63), (64)",
+      "use": "Higgs equation of motion and the need to distinguish zero-momentum potential terms from a full EOM-reduced operator coefficient."
+    },
+    {
+      "id": "alves_nishi",
+      "authors": ["Gustavo H. S. Alves", "Celso C. Nishi"],
+      "title": "Effective description of Nelson-Barr models and the theta parameter",
+      "arxiv": "2506.03257v2",
+      "version_date": "2025-09-23",
+      "journal": "JHEP 09 (2025) 162",
+      "url": "https://arxiv.org/html/2506.03257v2",
+      "read": "VLQ scalar/Yukawa basis, sections VI.4-VI.5, Eqs. (102)-(111), appendix B",
+      "use": "Prior tree/one-loop Nelson-Barr operator matching and the compensation between mass operators and anomalous topological matching. Does not supply our two-loop scalar-potential completion."
+    },
+    {
+      "id": "banno_hisano_kitahara_osamura",
+      "authors": ["Tatsuya Banno", "Junji Hisano", "Teppei Kitahara", "Naohiro Osamura"],
+      "title": "Closer look at the matching condition for radiative QCD theta parameter",
+      "arxiv": "2311.07817v2",
+      "version_date": "2024-02-28",
+      "journal": "JHEP 02 (2024) 195",
+      "url": "https://arxiv.org/html/2311.07817v2",
+      "read": "Abstract, sections 3-4 and conclusions; prior-round source cache also available",
+      "use": "Primary examples showing why a selected loop-corrected mass determinant does not automatically exhaust direct topological matching."
+    },
+    {
+      "id": "schwichtenberg_tremper_ziegler",
+      "authors": ["Jakob Schwichtenberg", "Paul Tremper", "Robert Ziegler"],
+      "title": "A grand-unified Nelson-Barr model",
+      "journal": "European Physical Journal C 78 (2018) 910",
+      "published": "2018-11-10",
+      "doi": "10.1140/epjc/s10052-018-6388-6",
+      "url": "https://link.springer.com/article/10.1140/epjc/s10052-018-6388-6",
+      "read": "Section 4, especially section 4.2, Eq. (4.11), and section 4.3",
+      "use": "Primary prior identification and spurion estimate of two-loop new-U(1)/up effects. Their numerical estimate is not transferred to our two-U(1) messenger model."
+    },
+    {
+      "id": "luo_xiao",
+      "authors": ["Mingxing Luo", "Yong Xiao"],
+      "title": "Two-loop Renormalization Group Equations in the Standard Model",
+      "arxiv": "hep-ph/0207271v2",
+      "version_date": "2003-01-10",
+      "journal": "Physical Review Letters 90 (2003) 011601",
+      "doi": "10.1103/PhysRevLett.90.011601",
+      "url": "https://arxiv.org/abs/hep-ph/0207271v2",
+      "pdf": "https://arxiv.org/pdf/hep-ph/0207271",
+      "read": "Fig. 1 and text after Eqs. (6)-(7)",
+      "use": "Related prior cancellation of mixed Higgs-quartic/opposite-Yukawa terms in the SM beta functions; not treated as a proof of the finite mixed-neutral-spectrum identity here."
+    }
+  ],
+  "prior_project_inputs": [
+    "../../round_004/strong_cp_thresholds/TWO_LOOP_PORTAL_DERIVATION.md",
+    "../../round_005/strong_cp_electroweak/MASSIVE_KERNEL.md",
+    "../../round_005/strong_cp_electroweak/NEUTRAL_EXCHANGE_ZERO.md",
+    "../../round_005/strong_cp_electroweak/verify_massive_kernel.py"
+  ],
+  "novelty": "Explicit derivation and internal independent checks are supplied; no claim of historical priority or a full strong-CP solution is made."
+}

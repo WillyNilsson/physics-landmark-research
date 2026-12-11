@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-11",
+  "scope": "Targeted primary-source audit. New equations are derived in the notes and verified locally. No claim of literature novelty or a solved vacuum-energy landmark is made.",
+  "sources": [
+    {
+      "id": "reflection_positivity",
+      "authors": ["Arthur Jaffe", "Gordon Ritter"],
+      "title": "Reflection Positivity and Monotonicity",
+      "arxiv": "0705.0712",
+      "url": "https://arxiv.org/abs/0705.0712",
+      "pdf_url": "https://arxiv.org/pdf/0705.0712",
+      "journal": "Journal of Mathematical Physics 49, 052301 (2008)",
+      "read_scope": "Primary full PDF: introduction, Section 2 reflection definitions and Theorem 1 with its proof; nearby curvature qualification in Theorem 2. Used for the reflection-positivity framework, not as the source of the new finite-chain calculation. No full-paper audit claimed.",
+      "retrieval_refs": ["turn494815180view0", "turn915069652view0"]
+    },
+    {
+      "id": "microcanonical_prior",
+      "authors": ["Andrew Strominger"],
+      "title": "Microcanonical quantum field theory",
+      "journal": "Annals of Physics 146(2), 419-457 (1983)",
+      "doi": "10.1016/0003-4916(83)90040-4",
+      "url": "https://www.sciencedirect.com/science/article/pii/0003491683900404",
+      "read_scope": "Primary publisher abstract only, retrieved in search. It explicitly states equivalence to canonical Green functions in an appropriate bulk limit. No full proof or finite-regulator positivity theorem from this paper is claimed. Direct open of the journal page was unavailable in the last retrieval.",
+      "retrieval_refs": ["turn694319157search0", "turn915069652search2"]
+    },
+    {
+      "id": "sphere_Dirac_spectrum",
+      "authors": ["Roberto Camporesi", "Atsushi Higuchi"],
+      "title": "On the eigenfunctions of the Dirac operator on spheres and real hyperbolic spaces",
+      "arxiv": "gr-qc/9505009",
+      "url": "https://arxiv.org/abs/gr-qc/9505009",
+      "pdf_url": "https://arxiv.org/pdf/gr-qc/9505009",
+      "journal": "Journal of Geometry and Physics 20, 1-18 (1996)",
+      "doi": "10.1016/0393-0440(95)00042-9",
+      "read_scope": "Primary full PDF: Section 3 even-dimensional sphere eigenvalue and degeneracy discussion, especially equations (3.41)-(3.44) and the doubling for the squared operator. Used for S4 spinor frequencies and multiplicities; not a full-paper audit.",
+      "retrieval_refs": ["turn357253417view0", "turn736333619view0", "turn736333619view1", "turn736333619view2"]
+    },
+    {
+      "id": "heat_kernel",
+      "authors": ["D. V. Vassilevich"],
+      "title": "Heat kernel expansion: user's manual",
+      "arxiv": "hep-th/0306138",
+      "url": "https://arxiv.org/abs/hep-th/0306138",
+      "read_scope": "Primary review audited in round 005: spinor squared operator in Section 3.3, equation (3.27), and Laplace coefficient (4.27) read in the full PDF. Not newly reread in round 006. Used for the paired Dirac curvature term, not for the missing graviton determinant.",
+      "prior_round_manifest": "../../round_005/vacuum_control/SOURCES.json"
+    },
+    {
+      "id": "parity_5d",
+      "authors": ["Federico Bonetti", "Thomas W. Grimm", "Stefan Hohenegger"],
+      "title": "One-loop Chern-Simons terms in five dimensions",
+      "arxiv": "1302.2918",
+      "url": "https://arxiv.org/abs/1302.2918",
+      "read_scope": "Primary paper audited in round 005: full Section 2 and Tables 2.1-2.2 for signed massive representations and gauge/mixed parity-odd terms. Not newly reread. Does not constitute a complete global-anomaly audit of the new constrained theory.",
+      "prior_round_manifest": "../../round_005/vacuum_control/SOURCES.json"
+    },
+    {
+      "id": "casimir_cutoff_context",
+      "authors": ["Yu Asai", "Yutaka Sakamura"],
+      "title": "UV sensitivity of Casimir energy",
+      "arxiv": "2112.04708",
+      "url": "https://arxiv.org/abs/2112.04708",
+      "journal_url": "https://academic.oup.com/ptep/article/2022/3/033B07/6528386",
+      "read_scope": "Primary abstract and journal-text regulator discussion audited in round 005. Used only for context separating a specified cutoff diagnostic from unknown ultraviolet matching; it is not a renormalization theorem for the nonlinear source calculated here.",
+      "prior_round_manifest": "../../round_005/vacuum_control/SOURCES.json"
+    }
+  ],
+  "novelty_audit": {
+    "fixed_action_QFT": "Established prior work; no novelty claim.",
+    "Gaussian_shell_integral": "Elementary finite-dimensional integral; no novelty claim.",
+    "reflection_positivity": "Established framework. The stated finite connected-chain certificate is independently derived and internally audited, without a priority claim.",
+    "massive_Casimir_stabilization": "Established prior direction, already audited in rounds 004-005. The present conditional branch is not claimed as a new solved physical mechanism.",
+    "what_is_new_in_this_research_record": "The hard-norm positivity failure is identified as a decisive limitation of this attempted round-006 repair; the source resummation, exact J-minus-two response and fixed-flux Hessian are recorded as bounded calculations."
+  }
+}

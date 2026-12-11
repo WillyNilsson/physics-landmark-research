@@ -1,0 +1,50 @@
+{
+  "status": "One complete alternate baseline plus exact all-delta one-loop local-stability theorem",
+  "gauge": "background-field R_xi, xi=1",
+  "scheme": "Same five finite tadpole and Higgs radial-curvature conditions as compute_spectrum.py",
+  "alternate_boundary": "K_YA=K_YT=0, K_AT=.01, at mu=MF; zero mixing is not RG-invariant",
+  "baseline_scalar_curvature_roots_GeV": [
+    124.99999999999999,
+    14377.093186977181,
+    30940.589526842083,
+    31318.419950596144,
+    41779.302616830064,
+    41867.08855159688,
+    142509.42421660182
+  ],
+  "baseline_relative_loop_Hessian_operator_norm": 0.1190040331422345,
+  "baseline_normalized_lower_bound": 0.8809959668577655,
+  "baseline_tadpole_mass_counterterms_GeV2": {
+    "H": -5977.477226900087,
+    "X": -735993919.3232471,
+    "chi": 100867043.08615762,
+    "eta1": -251117348.62639955,
+    "eta2": -251117348.62640688
+  },
+  "finite_Higgs_quartic_counterterm": -0.0789397557308883,
+  "gauge_zero_mode_residual_MF_units": 1.4644482838654931e-52,
+  "spectral_vs_potential_gradient_error_MF3": 1.1489536950443479e-20,
+  "spectral_vs_potential_Hessian_error_MF2": 4.046450031597956e-17,
+  "baseline_checks": {
+    "gauge_transformed_spectral_max_error_MF2": 8.156630584998156e-56,
+    "CP_prime_potential_error_MF4": 5.0978941156238473e-57,
+    "tree_Goldstone_vector_mass_pairing_error_MF2": 2.039157646249539e-56
+  },
+  "off_shell_identity_checks_delta_2_over_7": [
+    {
+      "mass_matrix_error_MF2": 1.2422807879000973e-55,
+      "Gamma_error_MF": 5.577658426114069e-57,
+      "loop_potential_error_MF4": 0.0
+    },
+    {
+      "mass_matrix_error_MF2": 4.896132758907982e-56,
+      "Gamma_error_MF": 1.4594675912770857e-56,
+      "loop_potential_error_MF4": 2.5489470578119236e-57
+    }
+  ],
+  "finite_condition_congruence_error_MF2": 4.133255426382641e-56,
+  "matrix_identity": "Hcurv(delta)=Ddelta Hcurv(1) Ddelta +(1-delta^2) diag(0_H,Htree_s)",
+  "all_delta_lower_bound": "Hcurv(delta)>=(1-r) Htree_H +(1-r*delta^2) Htree_s, r<.13",
+  "valid_delta_range": "0<delta<=1",
+  "scope": "Local, truncated one-loop curvature on the gauge quotient; no pole masses, RG/global stability or theta bound"
+}

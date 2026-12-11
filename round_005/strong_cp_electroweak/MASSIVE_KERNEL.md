@@ -1,5 +1,13 @@
 # A finite massive-Higgs remainder and its hard-region coefficient
 
+**Round006 continuation:** the common-positive-mass integral below is unchanged.
+Its specified gaugeless stationary-Higgs-potential completion is now calculated:
+the required charged-Goldstone cubic graphs cancel the corresponding mass-sector
+phase, including arbitrary tree neutral-scalar mixing. See
+[the completed derivation](../../round_006/strong_cp_matching/PORTAL_VACUUM_CANCELLATION.md).
+That result still excludes gauge graphs, extra fermion-vev/Yukawa orders and a
+general direct-topological matching theorem.
+
 **Scope:** the three mixed portal/up open-chain graphs of round004, their factorized one-loop subtraction, zero external momenta, massless light fermions, and one common **positive** Higgs mass-squared `h`. This is a completed scalar integral calculation for a specified renormalized Green-function sector. It is not a gauge-complete broken-electroweak matching calculation or a prediction of the physical strong angle.
 
 Let `A=M²>0` and `B=m_s²>0` be the vectorlike and scalar mass squares. Use Euclidean measures `integral_k = integral d^4 k/(2 pi)^4` after the finite graph combination has been formed. Write

@@ -1,0 +1,43 @@
+{
+  "scope": "Exact H^0,H^1,H^2 and Goldstone charge-mismatch identities, plus independent rational checks of parent's resolvent formula; not a gauge-complete amplitude",
+  "moments": [
+    "0",
+    "0",
+    "-f**2*h*u**2*(m1 - m2)*(m1 + m2)/(m1*m2)"
+  ],
+  "Goldstone_charge_mismatch_moment": "f**2*h*u**2*(m1 - m2)*(m1 + m2)/(m1*m2)",
+  "resolvent_samples": [
+    {
+      "q_d_t": [
+        1,
+        1,
+        0
+      ],
+      "rational_resolvent_residual": "0"
+    },
+    {
+      "q_d_t": [
+        0,
+        1,
+        0
+      ],
+      "rational_resolvent_residual": "0"
+    },
+    {
+      "q_d_t": [
+        1,
+        0,
+        0
+      ],
+      "rational_resolvent_residual": "0"
+    },
+    {
+      "q_d_t": [
+        2,
+        3,
+        4
+      ],
+      "rational_resolvent_residual": "0"
+    }
+  ]
+}

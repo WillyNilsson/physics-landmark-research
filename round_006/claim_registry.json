@@ -1,0 +1,270 @@
+{
+  "round": "006",
+  "date": "2026-12-11",
+  "full_landmark_solution": false,
+  "external_expert_verdict": null,
+  "lean_compilation": false,
+  "novelty_certified": false,
+  "claims": [
+    {
+      "id": "006-CP-1",
+      "problem": "PC-2",
+      "claim": "Stationary-Higgs completion cancels the scoped portal/up mass-determinant phase with arbitrary tree neutral-scalar mixing",
+      "status": "exact scoped derivation with symbolic verification",
+      "assumptions": [
+        "Gaugeless open chain with two up Yukawas, one down-Higgs heavy Yukawa and one original new-scalar endpoint",
+        "No additional internal light-fermion Higgs-vev insertions; consistent tadpoles, counterterms and determinant product",
+        "All potential masses and cubics derived from the same invariant tree potential"
+      ],
+      "verification": [
+        "strong_cp_matching/PORTAL_VACUUM_CANCELLATION.md",
+        "strong_cp_matching/verify_portal_vacuum.py"
+      ],
+      "limits": [
+        "Not every two-loop graph",
+        "No complete derivative/EOM/Warsaw matching",
+        "No total physical-angle bound"
+      ]
+    },
+    {
+      "id": "006-CP-2",
+      "problem": "PC-2",
+      "claim": "No independent analytic hard pure-gluon coefficient at the exact open flavor monomial",
+      "status": "separate scoped flavor argument",
+      "assumptions": [
+        "Same light-field basis above/below threshold",
+        "Analytic hard matching in light Yukawas; no inverse light Yukawa",
+        "No extra down spurion or internal Higgs mass insertion"
+      ],
+      "verification": [
+        "strong_cp_matching/DIRECT_THETA_SCOPE.md",
+        "strong_cp_matching/verify_portal_vacuum.py"
+      ],
+      "limits": [
+        "Does not exclude infrared mass phases, anomalous basis redistribution, dipoles or other flavor degrees"
+      ]
+    },
+    {
+      "id": "006-CP-3",
+      "problem": "PC-2",
+      "claim": "Positive local scalar curvature after the complete specified one-loop potential",
+      "status": "high-precision numerical result in declared gauge and finite scheme",
+      "assumptions": [
+        "Background-field R_xi xi=1",
+        "Five finite tadpole conditions and a finite Higgs-radial curvature condition",
+        "Displayed common-scale inputs, zero neutrino Yukawas, tree masses inside loops"
+      ],
+      "verification": [
+        "strong_cp_spectrum/ONE_LOOP_SPECTRUM.md",
+        "strong_cp_spectrum/compute_spectrum.py"
+      ],
+      "limits": [
+        "Not physical pole masses",
+        "Not global or RG stability",
+        "Vevs and Higgs curvature are imposed inputs"
+      ]
+    },
+    {
+      "id": "006-CP-4",
+      "problem": "PC-2",
+      "claim": "Exact charge-resolvent formula; only universal right charges annihilate the whole family in the specified charge class",
+      "status": "exact algebraic identity and classification",
+      "assumptions": [
+        "Positive invertible displayed five-state active mass block",
+        "Nonzero Ibase and real Hu12",
+        "Common light charge q and common messenger charge t"
+      ],
+      "verification": [
+        "strong_cp_gauge/CHARGE_RESOLVENT.md",
+        "strong_cp_gauge/verify_charge_resolvent.py",
+        "strong_cp_spectrum/verify_charge_audit.py"
+      ],
+      "limits": [
+        "Allowed invariant is not a loop coefficient",
+        "Pure T lacks the upstream SM endpoint before mixing",
+        "Vector/Goldstone/direct matching uncomputed"
+      ]
+    },
+    {
+      "id": "006-CP-5",
+      "problem": "PC-2",
+      "claim": "Coherent coupling/vev deformation preserves all colored tree mass entries and physical-direction tree scalar Hessian",
+      "status": "exact parameter identity",
+      "assumptions": [
+        "Zero tree Higgs-singlet portals in the baseline",
+        "Singlet potential Vdelta=delta^-2 Vs(delta s)",
+        "Associated singlet Yukawas scale delta; Higgs quartic and MF fixed",
+        "Hypercharge/new mixing scales away when taking the gauge-decoupling limit"
+      ],
+      "verification": [
+        "strong_cp_spectrum/COUPLING_HOMOTHETY.md",
+        "strong_cp_spectrum/verify_homothety.py"
+      ],
+      "limits": [
+        "New-boson power counting is not a total-angle calculation",
+        "Pure SM-boson/heavy-fermion terms survive",
+        "No general RG-naturalness theorem"
+      ]
+    },
+    {
+      "id": "006-CP-6",
+      "problem": "PC-2",
+      "claim": "All-degree conditional tree-quality window and explicit failure of uniform coefficient-box safety at delta=.03",
+      "status": "exact rational bound plus explicit determinant counterexample",
+      "assumptions": [
+        "Fixed singlet magnitudes, arbitrary eta phases",
+        "Real Wilson coefficients bounded by one in the stated monomial basis",
+        "Cutoff2.4e18GeV; normalized direct topological terms",
+        "Renormalizable mass inverse and Higgs weights fixed"
+      ],
+      "verification": [
+        "strong_cp_deformation/DILATION_QUALITY_WINDOW.md",
+        "strong_cp_deformation/verify_dilated_quality.py"
+      ],
+      "limits": [
+        "Excludes scalar-potential vacuum shifts and radiative quality insertions",
+        "Not a UV derivation of the coefficient box",
+        "Not a total strong-angle bound"
+      ]
+    },
+    {
+      "id": "006-CP-7",
+      "problem": "PC-2",
+      "claim": "Exact all-delta local one-loop curvature continuation at zero renormalized hypercharge mixing",
+      "status": "exact conditional matrix theorem with high-precision baseline premise",
+      "assumptions": [
+        "K_YA=K_YT=0 at one fixed scale; K_AT fixed",
+        "Same finite tadpole/Higgs-curvature prescription",
+        "Tree fluctuation masses inside one-loop functions; no counterterm resummation",
+        "Positive baseline on gauge quotient; numerical r=.1190040331422345",
+        "0 < delta <= 1, with the specified coherent coupling/vev deformation.",
+        "Zero tree Higgs-singlet portals; Higgs quartic, messenger mass and other stated boundary inputs fixed."
+      ],
+      "verification": [
+        "strong_cp_spectrum/COUPLING_HOMOTHETY.md",
+        "strong_cp_spectrum/verify_zero_mixing_continuation.py"
+      ],
+      "limits": [
+        "Zero mixing is not RG-invariant",
+        "Baseline numerical premise is not interval arithmetic",
+        "No pole, global, higher-loop or theta theorem"
+      ]
+    },
+    {
+      "id": "006-CP-8",
+      "problem": "PC-2",
+      "claim": "Exact multi-mediator mapping, pure-down real-basis restriction and surviving mixed-invariant diagnostics",
+      "status": "exact identities plus high-precision finite matrices",
+      "assumptions": [
+        "New scalar and vector interactions scaled away including hypercharge mixing",
+        "Displayed fixed colored mass texture",
+        "Pure-SM analytic two-loop absence attributed to checked primary prior work"
+      ],
+      "verification": [
+        "strong_cp_matching/SM_SECTOR_FLOOR.md",
+        "strong_cp_matching/verify_decoupling_residual.py"
+      ],
+      "limits": [
+        "Vev-suppressed two-loop and mixed three-loop coefficient functions remain",
+        "Diagnostic logarithm is not a physical loop kernel"
+      ]
+    },
+    {
+      "id": "006-VAC-1",
+      "problem": "PC-109",
+      "claim": "Exact positive-covariance regulated nonlinear norm insertion with independent bounds and special-function checks",
+      "status": "finite-regulator integral result",
+      "assumptions": [
+        "Positive total proper-time covariance",
+        "Winding-only negative normal component is not a probability covariance",
+        "Fixed background and chosen regulator"
+      ],
+      "verification": [
+        "vacuum_gaussian/NONLINEAR_SOURCE_RESUMMATION.md",
+        "vacuum_gaussian/verify_nonlinear_resummation.py"
+      ],
+      "limits": [
+        "Bare difference is not a matched renormalized composite source",
+        "No Lorentzian foliation contour constructed",
+        "No claim that the proper-time regulator itself is reflection positive"
+      ]
+    },
+    {
+      "id": "006-VAC-2",
+      "problem": "PC-109",
+      "claim": "Exact finite-mode quadratic norm-shell integral and source N=(J-2)/E",
+      "status": "exact finite-dimensional identity",
+      "assumptions": [
+        "Explicitly new ordinary compact-scalar bulk theory",
+        "Fixed J>2 nonzero real modes and specified measure",
+        "E=PhiK-v/L>0"
+      ],
+      "verification": [
+        "vacuum_gaussian/GAUSSIAN_CONSTRAINT_MODEL.md",
+        "vacuum_gaussian/verify_gaussian_constraint.py"
+      ],
+      "limits": [
+        "Continuum operator mixing and regulator dependence remain",
+        "Not the old foliation action",
+        "No unitary completion from Gaussianity at a fixed multiplier"
+      ]
+    },
+    {
+      "id": "006-VAC-3",
+      "problem": "PC-109",
+      "claim": "Consistent fixed-flux reduced-action stationary and Hessian identities; changed spectra move geometry",
+      "status": "conditional reduced-action calculation",
+      "assumptions": [
+        "Leading short-circle winding terms and declared weak-gravity ansatz",
+        "Fixed volume and quadratic norm fluxes",
+        "Illustrative finite mode count"
+      ],
+      "verification": [
+        "vacuum_gaussian/GAUSSIAN_CONSTRAINT_MODEL.md",
+        "vacuum_gaussian/verify_gaussian_constraint.py"
+      ],
+      "limits": [
+        "Full off-shell gravity determinant not computed",
+        "No observed-curvature selection",
+        "Diagnostic saddle does not cure reflection positivity"
+      ]
+    },
+    {
+      "id": "006-VAC-4",
+      "problem": "PC-109",
+      "claim": "Hard Euclidean norm constraint fails reflection positivity in a connected local three-site model",
+      "status": "exact counterexample",
+      "assumptions": [
+        "Outer Dirichlet endpoints; original positive-time algebra",
+        "Normalized delta-shell measure with its Jacobian",
+        "F=q_plus^2-Phi/4; Phi>0"
+      ],
+      "verification": [
+        "vacuum_gaussian/HARD_CONSTRAINT_POSITIVITY.md",
+        "vacuum_gaussian/verify_gaussian_constraint.py"
+      ],
+      "limits": [
+        "No universal no-go for gravitational or fixed-volume path integrals",
+        "No claim that every possible regulator or ensemble is covered"
+      ]
+    },
+    {
+      "id": "006-VAC-5",
+      "problem": "PC-109",
+      "claim": "Positive mixtures of canonical reflection-positive measures preserve positivity but cannot impose the same sharp positive norm",
+      "status": "exact measure argument and finite moment diagnostics",
+      "assumptions": [
+        "Each canonical measure reflection positive on the same reflected background/algebra",
+        "Nonnegative normalized mixing weights"
+      ],
+      "verification": [
+        "vacuum_gaussian/HARD_CONSTRAINT_POSITIVITY.md",
+        "vacuum_gaussian/verify_gaussian_constraint.py"
+      ],
+      "limits": [
+        "Changed ensemble needs new global equations",
+        "No radius stabilization, prior selection or full-gravity positivity theorem"
+      ]
+    }
+  ]
+}

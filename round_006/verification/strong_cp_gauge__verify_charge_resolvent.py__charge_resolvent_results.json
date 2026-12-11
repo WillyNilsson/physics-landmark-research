@@ -1,0 +1,281 @@
+{
+  "symbolic": {
+    "symbolic_inverse_verified": true,
+    "full_resolvent_identity_verified": true,
+    "low_moments": {
+      "I0": "0",
+      "I1": "0",
+      "I2": "(d-t)*Ibase"
+    },
+    "Ibase": "f^2*u^2*Hu12*(m2/m1-m1/m2)",
+    "resolvent_numerator": "Ibase*z*((d-t)*(z+f^2)+(d-q)*MF^2)",
+    "denominator": "det(z*I5+M*Mdagger)>0 for z>0",
+    "all_momenta_zero_iff_universal_charge": true,
+    "A_minus_T_third_moment": "MF^2*Ibase",
+    "goldstone_charge_difference_invariant": "-I(z)",
+    "scope": "CP-odd weak-basis invariant; no loop or physical-angle coefficient computed"
+  },
+  "numerical": {
+    "seed": 20261211,
+    "cases": 24,
+    "max_inverse_residual_below": 3e-12,
+    "max_trace_error_below": 3e-12,
+    "max_independent_left_right_basis_error_below": 3e-12,
+    "complex_conjugation_CP_odd_check": true
+  },
+  "benchmarks": [
+    {
+      "MF_GeV": 100000.0,
+      "epsilon": 0.1,
+      "u_GeV": "22167.2690401963513923262893263",
+      "MD_GeV": "392.48726630345465835229316766",
+      "Hu12_literal_Yu": "-0.0000171236907867791287619088101308",
+      "I2_A_over_MF4": "-0.0000000375555903536949727542393885273",
+      "resolvent_probes": {
+        "A": [
+          {
+            "z": 0.0001,
+            "invariant": "-0.00338557212347222645148573738053"
+          },
+          {
+            "z": 0.01,
+            "invariant": "-0.0000060452193259914065185240799896"
+          },
+          {
+            "z": 1.0,
+            "invariant": "-0.00000000894670974230888719190419195931"
+          },
+          {
+            "z": 100.0,
+            "invariant": "-3.67761979501321383689109035046e-14"
+          }
+        ],
+        "T": [
+          {
+            "z": 0.0001,
+            "invariant": "-0.338590732863296627588687458225"
+          },
+          {
+            "z": 0.01,
+            "invariant": "-0.000308306185625561732444728079469"
+          },
+          {
+            "z": 1.0,
+            "invariant": "-0.0000000178048382000404586690370552854"
+          },
+          {
+            "z": 100.0,
+            "invariant": "-3.71439231571127616902678768423e-14"
+          }
+        ],
+        "A_minus_T": [
+          {
+            "z": 0.0001,
+            "invariant": "0.335205160739824401137201720844"
+          },
+          {
+            "z": 0.01,
+            "invariant": "0.00030226096629957032592620399948"
+          },
+          {
+            "z": 1.0,
+            "invariant": "0.00000000885812845773157147713286332605"
+          },
+          {
+            "z": 100.0,
+            "invariant": "3.67725206980623321356973337712e-16"
+          }
+        ],
+        "universal": [
+          {
+            "z": 0.0001,
+            "invariant": "0.0"
+          },
+          {
+            "z": 0.01,
+            "invariant": "0.0"
+          },
+          {
+            "z": 1.0,
+            "invariant": "0.0"
+          },
+          {
+            "z": 100.0,
+            "invariant": "0.0"
+          }
+        ]
+      },
+      "not_a_theta_prediction": true,
+      "flavor_inputs": "Displayed prior benchmark, no RG running/refit"
+    },
+    {
+      "MF_GeV": 1000000.0,
+      "epsilon": 0.1,
+      "u_GeV": "21161.6990666584243344922048509",
+      "MD_GeV": "374.682934643335901310532804662",
+      "Hu12_literal_Yu": "-0.0000171236907867791287619088101308",
+      "I2_A_over_MF4": "-3.42256162832824235193590877339e-10",
+      "resolvent_probes": {
+        "A": [
+          {
+            "z": 0.0001,
+            "invariant": "-0.000310552961493877939864150758597"
+          },
+          {
+            "z": 0.01,
+            "invariant": "-0.0000000656769274147417933312507211818"
+          },
+          {
+            "z": 1.0,
+            "invariant": "-8.5523421405310784637001023464e-11"
+          },
+          {
+            "z": 100.0,
+            "invariant": "-3.35476505307597567242652986314e-16"
+          }
+        ],
+        "T": [
+          {
+            "z": 0.0001,
+            "invariant": "-0.0310583709311847630749285823029"
+          },
+          {
+            "z": 0.01,
+            "invariant": "-0.00000334952329815183145989378678027"
+          },
+          {
+            "z": 1.0,
+            "invariant": "-1.70200076262054135762744611052e-10"
+          },
+          {
+            "z": 100.0,
+            "invariant": "-3.38830934917712531418661915284e-16"
+          }
+        ],
+        "A_minus_T": [
+          {
+            "z": 0.0001,
+            "invariant": "0.0307478179696908851350644315443"
+          },
+          {
+            "z": 0.01,
+            "invariant": "0.00000328384637073708966656253605909"
+          },
+          {
+            "z": 1.0,
+            "invariant": "8.46766548567433511257435875882e-11"
+          },
+          {
+            "z": 100.0,
+            "invariant": "3.35442961011496417600892897024e-18"
+          }
+        ],
+        "universal": [
+          {
+            "z": 0.0001,
+            "invariant": "0.0"
+          },
+          {
+            "z": 0.01,
+            "invariant": "0.0"
+          },
+          {
+            "z": 1.0,
+            "invariant": "0.0"
+          },
+          {
+            "z": 100.0,
+            "invariant": "0.0"
+          }
+        ]
+      },
+      "not_a_theta_prediction": true,
+      "flavor_inputs": "Displayed prior benchmark, no RG running/refit"
+    },
+    {
+      "MF_GeV": 1000000.0,
+      "epsilon": 0.05,
+      "u_GeV": "42222.1632474797404607959398759",
+      "MD_GeV": "375.182316128412067254728476959",
+      "Hu12_literal_Yu": "-0.0000171236907867791287619088101308",
+      "I2_A_over_MF4": "-3.40620810905873263688240460837e-10",
+      "resolvent_probes": {
+        "A": [
+          {
+            "z": 0.0001,
+            "invariant": "-0.0000805423191324738324817499570457"
+          },
+          {
+            "z": 0.01,
+            "invariant": "-0.0000000413501965457550883600864631309"
+          },
+          {
+            "z": 1.0,
+            "invariant": "-8.50033324725359477921388932032e-11"
+          },
+          {
+            "z": 100.0,
+            "invariant": "-3.3388926588025234315615340797e-16"
+          }
+        ],
+        "T": [
+          {
+            "z": 0.0001,
+            "invariant": "-0.0310583573700839478639240411285"
+          },
+          {
+            "z": 0.01,
+            "invariant": "-0.0000033493659202061621571670035136"
+          },
+          {
+            "z": 1.0,
+            "invariant": "-1.69794686559853601450132801635e-10"
+          },
+          {
+            "z": 100.0,
+            "invariant": "-3.37228075068825152267487158706e-16"
+          }
+        ],
+        "A_minus_T": [
+          {
+            "z": 0.0001,
+            "invariant": "0.0309778150509514740314422911714"
+          },
+          {
+            "z": 0.01,
+            "invariant": "0.00000330801572366040706880691705047"
+          },
+          {
+            "z": 1.0,
+            "invariant": "8.47913540873176536579939084321e-11"
+          },
+          {
+            "z": 100.0,
+            "invariant": "3.33880918857280911133375073594e-18"
+          }
+        ],
+        "universal": [
+          {
+            "z": 0.0001,
+            "invariant": "0.0"
+          },
+          {
+            "z": 0.01,
+            "invariant": "0.0"
+          },
+          {
+            "z": 1.0,
+            "invariant": "0.0"
+          },
+          {
+            "z": 100.0,
+            "invariant": "0.0"
+          }
+        ]
+      },
+      "not_a_theta_prediction": true,
+      "flavor_inputs": "Displayed prior benchmark, no RG running/refit"
+    }
+  ],
+  "claim_scope": "Exact algebraic obstruction to universal Hermitian-kernel protection; gauge matching remains uncomputed"
+}

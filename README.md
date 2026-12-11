@@ -14,7 +14,17 @@ distinct from external expert review.
 
 ## Read the work
 
-- [Round 005 report](round_005/REPORT.md): the current continuation, with a
+- [Round 006 report](round_006/REPORT.md): the current continuation, with an
+  exact stationary-Higgs completion of the scoped portal/up cancellation,
+  a complete one-loop local scalar curvature calculation, a mass-preserving
+  deformation and local continuation for every $0<\delta\le1$ along that
+  specified family at a stated gauge boundary,
+  an all-degree tree-quality window, and an exact charge-resolvent obstruction.
+  The vacuum branch supplies finite-regulator integral results and a connected
+  lattice reflection-positivity counterexample to its hard scalar-norm shortcut.
+- [Round 006 claim registry](round_006/claim_registry.json) and
+  [internal cross-review](round_006/REVIEW.md).
+- [Round 005 report](round_005/REPORT.md): the previous continuation, with a
   scoped one-radiative-order strong-CP zero, an all-degree conditional tree-quality
   bound and a lower messenger-scale branch, a finite two-loop kernel and another
   factorization zero, plus corrected vacuum global equations and a small-spectrum
@@ -50,9 +60,9 @@ distinct from external expert review.
 
 | Landmark | Checked results | What remains unresolved |
 | --- | --- | --- |
-| Cosmological constant, PC-109 | Prior conditional instability theorem; conditional fixed-sector additive-shift identity; corrected global quantum equations; explicit scalar-composite obstruction to a small-spectrum shortcut | Selected flux data; renormalized composite constraints, all vertices and full off-shell gravity spectrum; Lorentzian and ultraviolet completion; viable hidden-field content |
+| Cosmological constant, PC-109 | Prior conditional instability theorem; conditional fixed-sector additive-shift identity; corrected global quantum equations; scalar-composite control obstruction; exact finite-mode quadratic integral and connected hard-norm reflection-positivity counterexample | Selected flux data; matched renormalized composites; complete off-shell gravity spectrum; a Lorentzian completion resolving the hard-constraint obstruction; ultraviolet completion |
 | Quantum measurement, PC-308 | Prior finite apparatus results; established Bell law applied to arbitrary finite interacting Hamiltonians and a programmed X/Z apparatus; explicit noninvasive-feedback signalling counterexample | An original empirically discriminating or regulator-independent physical completion; the broad finite law is adopted prior art |
-| Strong CP, PC-2 | Anomaly-free tree embedding; scoped renormalizable one-radiative-order zero; all-degree conditional derivative-free tree-quality bound; lower-scale messenger branch; two specified two-loop zeros and a finite positive-mass kernel | Complete physical-angle matching, genuine linked and electroweak-suppressed higher-loop terms, quality insertions, scalar spectrum, running/refit, phenomenology and cosmology |
+| Strong CP, PC-2 | Anomaly-free tree embedding; scoped one-radiative-order zero; completed stationary-Higgs portal/up zero; complete local one-loop curvature and exact continuation at a stated boundary; conditional all-degree tree-quality window under a mass-preserving deformation; exact gauge-sensitive resolvent | Complete physical-angle matching, linked new-gauge and electroweak-suppressed terms, quality insertions and vacuum shifts, pole spectrum, running/refit, phenomenology and cosmology |
 
 The original positive vacuum-energy minimum is a result for an **assumed
 potential**. The motivating exactly projectable action does not have the
@@ -90,6 +100,18 @@ below 1.1253e-13 and a checked one-radiative-order zero for the aligned
 **renormalizable** theory. The latter excludes generic quality insertions;
 neither result bounds the uncomputed higher-loop sum.
 
+Round 006 completes the specified gaugeless Higgs-potential mass-sector
+calculation: the additional charged-Goldstone cubics cancel the earlier
+common-mass remainder at the stationary vacuum, including arbitrary tree
+neutral-scalar mixing. A complete one-loop potential gives positive local
+curvature, and a separately stated zero-hypercharge-mixing boundary admits an
+exact continuation across a mass-preserving coupling deformation. At a tenfold
+singlet-vev enlargement the conditional all-degree tree-quality bound is
+1.12522e-11. Gauge and surviving Standard Model/heavy-fermion matching remain
+open. The new vacuum hard-norm prescription fails an exact fixed-background
+reflection-positivity test; its reduced stationary point is not promoted to a
+unitary physical solution.
+
 ## Reproduce
 
     python -m pip install -r requirements.txt
@@ -98,12 +120,13 @@ neither result bounds the uncomputed higher-loop sum.
     python round_003/run_all.py
     python round_004/run_all.py
     python round_005/run_all.py
+    python round_006/run_all.py
 
 The runner downloads nothing. The original published glass figure data are
 included with pinned provenance and individual hashes. Source papers are linked,
-not redistributed. The five rounds contain ten, eight, six, five and five calculation
+not redistributed. The six rounds contain ten, eight, six, five, five and ten calculation
 scripts respectively. The latest local results are in the
-[round-005 verification summary](round_005/verification_summary.json).
+[round-006 verification summary](round_006/verification_summary.json).
 [GitHub Actions](https://github.com/WillyNilsson/physics-landmark-research/actions)
 records fresh combined runs and preserves their actual outputs. The
 [baseline CI record](round_002/BASELINE_CI.json) also contains the independently

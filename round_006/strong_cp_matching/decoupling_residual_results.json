@@ -1,0 +1,117 @@
+{
+  "claim": "Exact mapping of the decoupled surviving fermion/SM sector to a three-down-singlet Nelson-Barr theory",
+  "symbolic": {
+    "colored_mass_products_invariant_under_scaling": true,
+    "heavy_block_determinant": "MD*MF**2",
+    "full_down_determinant": "MD*MF**2*d1*d2*d3",
+    "exact_down_rephasing": "diag(1,i,1,1,1,i) on both down L and R",
+    "transformed_down_matrix": [
+      [
+        "d1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "d2",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "d3",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "MD",
+        "-u",
+        "-u"
+      ],
+      [
+        "f",
+        "0",
+        "0",
+        "0",
+        "MF",
+        "0"
+      ],
+      [
+        "0",
+        "f",
+        "0",
+        "0",
+        "0",
+        "MF"
+      ]
+    ],
+    "transformed_down_matrix_real": true,
+    "note": "Extend the second-family rephasing vectorially to u_R as well as the up component of Q_L; the full color transformation then has no anomalous phase. Yu generally becomes complex.",
+    "pure_down_heavy_CP_odd_invariants": "0 exactly in this aligned texture"
+  },
+  "kinetic_mixing": {
+    "canonical_massive_vector_current": "JA*delta*gA/sqrt(1 - chi**2) - JY*chi*gY/sqrt(1 - chi**2)",
+    "fixed_hypercharge_mixing_delta_zero_current": "-JY*chi*gY/sqrt(1 - chi**2)",
+    "hypercharge_mixing_scaled_with_delta_limit": "0",
+    "canonical_mass_squared": "-m0**2/(chi**2 - 1)",
+    "consequence": "The pure-SM-boson limit requires hypercharge/new-vector kinetic mixing to vanish too. The parent homothety scales it with delta; new/new mixing may stay fixed."
+  },
+  "diagnostics": {
+    "reference_MF_GeV": "100000.0",
+    "reference_f_GeV": "10000.0",
+    "reference_eta_magnitude_GeV": "22167.269040196351392326289326279",
+    "reference_MD_GeV": "392.48726630345465835229316766041",
+    "H_zero_heavy_singular_masses_GeV": [
+      "3002.5304088063888886470633986765",
+      "100498.7562112089027021926491276",
+      "105232.66836301025127546955870083"
+    ],
+    "exotic_E_mass_GeV": "10000.0",
+    "right_heavy_vectors_orthonormality_error": "2.8215050037271633507549131600842e-83",
+    "YB_frobenius_norm_squared": "0.000000063968499904648842494918045532706",
+    "YB_operator_norm": "0.00025271107745788925170642762695809",
+    "YB_column_norms": [
+      "0.00025060305543592216552330282888015",
+      "0.000025236342243379769500835222453699",
+      "0.000023015984467408084409223225711527"
+    ],
+    "YB_third_Q_row": "0 exactly",
+    "leading_left_heavy_mixing_frobenius_norm_squared": "2.1078758412891702360788950333396e-10",
+    "Hu_12": "-0.000017123690786779128761908810130779",
+    "Im_Ya_dagger_comm_Hd_Hu_Ya": [
+      "5.1116483135789568218543821563426e-20",
+      "-8.0786274568485935943999059391999e-24",
+      "4.3116882703985698960342792341533e-22"
+    ],
+    "Im_trace_comm_YBHuYB_YBYB_log_M2": "3.5886855505793138052015611333843e-21",
+    "Im_trace_comm_YBHuYB_YBYB_M2_over_MF2": "5.1539573335372576614552849580902e-22",
+    "pure_heavy_Im_H12H23H31_numerical_residual": "0.0",
+    "all_diagnostics_unchanged_under_fixed_mass_scaling": true,
+    "warning": "The CP-odd values are representative invariants with specified weight functions, not loop coefficients, theta predictions or upper bounds."
+  },
+  "literature_scope": {
+    "primary": "Valenti and Vecchi, arXiv:2105.09122v2, sections 2.2-2.3 and appendix B",
+    "applicable": "Absence of nondecoupling analytic two-loop terms with any number of down-singlet mediators in the surviving renormalizable SM-plus-VLQ sector.",
+    "not_implied": "Absence of vev-suppressed/nonanalytic two-loop W/Z/Higgs terms, absence of mixed three-loop invariants, or a numerical total-angle bound."
+  },
+  "unchanged_SM_interactions": [
+    "gluon, photon and hypercharge couplings of all colored fermions",
+    "weak currents induced by fixed Higgs/heavy mixing",
+    "Yd,Yu,YB and the ordinary Higgs self-coupling"
+  ],
+  "not_computed": [
+    "model-specific irreducible loop functions",
+    "full two-loop broken-electroweak matching",
+    "a rigorous total theta bound"
+  ]
+}

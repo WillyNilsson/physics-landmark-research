@@ -1,0 +1,6 @@
+PASS 29 exact and numerical checks
+Connected local delta-shell reflection norm: -Phi^2/60
+Positive canonical mixtures preserve RP but do not implement a sharp action shell.
+Conditional baseline: L=1, R=1.07118075632078579e-13, N=0.196992651567597073
+Fixed-flux Hessian=0.751461818651067998
+The conditional gravitational saddle does not cure the positivity obstruction.

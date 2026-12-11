@@ -1,0 +1,27 @@
+[
+  {
+    "name": "general_gauge_potential",
+    "url": "https://arxiv.org/pdf/1808.07615v1",
+    "bytes": 504323,
+    "sha256": "1db9db294898bc590f664214856f3e009e0278737cc1f1af3bb6962b5e5287e1"
+  },
+  {
+    "name": "goldstone_resummation",
+    "url": "https://arxiv.org/pdf/1406.2355v2",
+    "bytes": 277259,
+    "sha256": "ec0172d1dc3494e525f27bb770ee42e5a0ed245b4b72e782540b6ee2dec7de39"
+  },
+  {
+    "name": "grand_unified_nelson_barr",
+    "url": "https://link.springer.com/article/10.1140/epjc/s10052-018-6388-6",
+    "access": "Primary publisher full text, Section 4.2 and equation 4.11 read through search-service browser on 2026-12-11",
+    "use": "Known mixed new-U(1)/up-Higgs two-loop class; no coefficient imported"
+  },
+  {
+    "name": "multiple_u1_rge",
+    "url": "https://arxiv.org/pdf/hep-ph/0212152v2",
+    "bytes": 108257,
+    "sha256": "2d18f4cb6e0dece6da8f2296e86dd31df3e22020b92b4e37235e1a9bcff1997f",
+    "use": "Equations 22-23 abelian kinetic-mixing beta functions; homothety power counting"
+  }
+]

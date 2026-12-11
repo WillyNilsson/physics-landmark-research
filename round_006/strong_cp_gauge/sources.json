@@ -1,0 +1,17 @@
+{
+  "read_date": "2026-12-11",
+  "sources": [
+    {
+      "title": "A grand-unified Nelson–Barr model",
+      "authors": "Jakob Schwichtenberg, Paul Tremper, Robert Ziegler",
+      "year": 2018,
+      "url": "https://link.springer.com/article/10.1140/epjc/s10052-018-6388-6",
+      "doi": "10.1140/epjc/s10052-018-6388-6",
+      "sections_used": ["4.2, gauge contributions, equation (4.11)"],
+      "claim_used": "New heavy gauge/up-Higgs graphs can generate two-loop strong-CP corrections in a distinct Nelson–Barr model. Its coefficient is not imported into this work.",
+      "read_method": "Primary journal full-text page opened and relevant section retrieved"
+    }
+  ],
+  "new_derivation_source": "Explicit displayed mass matrix and elementary Schur-complement algebra; no external loop coefficient imported",
+  "benchmark_source": "Published repository round005 input, with all displayed decimals taken literally"
+}

@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-11",
+  "checks_passed": 9,
+  "checks": [
+    "integral_matches_independent_noncentral_chi_formula",
+    "integral_matches_independent_folded_normal_formula",
+    "integral_matches_zero_variance_limit",
+    "all_five_total_covariances_positive_while_winding_normal_part_negative",
+    "all_five_exact_integrals_satisfy_independent_Lipschitz_bound",
+    "incomplete_gamma_series_tail_bounded",
+    "bare_UV_growth_and_decreasing_large_cutoff_difference_bound",
+    "formal_subtracted_quartic_coefficient_remains_minus_eleven",
+    "full_support_real_derivatives_include_open_timelike_box"
+  ],
+  "status": "exact positive-covariance regulated insertion; renormalized original theory unresolved",
+  "parameters": {
+    "C": "0.0787970606270388291972103202562207264352788",
+    "N": "0.196992651567597072993025800640551816088197",
+    "L": "1.0",
+    "background_norm": "1.0"
+  },
+  "independent_limit_checks": {
+    "noncentral_chi_difference": "6.11747293874861674379090072742801333346984e-56",
+    "folded_normal_difference": "0.0"
+  },
+  "bare_regulated_table": [
+    {
+      "cutoff_times_L": "3.0",
+      "a_uncompact": "0.440718806500166223834145710140369224546544",
+      "a_winding": "0.214847076331760217443679521939105170538443",
+      "b_winding": "-0.394330203487344355772628242925381027056899",
+      "a_total": "0.655565882831926441277825232079474395084988",
+      "b_total": "0.0463886030128218680615174672149881974896458",
+      "bare_compact_mean_norm": "1.8560290265685115955344305022260678341381",
+      "bare_uncompact_mean_norm": "1.70992962897462701480612803717408853706095",
+      "bare_difference": "0.146099397593884580728302465051979297077157",
+      "rigorous_coupling_bound": "0.534953189417155613914579103411862046753738",
+      "positive_series_remainder_bound": "8.30640139944600793483082178421547563711473e-430",
+      "interpretation": "bare regulated composite difference, not a matched renormalized source"
+    },
+    {
+      "cutoff_times_L": "5.0",
+      "a_uncompact": "5.66768012474493600609755285674343138562943",
+      "a_winding": "0.388989349266467600414400344307988959375537",
+      "b_winding": "-1.44654543088245175944387483971058267024269",
+      "a_total": "6.05666947401140360651195320105142034500497",
+      "b_total": "4.22113469386248424665367801703284871538674",
+      "bare_compact_mean_norm": "5.16422200929396495717814760628789701810706",
+      "bare_uncompact_mean_norm": "5.1541885787318294603859688103302206376753",
+      "bare_difference": "0.0100334305621354967921787959576763804317598",
+      "rigorous_coupling_bound": "0.36358213441178672251565394726640409532471",
+      "positive_series_remainder_bound": "8.56032094147446599148710476696082591230238e-1195",
+      "interpretation": "bare regulated composite difference, not a matched renormalized source"
+    },
+    {
+      "cutoff_times_L": "8.0",
+      "a_uncompact": "59.4299335448454601752974758431260030861777",
+      "a_winding": "0.399997708129587504434264629015260635190471",
+      "b_winding": "-1.59992395293879978631664826853019881531237",
+      "a_total": "59.8299312529750476797317404721412637213681",
+      "b_total": "57.8300095919066603889808275745958042708653",
+      "bare_compact_mean_norm": "16.4301373017412621492754465585280675208849",
+      "bare_uncompact_mean_norm": "16.4301349733553032629851394661093605313472",
+      "bare_difference": "0.0000023283859588862903070924187069895376930544",
+      "rigorous_coupling_bound": "0.116612958317381932125602327980173842557935",
+      "positive_series_remainder_bound": "3.93687225849992926626451640128815912821585e-3061",
+      "interpretation": "bare regulated composite difference, not a matched renormalized source"
+    },
+    {
+      "cutoff_times_L": "10.0",
+      "a_uncompact": "181.365763991837952195121691415789804340142",
+      "a_winding": "0.399999999465421836834002677174738527002166",
+      "b_winding": "-1.59999997267371185388642704944633064551612",
+      "a_total": "181.765763991303374031955694092964542867144",
+      "b_total": "179.765764019164240341235264366343473694626",
+      "bare_compact_mean_norm": "28.669874624248611288718006575077728505043",
+      "bare_uncompact_mean_norm": "28.6698745944713397188890795870664971257893",
+      "bare_difference": "0.0000000297772715698289269880112313792536327549824",
+      "rigorous_coupling_bound": "0.0665256035305810008359938150293092643233675",
+      "positive_series_remainder_bound": "2.31658007361404113661263530804932967227739e-4784",
+      "interpretation": "bare regulated composite difference, not a matched renormalized source"
+    },
+    {
+      "cutoff_times_L": "20.0",
+      "a_uncompact": "5803.70444773881447024389412530527373888454",
+      "a_winding": "0.399999999999999999999999999999999999999989",
+      "b_winding": "-1.5999999999999999999999999999999999999978",
+      "a_total": "5804.10444773881447024389412530527373888454",
+      "b_total": "5802.10444773881447024389412530527373888454",
+      "bare_compact_mean_norm": "162.094739456516481823453193833221946915081",
+      "bare_uncompact_mean_norm": "162.09473945651142725742721808702982086452",
+      "bare_difference": "0.00000000000505456602597574619212605056110613291768126",
+      "rigorous_coupling_bound": "0.0117412626081048097381729246602117003879334",
+      "positive_series_remainder_bound": "3.80132045810011589742420828423164922226511e-19147",
+      "interpretation": "bare regulated composite difference, not a matched renormalized source"
+    }
+  ],
+  "formal_winding_only_series_terms_through_three_loops": [
+    "1.0",
+    "0.8",
+    "-1.76",
+    "11.52"
+  ],
+  "timelike_open_box_upper_bound_in_units_background_squared": "-69/25",
+  "scope_limits": [
+    "The proper-time cutoff covariance is positive, but no claim is made that this nonlocal regulator itself satisfies reflection positivity.",
+    "A finite difference of bare composite expectations is not the renormalized global source used in the earlier dimensional-subtraction expansion.",
+    "The entire composite-operator matching prescription is additional input.",
+    "No correct Lorentzian contour enforcing the original foliation domain has been constructed.",
+    "The result neither repairs nor disproves every possible renormalized foliation theory."
+  ],
+  "script_sha256": "da21db41c40fe6d03e799466087461da4a58f2178d603e24d2e2d2cfe1d43da3"
+}

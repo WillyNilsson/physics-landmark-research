@@ -1,0 +1,46 @@
+{
+  "recorded_utc": "2026-12-11T13:12:12.426194+00:00",
+  "problem": "PC-000109",
+  "primary_paper": {
+    "title": "A Lapse in the Cosmological Constant Problem with Bulk Dynamics",
+    "authors": [
+      "Justin Khoury",
+      "Benjamin Muntz",
+      "Antonio Padilla"
+    ],
+    "arxiv": "2608.12460v1",
+    "version_date": "2026-08-12",
+    "abstract_url": "https://arxiv.org/abs/2608.12460",
+    "full_pdf_url": "https://arxiv.org/pdf/2608.12460",
+    "sections_read": "IV through VII, including equations 5.9,5.17-5.23,5.36,5.46,5.51,5.63-5.66,6.16-6.18 and discussion"
+  },
+  "other_primary_urls_opened": [
+    "https://arxiv.org/abs/1505.01492",
+    "https://arxiv.org/abs/2611.12765"
+  ],
+  "catalogue_row_file": "PC109_current_statement.json",
+  "cached_input_hashes": [
+    {
+      "file": "lapse_bulk_2026.pdf",
+      "role": "Primary full paper reused from prior local cache",
+      "bytes": 508214,
+      "sha256": "f84100f78c788db20b4ced67c6a62ec9bece961d2dd16ac28bcc158505066fca",
+      "cache_round": "001"
+    },
+    {
+      "file": "lapse_bulk_2026.txt",
+      "role": "Text extraction used to locate and read equations",
+      "bytes": 156538,
+      "sha256": "fe829c3209f82cb57df173204b752dbd53839beb473e3dd157a6f3dae0c9d77f",
+      "cache_round": "001"
+    },
+    {
+      "file": "results.json",
+      "role": "Round-001 conditional-potential numerical input, read only",
+      "bytes": 12090,
+      "sha256": "4e762fcef817dd01c778a79302e95e9534e2084ad2d4174747dd254761f842e4",
+      "cache_round": "001"
+    }
+  ],
+  "scope": "PDF cache is a research input, not a newly authored deliverable or necessarily part of the publication bundle. No novelty or full-solution claim."
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "name": "nb_eft_2025",
+    "url": "https://arxiv.org/html/2506.03257v2",
+    "bytes": 1257782,
+    "sha256_raw": "1ffe327ba8e17ea61bd44962d872ffc4b21e5d129614036a3c32cf015a3daf06",
+    "text_chars": 163909
+  },
+  {
+    "name": "nb_challenges_2015",
+    "url": "https://arxiv.org/html/1506.05433v2",
+    "bytes": 254212,
+    "sha256_raw": "58aeff8df968cf21947b30b135063c68b6b5b1b09862bf09dab75c0fd842bf4f",
+    "text_chars": 57393
+  },
+  {
+    "name": "susy_2002",
+    "url": "https://arxiv.org/html/hep-ph/0201251v1",
+    "bytes": 429479,
+    "sha256_raw": "c053897fb3f2f11b5dc50199018ca6459b14d2060135eff0f9ccb9e1f2909147",
+    "text_chars": 80353
+  },
+  {
+    "name": "cp4_2019",
+    "url": "https://arxiv.org/html/1901.02024v2",
+    "bytes": 343799,
+    "sha256_raw": "9323b66cc12649486f89346bf5c4874b2c681c375654f5e3fed87f37e4606875",
+    "text_chars": 49062
+  },
+  {
+    "name": "vecchi_2014",
+    "url": "https://arxiv.org/html/1412.3805v1",
+    "bytes": 419951,
+    "sha256_raw": "f4af825ff99d0fd7408a3337bf8d11d6f2b44ab09111e7031b50059e780e0421",
+    "text_chars": 70351
+  },
+  {
+    "name": "nb_parameterization_2020",
+    "url": "https://arxiv.org/pdf/2004.11318",
+    "bytes": 4784607,
+    "sha256_raw": "db10e3d452dc47d19431532df620051831dbb38d05a26b7117f529cadb58d9b5",
+    "pdftotext_exit": 0
+  },
+  {
+    "name": "nb_orthogonal_2024",
+    "url": "https://arxiv.org/pdf/2405.06744",
+    "bytes": 675303,
+    "sha256_raw": "5a1fd0fb4e9fe0adc7f12b47d21b1d7a25b2c0da291967aa15c704f03f3bc6f6",
+    "pdftotext_exit": 0
+  },
+  {
+    "name": "nb_irreducible_2021",
+    "url": "https://arxiv.org/pdf/2105.09122",
+    "bytes": 1865785,
+    "sha256_raw": "cb4b353e829498c3568b22d597091d2d76a7f78aa85ead5d71be4515c5c45b8c",
+    "pdftotext_exit": 0
+  }
+]

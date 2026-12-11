@@ -1,0 +1,96 @@
+{
+  "repository": "WillyNilsson/physics-landmark-research",
+  "commit": "531aa99bb49790c96ebeaca0fc1c528bd7148b5e",
+  "run_url": "https://github.com/WillyNilsson/physics-landmark-research/actions/runs/48786864930",
+  "run_id": 48786864930,
+  "job_id": 149989378572,
+  "job_conclusion": "success",
+  "evidence": "Workflow jobs API plus actual job log. Calculation summary extracted below; this is not a full conversation or tool trajectory.",
+  "verification_summary": {
+    "recorded_utc": "2026-12-11T12:55:31.775261+00:00",
+    "status": "all included scripts passed",
+    "scope": "Reproducibility of stated calculations only. No official checker verdict, Lean formalization, novelty certification or full landmark solution is implied.",
+    "scripts": [
+      {
+        "script": "strong_cp/explore_sector_cutoffs.py",
+        "exit_code": 0,
+        "elapsed_seconds": 3.141,
+        "script_sha256": "150706bedbb9d6f8fca12a97904056456fc456cd9985e2e499b9db30acab5ff9",
+        "stdout_file": "verification/strong_cp__explore_sector_cutoffs.py.stdout.txt",
+        "stdout_sha256": "fe4543123cdcbde1ff1f5735e5cbf641fea552d4cfc06414ef6ddec06c2a7bc3"
+      },
+      {
+        "script": "strong_cp/explore_flavor_transport.py",
+        "exit_code": 0,
+        "elapsed_seconds": 5.444,
+        "script_sha256": "94fd2833987c5f84e42c86a9dd6d3fe547bca31fde5010db645fd917c1c83f9b",
+        "stdout_file": "verification/strong_cp__explore_flavor_transport.py.stdout.txt",
+        "stdout_sha256": "48cc3380328476fb7e71f430bf1e04dc1c2fd8a1dc8bcca7a3122cf050c2b3f9"
+      },
+      {
+        "script": "measurement/verify.py",
+        "exit_code": 0,
+        "elapsed_seconds": 4.354,
+        "script_sha256": "44902f1782dec62b1694ec8dd72f9140134731163e20d7f67e4fd866f9e2f845",
+        "stdout_file": "verification/measurement__verify.py.stdout.txt",
+        "stdout_sha256": "382f7845100a5eeb97623c3e209f6f495bf72150ec01cce6be0f6a8123ecdd30"
+      },
+      {
+        "script": "measurement/audit_record_rates.py",
+        "exit_code": 0,
+        "elapsed_seconds": 3.129,
+        "script_sha256": "0d48dc02f20f833cc45df3974ffbb4a860ead7261b59067789e68ff2769c0663",
+        "stdout_file": "verification/measurement__audit_record_rates.py.stdout.txt",
+        "stdout_sha256": "aa92288e91fd40c984417144cdefb1e21d0397596412994ba856c66a672f1bd6"
+      },
+      {
+        "script": "measurement/verify_cycle_tradeoff.py",
+        "exit_code": 0,
+        "elapsed_seconds": 2.788,
+        "script_sha256": "0cab060839b7fad087e985409caf2d74cbc4235478fd6c27a6bab83e2505a6a8",
+        "stdout_file": "verification/measurement__verify_cycle_tradeoff.py.stdout.txt",
+        "stdout_sha256": "3f0d833e206d7c67407f982119206abac3eefddcd60469e653ed362ab150ce9e"
+      },
+      {
+        "script": "glass/verify_resolvent.py",
+        "exit_code": 0,
+        "elapsed_seconds": 1.566,
+        "script_sha256": "9e90667238b15952211d03ccd9fc802ca2fd3f5b57f2a719497e6580fe1ed149",
+        "stdout_file": "verification/glass__verify_resolvent.py.stdout.txt",
+        "stdout_sha256": "6202de4bce8d5646e08e9862cec8cb9915b43a517d546de94b8b6a7bd96273aa"
+      },
+      {
+        "script": "glass/analyze_published_clocks.py",
+        "exit_code": 0,
+        "elapsed_seconds": 1.129,
+        "script_sha256": "2c38afcfc38109533aa2d2769df588bb3730d65d79d69bd23e5f93adf4afe93e",
+        "stdout_file": "verification/glass__analyze_published_clocks.py.stdout.txt",
+        "stdout_sha256": "cdcb2a7209ca4e08127441482da243072f7969a72032a3801aff23848d511a10"
+      },
+      {
+        "script": "vacuum_energy/verify_vacuum_leads.py",
+        "exit_code": 0,
+        "elapsed_seconds": 3.132,
+        "script_sha256": "fbf005725d04a793556c27a952d78e14e1bf6dad2975d5eb84075f23ad4e2528",
+        "stdout_file": "verification/vacuum_energy__verify_vacuum_leads.py.stdout.txt",
+        "stdout_sha256": "8a0b309b30aba27c8522c5c07a982cf428b87d8831baaabd323b72c10f08aa28"
+      },
+      {
+        "script": "vacuum_energy/audit_two_threshold.py",
+        "exit_code": 0,
+        "elapsed_seconds": 0.123,
+        "script_sha256": "6ccfc54066d904e262feee0ae1abca99dab42ed3d884231fd4abe350c0dc51db",
+        "stdout_file": "verification/vacuum_energy__audit_two_threshold.py.stdout.txt",
+        "stdout_sha256": "141e4ea19c9acd103ca6b4af1440173e070016bca5ab4a1737b12effaad52f17"
+      },
+      {
+        "script": "yang_mills/verify_transfer.py",
+        "exit_code": 0,
+        "elapsed_seconds": 0.635,
+        "script_sha256": "68d1d7e305dd8fc5445f614ac658bd5c1431a2939b3e1c2ee5b74ccd6dea8eb6",
+        "stdout_file": "verification/yang_mills__verify_transfer.py.stdout.txt",
+        "stdout_sha256": "1ad21b4f3aa53983e84f4f4aa4bdd2fda6ae71b7dc01204a76902b98be4d662d"
+      }
+    ]
+  }
+}

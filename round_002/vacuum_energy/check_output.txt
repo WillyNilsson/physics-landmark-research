@@ -1,0 +1,82 @@
+{
+  "problem": "PC-109",
+  "round": 2,
+  "claim": "Restricted action-compatibility results; no full solution and no confirmed novelty",
+  "versions": {
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "symbolic": {
+    "product_equations": [
+      "R/4 - f2/2 - k*(L*V + W)/L",
+      "R/2 - f2/2 - k*(V + W1)"
+    ],
+    "product_solution": {
+      "R": "(4*L*W1*k - 4*W*k)/L",
+      "f2": "(-2*L*V*k + 2*L*W1*k - 4*W*k)/L"
+    },
+    "physical_effective_density": "L*W1 - W",
+    "stationary_W_background": {
+      "R4": "4*W*k/L",
+      "f_squared": "-2*V*k"
+    },
+    "quadratic_softening": {
+      "P": "Xi**2/(2*K)",
+      "shift_difference": "Delta**2/(2*K) + Delta*Xi/K",
+      "field_dependent_shift_derivative": "Delta/K",
+      "auxiliary_elimination": "K*(q - 1)**2/2",
+      "Jordan_potential": "-K*(-L + eta)**2/(2*L) + L*rho_f + V*eta",
+      "eta_on_homogeneous_background": "L*(K + V)/K",
+      "flat_flux_density": "-V - V**2/(2*K)",
+      "Jordan_second_derivative_at_fixed_eta": "(-K**2 - 2*K*V - V**2)/(K*L)",
+      "conditional_canonical_radion_mass_squared": "-2*k*(K**2 + 2*K*V + V**2)/(3*K)",
+      "two_point_shift_contrast_exact": "1/40",
+      "with_finite_W_background": {
+        "R": "(4*L*W1*k - 4*W*k)/L",
+        "rho_f": "(-2*K*L*V + 2*K*L*W1 - 4*K*W - L*V**2)/(2*K*L)"
+      },
+      "fixed_metric_khoron_quadratic_density": "py**2*(K*(K + 2*V) + V**2)/(2*K)",
+      "khoron_quadratic_tangential_coefficient": "0",
+      "tangential_vacuum_stress_coefficient": "-V - V**2/(2*K) + chi**2/(2*K)",
+      "normal_vacuum_stress_coefficient": "-V - chi - V**2/(2*K) - V*chi/K - chi**2/(2*K)",
+      "dynamical_matter_stress_multiplier": "1 + (V + chi)/K"
+    },
+    "counterterm_repair": {
+      "density": "Lam + Lm*q + Xi*(q - 1) - P(-Lam + Xi)",
+      "in_chi_variables": "Lam*q + Lm*q + chi*q - chi - P(chi)",
+      "shift_residual": "0",
+      "unselected_residual_parameter": "d=V-Lambda",
+      "flat_background_relation": "Eq(d + rho_f + d**2/(2*K), 0)",
+      "possible_residual_roots": [
+        "-K - sqrt(K*(K - 2*rho_f))",
+        "-K + sqrt(K*(K - 2*rho_f))"
+      ]
+    },
+    "scope": "Background and restricted-action identities only. Original exact projectability lacks the ordinary local radion. Softened-mode mass is conditional on the usual positive circle-radion kinetic term; all constraint/khoron modes are not audited."
+  },
+  "old_candidate_background": {
+    "units": "dimensionless illustrative normalization m=B=kappa_5^2=1; not a cosmological prediction",
+    "V_bulk": "-1.0",
+    "a": "1.0e-40",
+    "r": "1.00649800458406713214808965898563177187581488",
+    "L": "109.69660929507235604539604831599167172410622303573554373005677706",
+    "W": "7.6533577478071448517945149103458480889145021170289783342238178426e-56",
+    "W_prime": "1.3953681516664597077285999427450028860352706054096523852178943624e-57",
+    "R4": "2.7907363033329194154571998854900057720705412108193047704357887248e-57",
+    "curvature_times_L_squared": "3.3581895786264611140696244544647169860926659533831468934502903548e-53",
+    "flux_squared": "2.0",
+    "metric_equation_residual": "0.0",
+    "lapse_equation_residual": "9.6814797871232956820450765832158796189255479801219771637194073534e-122",
+    "meaning": "The round-001 stationary point satisfies the constant-product background equations with real flux when V_bulk=-1. This does not create an admissible local radius perturbation in the exactly projectable theory.",
+    "softened_background": {
+      "K": "-2.0",
+      "Q0": "1.5",
+      "eta": "164.54491394260853406809407247398750758615933455360331559508516559",
+      "flux_density": "1.25",
+      "metric_residual": "-2.8242199570143159586528430372100687017420866854041761146288463518e-122",
+      "lapse_residual": "-3.1189992627236200820864347841260954058292706938931814877146277285e-174",
+      "conditional_added_radion_mass_squared": "3.0",
+      "caveat": "Arbitrary dimensionless parameters used to test algebra. The full khoron/metric spectrum, EFT cutoff and quantum action are not established."
+    }
+  }
+}

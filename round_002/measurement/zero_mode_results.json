@@ -1,0 +1,78 @@
+{
+  "scope": "Known Ising strong zero mode; exact energy and architecture applications, no foundational solution",
+  "edge_modes": [
+    {
+      "n": 1,
+      "q": "1/2",
+      "normalization": "1",
+      "coherent_energy_defect_at_gamma_1": "1",
+      "coherent_defect_numeric": 1.0,
+      "independent_source_rate_in_X_product_state": "1",
+      "local_Z1_error": "0",
+      "all_exact": true
+    },
+    {
+      "n": 2,
+      "q": "1/2",
+      "normalization": "2*sqrt(5)/5",
+      "coherent_energy_defect_at_gamma_1": "sqrt(5)/5",
+      "coherent_defect_numeric": 0.4472135954999579,
+      "independent_source_rate_in_X_product_state": "1",
+      "local_Z1_error": "1/2 - sqrt(5)/5",
+      "all_exact": true
+    },
+    {
+      "n": 3,
+      "q": "1/2",
+      "normalization": "4*sqrt(21)/21",
+      "coherent_energy_defect_at_gamma_1": "sqrt(21)/21",
+      "coherent_defect_numeric": 0.2182178902359924,
+      "independent_source_rate_in_X_product_state": "1",
+      "local_Z1_error": "1/2 - 2*sqrt(21)/21",
+      "all_exact": true
+    },
+    {
+      "n": 4,
+      "q": "1/2",
+      "normalization": "8*sqrt(85)/85",
+      "coherent_energy_defect_at_gamma_1": "sqrt(85)/85",
+      "coherent_defect_numeric": 0.10846522890932808,
+      "independent_source_rate_in_X_product_state": "1",
+      "local_Z1_error": "1/2 - 4*sqrt(85)/85",
+      "all_exact": true
+    },
+    {
+      "n": 5,
+      "q": "1/2",
+      "normalization": "16*sqrt(341)/341",
+      "coherent_energy_defect_at_gamma_1": "sqrt(341)/341",
+      "coherent_defect_numeric": 0.05415303610738823,
+      "independent_source_rate_in_X_product_state": "1",
+      "local_Z1_error": "1/2 - 8*sqrt(341)/341",
+      "all_exact": true
+    }
+  ],
+  "proper_interval_local_commutants": [
+    {
+      "region_zero_based": [
+        0,
+        1
+      ],
+      "commutant_dimension": 1
+    },
+    {
+      "region_zero_based": [
+        1
+      ],
+      "commutant_dimension": 1
+    },
+    {
+      "region_zero_based": [
+        1,
+        2
+      ],
+      "commutant_dimension": 1
+    }
+  ],
+  "all_assertions_passed": true
+}

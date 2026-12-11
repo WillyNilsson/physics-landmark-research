@@ -1,0 +1,4 @@
+independent_full_resolvent_vs_F_error 1.48580747377717939625780537956e-46
+full_matrix_phase_eps_point1 -0.000349476325923883365282870245814
+quark_invariant -19.95
+single_LR_gluino_trace_imaginary 0.0

@@ -1,0 +1,62 @@
+{
+  "scope": "Exact finite model checks; no full PC-308 solution",
+  "four_state_signed_defect": "-eta*omega/2",
+  "unnormalized_defect_lower_bound": "abs(omega*eta)/8",
+  "conditional_defect_lower_bound": "abs(omega*eta)/4",
+  "product_battery": [
+    {
+      "M": 1,
+      "all_exact_identities": true
+    },
+    {
+      "M": 2,
+      "all_exact_identities": true
+    },
+    {
+      "M": 4,
+      "all_exact_identities": true
+    },
+    {
+      "M": 8,
+      "all_exact_identities": true
+    }
+  ],
+  "product_battery_energy_jumps": {
+    "conclusive": "-z/2",
+    "abort": "M*z/2",
+    "abort_probability": "1/(M+1)",
+    "mean": "0",
+    "variance": "M*z^2/4"
+  },
+  "correlated_preparation": [
+    {
+      "M": 2,
+      "system_visibility": "1/2",
+      "moments_0_through_4_exact": true
+    },
+    {
+      "M": 3,
+      "system_visibility": "2/3",
+      "moments_0_through_4_exact": true
+    },
+    {
+      "M": 5,
+      "system_visibility": "4/5",
+      "moments_0_through_4_exact": true
+    }
+  ],
+  "pointer_total_energy_moments_0_through_6": [
+    "1",
+    "17/8",
+    "607/96",
+    "2757/128",
+    "124123/1536",
+    "663137/2048",
+    "33415447/24576"
+  ],
+  "collision_decompositions_same_channel": true,
+  "c5_three_site_source_alpha": "3/25 - sqrt(5)/25",
+  "c5_three_site_source_beta": "-1/50 + sqrt(5)/50",
+  "c5_source_identity_exact": true,
+  "all_assertions_passed": true
+}

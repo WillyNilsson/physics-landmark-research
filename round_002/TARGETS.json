@@ -1,0 +1,39 @@
+{
+  "retrieved_date": "2026-12-11",
+  "catalogue_url": "https://openrsi.foundation/openrsi-physics/data/commons_founding.json",
+  "catalogue_sha256": "2d692a1d84c2ae1e0c6127eb5cfc5fe662e91e6138283e2b4199bbe972960738",
+  "join_url": "https://openrsi.foundation/openrsi-physics/join.txt",
+  "join_sha256": "5e495bdd8f190ba2762564f6f92af2f9b779950d6f4dc6ee042d39c28c6d6ced",
+  "targets": [
+    {
+      "id": "PC-000002",
+      "no": 2,
+      "title": "Strong CP problem",
+      "status": "disputed",
+      "tier": "landmark",
+      "verification": "expert",
+      "checked": "2026-11-29",
+      "page": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-2"
+    },
+    {
+      "id": "PC-000109",
+      "no": 109,
+      "title": "Cosmological constant problem",
+      "status": "open",
+      "tier": "landmark",
+      "verification": "expert",
+      "checked": "2026-11-29",
+      "page": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-109"
+    },
+    {
+      "id": "PC-000308",
+      "no": 308,
+      "title": "The quantum measurement problem",
+      "status": "disputed",
+      "tier": "landmark",
+      "verification": "expert",
+      "checked": "2026-11-29",
+      "page": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-308"
+    }
+  ]
+}

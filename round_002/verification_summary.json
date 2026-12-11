@@ -1,0 +1,71 @@
+{
+  "recorded_utc": "2026-12-11T13:14:48.086855+00:00",
+  "status": "all included scripts passed",
+  "scope": "Reproducibility of stated calculations only. No official verdict, Lean formalization, novelty certification or full landmark solution is implied.",
+  "scripts": [
+    {
+      "script": "measurement/verify_energy_outcomes.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.365,
+      "script_sha256": "0ea05d462b31e96afb4474e924fef8a13f37937c5da7f4ce9266718a3269d9a8",
+      "stdout_file": "verification/measurement__verify_energy_outcomes.py.stdout.txt",
+      "stdout_sha256": "4cd9c7a0c0e85ea7acc67466cb6db7582e228c2d83d266eea43d5e3f67704b7a"
+    },
+    {
+      "script": "measurement/verify_zero_mode.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.466,
+      "script_sha256": "f27b5d657cf9e341289410c86c04cd9c6add6e7b456ab8d6770254cd766f78f3",
+      "stdout_file": "verification/measurement__verify_zero_mode.py.stdout.txt",
+      "stdout_sha256": "8c8b6548e6942306f0ac547d7b20a601be4905329bd4503b0f20b54f13ef64bf"
+    },
+    {
+      "script": "measurement/verify_source_span.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.0,
+      "script_sha256": "5b2877651a50039b5dd582e98097a3980ea20f264717eec41da13fc9b9178a61",
+      "stdout_file": "verification/measurement__verify_source_span.py.stdout.txt",
+      "stdout_sha256": "38dba63793e2db85bc61547b888b1dfe23b5c8c451b80e58675e82ce3d5cbc03"
+    },
+    {
+      "script": "strong_cp/verify_uv_leads.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.77,
+      "script_sha256": "56bbfb5b411d8b45a925c29df2c5727d45067c793667cf848a1c2b11f1b31f47",
+      "stdout_file": "verification/strong_cp__verify_uv_leads.py.stdout.txt",
+      "stdout_sha256": "79ad4b1a5c7af9976a683658291ecca7f9634df3c916698b26d15adf3949cb07"
+    },
+    {
+      "script": "strong_cp/verify_soft_threshold.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.609,
+      "script_sha256": "969dba24f34b04e955d051a0a3cce15013700aafdcfb334472db43bcaa471b3d",
+      "stdout_file": "verification/strong_cp__verify_soft_threshold.py.stdout.txt",
+      "stdout_sha256": "7d96bbc0c98918776c9873f6a54b85aacee9a061cef77b8697bba5640f322b6e"
+    },
+    {
+      "script": "vacuum_energy/verify_action_compatibility.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.004,
+      "script_sha256": "6923020eda45a2f647ca52a081a86a8a6ef461c90814a675cfdf65b369be6f2a",
+      "stdout_file": "verification/vacuum_energy__verify_action_compatibility.py.stdout.txt",
+      "stdout_sha256": "4aab47c12fb312eb714140b949d6aeb354e5853de4796706130c81c067d08cb8"
+    },
+    {
+      "script": "vacuum_energy/verify_radion_matter.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.76,
+      "script_sha256": "8b2dbcbb17605433c496656aec7b347cbfa552ecc3e24afd3507a8ce26cd4401",
+      "stdout_file": "verification/vacuum_energy__verify_radion_matter.py.stdout.txt",
+      "stdout_sha256": "ed8e04589b97ff5c2cb7f888f8a4733c0577f06fc741c15ad9c41c6001bdd7f5"
+    },
+    {
+      "script": "vacuum_energy/verify_softened_scalar.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.116,
+      "script_sha256": "c4b1eb242ef9d8efa6240f00fe8e89076c46a4e141a4d8fb742055a0f7abcdb5",
+      "stdout_file": "verification/vacuum_energy__verify_softened_scalar.py.stdout.txt",
+      "stdout_sha256": "4febb21f4bc89de2fd8c6b65c79e4850c77b3ff1a65e8450c7642908e905b31d"
+    }
+  ]
+}

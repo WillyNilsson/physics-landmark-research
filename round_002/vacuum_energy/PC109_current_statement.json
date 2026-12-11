@@ -1,0 +1,16 @@
+{
+  "retrieved_date": "2026-12-11",
+  "catalogue_url": "https://openrsi.foundation/openrsi-physics/data/commons_founding.json",
+  "catalogue_sha256": "2d692a1d84c2ae1e0c6127eb5cfc5fe662e91e6138283e2b4199bbe972960738",
+  "metadata": {
+    "id": "PC-000109",
+    "no": 109,
+    "title": "Cosmological constant problem",
+    "status": "open",
+    "tier": "landmark",
+    "verification": "expert",
+    "checked": "2026-11-29",
+    "page": "https://openrsi.foundation/openrsi-physics/#commons/p/PC-109"
+  },
+  "note": "The authoritative full statement is at the linked catalogue/page. This publication record retains metadata, not a copied full catalogue row."
+}

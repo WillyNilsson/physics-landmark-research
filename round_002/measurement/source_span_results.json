@@ -1,0 +1,357 @@
+{
+  "status": "All assertions passed",
+  "scope": "Exact analytic odd-cycle source-span theorem; finite numerical checks and exact n=5 identity",
+  "theorem": "For n=2m+1, sources in arcs <=m+1 and nearest-neighbor total covariance imply Gamma<=4 trace(C). The theta optimum has exact minimum maximum source arc m+2 and can use n-2 three-site sources.",
+  "novelty": "Not established; sparse Cholesky, factor width, spectral positivity and covariance-source constraints have established prior art.",
+  "odd_cycles": [
+    {
+      "n": 3,
+      "source_count": 1,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 3,
+      "required_minimum_maximum_arc": 3,
+      "factorization_max_abs_error": 2.220446049250313e-16,
+      "selected_rate": 5.999999999999998,
+      "relative_gain_over_independent_edges": 0.49999999999999956,
+      "continuous_symbol_at_pi": -0.9999999999999996
+    },
+    {
+      "n": 5,
+      "source_count": 3,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 4,
+      "required_minimum_maximum_arc": 4,
+      "factorization_max_abs_error": 1.1102230246251565e-16,
+      "selected_rate": 4.47213595499958,
+      "relative_gain_over_independent_edges": 0.1180339887498949,
+      "continuous_symbol_at_pi": -0.23606797749978958
+    },
+    {
+      "n": 7,
+      "source_count": 5,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 5,
+      "required_minimum_maximum_arc": 5,
+      "factorization_max_abs_error": 6.661338147750939e-16,
+      "selected_rate": 4.219832528349484,
+      "relative_gain_over_independent_edges": 0.0549581320873711,
+      "continuous_symbol_at_pi": -0.10991626417474243
+    },
+    {
+      "n": 9,
+      "source_count": 7,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 6,
+      "required_minimum_maximum_arc": 6,
+      "factorization_max_abs_error": 6.661338147750939e-16,
+      "selected_rate": 4.128355544951823,
+      "relative_gain_over_independent_edges": 0.032088886237955805,
+      "continuous_symbol_at_pi": -0.06417777247591205
+    },
+    {
+      "n": 11,
+      "source_count": 9,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 7,
+      "required_minimum_maximum_arc": 7,
+      "factorization_max_abs_error": 1.5543122344752192e-15,
+      "selected_rate": 4.084434232452811,
+      "relative_gain_over_independent_edges": 0.02110855811320267,
+      "continuous_symbol_at_pi": -0.04221711622640556
+    },
+    {
+      "n": 13,
+      "source_count": 11,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 8,
+      "required_minimum_maximum_arc": 8,
+      "factorization_max_abs_error": 2.6645352591003757e-15,
+      "selected_rate": 4.059855661899455,
+      "relative_gain_over_independent_edges": 0.014963915474863754,
+      "continuous_symbol_at_pi": -0.029927830949727507
+    },
+    {
+      "n": 15,
+      "source_count": 13,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 9,
+      "required_minimum_maximum_arc": 9,
+      "factorization_max_abs_error": 2.6645352591003757e-15,
+      "selected_rate": 4.044681189730058,
+      "relative_gain_over_independent_edges": 0.01117029743251452,
+      "continuous_symbol_at_pi": -0.022340594865029262
+    },
+    {
+      "n": 17,
+      "source_count": 15,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 10,
+      "required_minimum_maximum_arc": 10,
+      "factorization_max_abs_error": 4.440892098500626e-16,
+      "selected_rate": 4.034643675033577,
+      "relative_gain_over_independent_edges": 0.008660918758394143,
+      "continuous_symbol_at_pi": -0.017321837516788285
+    },
+    {
+      "n": 19,
+      "source_count": 17,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 11,
+      "required_minimum_maximum_arc": 11,
+      "factorization_max_abs_error": 1.1102230246251565e-15,
+      "selected_rate": 4.027654565421874,
+      "relative_gain_over_independent_edges": 0.006913641355468458,
+      "continuous_symbol_at_pi": -0.013827282710936917
+    },
+    {
+      "n": 21,
+      "source_count": 19,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 12,
+      "required_minimum_maximum_arc": 12,
+      "factorization_max_abs_error": 2.6645352591003757e-15,
+      "selected_rate": 4.022590666631036,
+      "relative_gain_over_independent_edges": 0.005647666657758954,
+      "continuous_symbol_at_pi": -0.011295333315517686
+    },
+    {
+      "n": 23,
+      "source_count": 21,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 13,
+      "required_minimum_maximum_arc": 13,
+      "factorization_max_abs_error": 1.5543122344752192e-15,
+      "selected_rate": 4.018803242341196,
+      "relative_gain_over_independent_edges": 0.004700810585299031,
+      "continuous_symbol_at_pi": -0.009401621170598062
+    },
+    {
+      "n": 25,
+      "source_count": 23,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 14,
+      "required_minimum_maximum_arc": 14,
+      "factorization_max_abs_error": 2.6645352591003757e-15,
+      "selected_rate": 4.015895941618595,
+      "relative_gain_over_independent_edges": 0.003973985404648772,
+      "continuous_symbol_at_pi": -0.007947970809297322
+    },
+    {
+      "n": 27,
+      "source_count": 25,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 15,
+      "required_minimum_maximum_arc": 15,
+      "factorization_max_abs_error": 8.881784197001252e-16,
+      "selected_rate": 4.013615346619172,
+      "relative_gain_over_independent_edges": 0.0034038366547930465,
+      "continuous_symbol_at_pi": -0.006807673309586093
+    },
+    {
+      "n": 29,
+      "source_count": 27,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 16,
+      "required_minimum_maximum_arc": 16,
+      "factorization_max_abs_error": 1.7763568394002505e-15,
+      "selected_rate": 4.011793218040723,
+      "relative_gain_over_independent_edges": 0.002948304510180799,
+      "continuous_symbol_at_pi": -0.0058966090203618204
+    },
+    {
+      "n": 31,
+      "source_count": 29,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 17,
+      "required_minimum_maximum_arc": 17,
+      "factorization_max_abs_error": 8.881784197001252e-16,
+      "selected_rate": 4.010314272412406,
+      "relative_gain_over_independent_edges": 0.0025785681031014196,
+      "continuous_symbol_at_pi": -0.005157136206202839
+    },
+    {
+      "n": 33,
+      "source_count": 31,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 18,
+      "required_minimum_maximum_arc": 18,
+      "factorization_max_abs_error": 2.886579864025407e-15,
+      "selected_rate": 4.009097348351546,
+      "relative_gain_over_independent_edges": 0.002274337087886602,
+      "continuous_symbol_at_pi": -0.004548674175773204
+    },
+    {
+      "n": 35,
+      "source_count": 33,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 19,
+      "required_minimum_maximum_arc": 19,
+      "factorization_max_abs_error": 1.5543122344752192e-15,
+      "selected_rate": 4.008083955638277,
+      "relative_gain_over_independent_edges": 0.0020209889095692546,
+      "continuous_symbol_at_pi": -0.004041977819138509
+    },
+    {
+      "n": 37,
+      "source_count": 35,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 20,
+      "required_minimum_maximum_arc": 20,
+      "factorization_max_abs_error": 6.217248937900877e-15,
+      "selected_rate": 4.007231072938056,
+      "relative_gain_over_independent_edges": 0.0018077682345138957,
+      "continuous_symbol_at_pi": -0.0036155364690280134
+    },
+    {
+      "n": 39,
+      "source_count": 37,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 21,
+      "required_minimum_maximum_arc": 21,
+      "factorization_max_abs_error": 3.3306690738754696e-15,
+      "selected_rate": 4.006506482248643,
+      "relative_gain_over_independent_edges": 0.0016266205621606744,
+      "continuous_symbol_at_pi": -0.003253241124321349
+    },
+    {
+      "n": 41,
+      "source_count": 39,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 22,
+      "required_minimum_maximum_arc": 22,
+      "factorization_max_abs_error": 4.218847493575595e-15,
+      "selected_rate": 4.005885667350692,
+      "relative_gain_over_independent_edges": 0.0014714168376730452,
+      "continuous_symbol_at_pi": -0.0029428336753463125
+    },
+    {
+      "n": 43,
+      "source_count": 41,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 23,
+      "required_minimum_maximum_arc": 23,
+      "factorization_max_abs_error": 1.9984014443252818e-15,
+      "selected_rate": 4.005349704166095,
+      "relative_gain_over_independent_edges": 0.0013374260415237593,
+      "continuous_symbol_at_pi": -0.0026748520830479627
+    },
+    {
+      "n": 45,
+      "source_count": 43,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 24,
+      "required_minimum_maximum_arc": 24,
+      "factorization_max_abs_error": 8.43769498715119e-15,
+      "selected_rate": 4.0048837961623445,
+      "relative_gain_over_independent_edges": 0.0012209490405861168,
+      "continuous_symbol_at_pi": -0.0024418980811722335
+    },
+    {
+      "n": 47,
+      "source_count": 45,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 25,
+      "required_minimum_maximum_arc": 25,
+      "factorization_max_abs_error": 2.6645352591003757e-15,
+      "selected_rate": 4.004476238738107,
+      "relative_gain_over_independent_edges": 0.0011190596845267464,
+      "continuous_symbol_at_pi": -0.002238119369053715
+    },
+    {
+      "n": 49,
+      "source_count": 47,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 26,
+      "required_minimum_maximum_arc": 26,
+      "factorization_max_abs_error": 5.995204332975845e-15,
+      "selected_rate": 4.0041176747036245,
+      "relative_gain_over_independent_edges": 0.001029418675906113,
+      "continuous_symbol_at_pi": -0.00205883735181267
+    },
+    {
+      "n": 51,
+      "source_count": 49,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 27,
+      "required_minimum_maximum_arc": 27,
+      "factorization_max_abs_error": 5.329070518200751e-15,
+      "selected_rate": 4.003800550921628,
+      "relative_gain_over_independent_edges": 0.0009501377304070857,
+      "continuous_symbol_at_pi": -0.0019002754608141714
+    },
+    {
+      "n": 53,
+      "source_count": 51,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 28,
+      "required_minimum_maximum_arc": 28,
+      "factorization_max_abs_error": 5.10702591327572e-15,
+      "selected_rate": 4.0035187162809915,
+      "relative_gain_over_independent_edges": 0.0008796790702478852,
+      "continuous_symbol_at_pi": -0.0017593581404957703
+    },
+    {
+      "n": 55,
+      "source_count": 53,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 29,
+      "required_minimum_maximum_arc": 29,
+      "factorization_max_abs_error": 9.547918011776346e-15,
+      "selected_rate": 4.003267120481694,
+      "relative_gain_over_independent_edges": 0.0008167801204235214,
+      "continuous_symbol_at_pi": -0.001633560240847487
+    },
+    {
+      "n": 57,
+      "source_count": 55,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 30,
+      "required_minimum_maximum_arc": 30,
+      "factorization_max_abs_error": 2.55351295663786e-15,
+      "selected_rate": 4.003041585731318,
+      "relative_gain_over_independent_edges": 0.0007603964328295465,
+      "continuous_symbol_at_pi": -0.001520792865658649
+    },
+    {
+      "n": 59,
+      "source_count": 57,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 31,
+      "required_minimum_maximum_arc": 31,
+      "factorization_max_abs_error": 2.4424906541753444e-15,
+      "selected_rate": 4.002838631851672,
+      "relative_gain_over_independent_edges": 0.0007096579629179978,
+      "continuous_symbol_at_pi": -0.0014193159258357735
+    },
+    {
+      "n": 61,
+      "source_count": 59,
+      "sites_per_source": 3,
+      "maximum_shortest_containing_arc": 32,
+      "required_minimum_maximum_arc": 32,
+      "factorization_max_abs_error": 4.6629367034256575e-15,
+      "selected_rate": 4.002655340973795,
+      "relative_gain_over_independent_edges": 0.0006638352434487071,
+      "continuous_symbol_at_pi": -0.0013276704868976363
+    }
+  ],
+  "even_scope_checks": [
+    {
+      "n": 4,
+      "minimum_eigenvalue": -0.5857864376269055
+    },
+    {
+      "n": 6,
+      "minimum_eigenvalue": -0.2679491924311235
+    },
+    {
+      "n": 8,
+      "minimum_eigenvalue": -0.1522409349774263
+    },
+    {
+      "n": 10,
+      "minimum_eigenvalue": -0.09788696740969247
+    }
+  ],
+  "largest_factorization_error": 9.547918011776346e-15
+}

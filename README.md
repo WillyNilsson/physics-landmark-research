@@ -14,28 +14,49 @@ distinct from external expert review.
 
 ## Read the work
 
+- [Round 002 report](round_002/REPORT.md): the current continuation, with explicit
+  physical completions, obstructions and surviving leads for three landmarks.
+- [Round 002 claim registry](round_002/claim_registry.json) and
+  [internal cross-review](round_002/REVIEW.md).
 - [Round 001 report](round_001/Physics_Landmarks_001_Report.md):
   measurement, cosmological constant, strong CP, glass transition and Yang–Mills.
 - [Round 001 claim registry](round_001/claim_registry.json):
   exact scope, verification and missing obligations.
 - [Internal review and corrections](round_001/FINAL_REVIEW.md).
 
+### Current results and limits
+
+| Landmark | Checked results | What remains unresolved |
+| --- | --- | --- |
+| Cosmological constant, PC-109 | Projectability/radius distinction; actual background equations; a definite softened action and canonical scalar repair; ordinary-radion fifth-force and interval-certified density-fold tests | Actual quantum spectrum and residual; general-matter threshold response; nonlinear and causal consistency; global radius/flux selection and observed small value |
+| Quantum measurement, PC-308 | Autonomous relational apparatus; exact energy-balanced-branch criterion for the specified selecting law; product-input obstruction; coherent Ising-source comparison; tight odd-cycle spatial-source theorem | A universal physical outcome law, ordinary input preparation, microscopic implementation and experimental/relativistic viability |
+| Strong CP, PC-2 | Explicit UV candidates; sharp fixed-CP-basis mixing and quality bounds; a constructive alignment; allowed mediator and finite soft-threshold tests | Symmetry protection under running and matching; complete higher-loop calculation; realistic flavor fit and physical identification |
+
 The original positive vacuum-energy minimum is a result for an **assumed
-potential**. Subsequent investigation has found that the motivating projectable
-lapse theory does not have the ordinary local radion used in that interpretation.
-The minimum remains mathematically valid; its physical completion is unresolved.
-The ongoing second round tests that distinction, matter coupling, apparatus
-conservation and ultraviolet strong-CP models.
+potential**. The motivating exactly projectable action does not have the
+ordinary local radion used in that interpretation. The minimum remains valid
+as a mathematical result. Round 002 separates that action from an ordinary
+circle completion and from the explicitly modified action; no physical
+stabilization claim is borrowed across these different theories.
+
+The general three-site factorization of cycle covariance matrices, Ising
+strong zero modes, Nelson–Barr matching and several other ingredients have
+established prior art. The notes acknowledge that overlap. Novelty of the
+derived applications and bounds is not certified.
 
 ## Reproduce
 
     python -m pip install -r requirements.txt
     python round_001/run_all.py
+    python round_002/run_all.py
 
 The runner downloads nothing. The original published glass figure data are
 included with pinned provenance and individual hashes. Source papers are linked,
-not redistributed. Ten round-001 scripts passed locally; GitHub Actions records
-the outcome of a fresh run and preserves its outputs.
+not redistributed. Ten round-001 and eight round-002 scripts passed locally.
+[GitHub Actions](https://github.com/WillyNilsson/physics-landmark-research/actions)
+records fresh combined runs and preserves their actual outputs. The
+[baseline CI record](round_002/BASELINE_CI.json) also contains the independently
+retrieved result of the first public ten-script run.
 
 ## Evidence and publication status
 

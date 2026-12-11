@@ -1,0 +1,50 @@
+[
+  {
+    "name": "conditional_work",
+    "url": "https://quantum-journal.org/papers/q-2019-08-19-175/pdf/",
+    "final_url": "https://quantum-journal.org/papers/q-2019-08-19-175/pdf/",
+    "status": "downloaded_and_extracted",
+    "bytes": 994617,
+    "sha256": "23d4a14e7dc2d9909f40b96e3541caf0100873af0556c66733afa281c9dae6c7"
+  },
+  {
+    "name": "carroll_energy",
+    "url": "https://arxiv.org/pdf/2101.11052",
+    "final_url": "https://arxiv.org/pdf/2101.11052",
+    "status": "downloaded_and_extracted",
+    "bytes": 860144,
+    "sha256": "7081f67c09e4e46d18165bff5647d4e68697de3edea7798c1db1756188a9f3e1"
+  },
+  {
+    "name": "conservation_critique",
+    "url": "https://arxiv.org/pdf/2610.29804",
+    "final_url": "https://arxiv.org/pdf/2610.29804",
+    "status": "downloaded_and_extracted",
+    "bytes": 210079,
+    "sha256": "bcd50edcc18582e36e14b90be9323bea6e876653248c7015dbe521749861ef53"
+  },
+  {
+    "name": "autonomous_light",
+    "url": "https://arxiv.org/pdf/2311.11870",
+    "final_url": "https://arxiv.org/pdf/2311.11870",
+    "status": "downloaded_and_extracted",
+    "bytes": 1082537,
+    "sha256": "2ae8626551fa1254bc9acb0e510a8a88074805fc56faca16076512c8e7878df1"
+  },
+  {
+    "name": "bassi_ghirardi",
+    "url": "https://arxiv.org/pdf/quant-ph/0009020",
+    "final_url": "https://arxiv.org/pdf/quant-ph/0009020",
+    "status": "downloaded_and_extracted",
+    "bytes": 153957,
+    "sha256": "a0f11343739ddcb144d7d92f6566379609753efe054cace43a06091c29c8458c"
+  },
+  {
+    "name": "hegerfeldt",
+    "url": "https://arxiv.org/pdf/quant-ph/9806036",
+    "final_url": "https://arxiv.org/pdf/quant-ph/9806036",
+    "status": "downloaded_and_extracted",
+    "bytes": 99218,
+    "sha256": "3c73e19a3f07a7d2902e3f142c3864304a63a09dac95696cb43a7814897f9e4d"
+  }
+]

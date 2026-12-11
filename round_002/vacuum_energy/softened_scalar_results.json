@@ -1,0 +1,46 @@
+{
+  "problem": "PC-109",
+  "round": 2,
+  "status": "Bounded classical completion test; no full solution and no confirmed novelty",
+  "sympy_version": "1.14.0",
+  "linear_gravity": {
+    "verified": "All 25 Fourier-space Einstein components and all five Bianchi identities",
+    "zero_mode_normal": "G55=-R4/2",
+    "zero_mode_tangential": "Gmu_nu=G4mu_nu+(eta_mu_nu Box-d_mu d_nu)h55/2",
+    "zero_mode_mixed": "Gmu5=-partial_nu F^nu_mu/2",
+    "tangential_trace": "-R4+(3/2) Box h55=0",
+    "normal_source": "G55=k K Q0^2 h55/2",
+    "radion_mass_squared": "-2*K*Q0**2*k/3",
+    "nonzero_KK_constraint": "In the fixed-einbein local perturbation sector, Bianchi plus the normal source gives partial_y h55=0 in unitary gauge; global eta(y)/flux variations excluded",
+    "limitation": "The original F(Q)-only zero-mode khoron has no quadratic operator; this is not a nonlinear degree-of-freedom audit."
+  },
+  "canonical_compact_scalar_repair": {
+    "new_term": "-Z gamma^{ab}partial_a Y partial_b Y/2, Z>0; physical compact scalar, leaf-reparameterization symmetry broken",
+    "background_X": "1/L",
+    "background_Q": "1 + V/K",
+    "F_X_at_background": "-Z/L",
+    "F_XX_at_background": "-Z + L**2*(K + V)**2/K",
+    "quadratic_tangential_coefficient": "-Z/2",
+    "quadratic_normal_coefficient": "(-K*Z + L**2*(K + V)**2)/(2*K)",
+    "normal_sound_speed_squared": "1 - L**2*(K + V)**2/(K*Z)",
+    "principal_part_condition": "Z>0 and K<0 give positive time kinetic and positive squared normal speed on this homogeneous background",
+    "Einstein_frame_Z_density": "-L0*Z*(B2*L**3 + L0)/(2*L**3)",
+    "Maxwell_coefficient_in_minus_ZA_F2_over_4": "L**3/(2*k)",
+    "graviphoton_mass_squared_at_reference_radius": "2*Z*k/L0**2",
+    "Jordan_winding_energy": "Z/(2*L)",
+    "curvature_shift": "-4*Z*k/L**2",
+    "curvature_mass_relation": "Delta R4=-2 mA^2 at L=L0",
+    "positive_curvature_at_old_stationary_radius": "Z < L0 W_C(L0), equivalently mA^2 < 6 H_C^2, H_C^2=k W_C/(3 L0)",
+    "additional_background_domain": "Q0=1+V/K>0 and rho_f=-V-V^2/(2K)-3Z/(2L0^2)>=0; positive curvature alone is insufficient",
+    "leading_soft_density_with_radius_response": "K*L0*q**2*(-B2*L0**2 + 2*u)**2/8",
+    "local_radius_response": "B2*L0**2/2",
+    "leading_contact_plus_exchange_residual": "0",
+    "cutoff_status": "No physical longitudinal-scattering cutoff claimed; the naive fixed-radius quartic estimate is invalidated by the displayed exchange cancellation.",
+    "remaining_gaps": [
+      "New bulk scalar changes the winding spectrum",
+      "Global radius/flux data and vacuum-scale selection",
+      "General-matter threshold response",
+      "Full nonlinear stability and quantum effective action"
+    ]
+  }
+}

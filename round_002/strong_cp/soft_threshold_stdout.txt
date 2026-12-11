@@ -1,0 +1,82 @@
+{
+  "problem": "PC-000002",
+  "full_solution": false,
+  "mpmath_version": "1.3.0",
+  "decimal_precision": 75,
+  "closed_Pauli_threshold": {
+    "symbolic_determinant": "d1*d2*(A**2 - 2*b**2 + c**2) + I*(d1**2 - d2**2)*(A*c - b**2)",
+    "coupling_definition": "k=2 alpha_s/(3 pi), alpha_s=0.1",
+    "dimensionful_assumptions": "m_gluino=a=m0>0; LL=m0^2(I+eps sigma_y), RR=m0^2(I+eps sigma_x), actual squark LR block=-a D. Self-energy convention Sigma=-k m_gluino [F(S/m_gluino^2)]LR. D has mass dimension one.",
+    "quark_mass_ratio": "20",
+    "rows": [
+      {
+        "epsilon_LL_RR": "0.0001",
+        "phase_of_one_loop_corrected_mass_matrix": "-0.0000000003466461272172623359262270314693144810837",
+        "leading_one_loop_small_splitting_phase": "-0.0000000003527934571870346609543590088090735025097",
+        "positive_moment_variance": "0.00000000013888889027777779019841280806878404",
+        "max_closed_formula_quadrature_difference": "1.8609181e-74"
+      },
+      {
+        "epsilon_LL_RR": "0.001",
+        "phase_of_one_loop_corrected_mass_matrix": "-0.00000003466463996094997617659977179590880612471",
+        "leading_one_loop_small_splitting_phase": "-0.00000003527934571870346609543590088090735025097",
+        "positive_moment_variance": "0.000000013888902777790198423664030894841392",
+        "max_closed_formula_quadrature_difference": "6.5545922e-74"
+      },
+      {
+        "epsilon_LL_RR": "0.01",
+        "phase_of_one_loop_corrected_mass_matrix": "-0.000003466736410076648585463259739696576728669",
+        "leading_one_loop_small_splitting_phase": "-0.000003527934571870346609543590088090735025097",
+        "positive_moment_variance": "0.0000013890277901995093565760864869456814",
+        "max_closed_formula_quadrature_difference": "2.7716703e-75"
+      },
+      {
+        "epsilon_LL_RR": "0.1",
+        "phase_of_one_loop_corrected_mass_matrix": "-0.0003494197059077838567655108467801868882942",
+        "leading_one_loop_small_splitting_phase": "-0.0003527934571870346609543590088090735025097",
+        "positive_moment_variance": "0.00014029030905065490512366459062030115",
+        "max_closed_formula_quadrature_difference": "3.7918178e-77"
+      },
+      {
+        "epsilon_LL_RR": "0.5",
+        "phase_of_one_loop_corrected_mass_matrix": "-0.01081890637612094184178302174108678623126",
+        "leading_one_loop_small_splitting_phase": "-0.008819836429675866523858975220226837562743",
+        "positive_moment_variance": "0.0045894363455279055002328788569858749",
+        "max_closed_formula_quadrature_difference": "1.0363402e-76"
+      }
+    ],
+    "epsilon_for_phase_magnitude_1e_minus_10": "0.000053710206850412464729500855162872281299",
+    "scope": "Exact determinant of the one-loop/one-LR threshold matrix, not the complete physical theta through two loops"
+  },
+  "full_squark_mixing": {
+    "rows": [
+      {
+        "lightest_quark_over_m0": "0.001",
+        "largest_quark_over_m0": "0.02",
+        "minimum_squark_mass_squared_over_m0_squared": "0.9758511631186941732200279",
+        "full_squark_one_loop_mass_phase": "-0.000003467290724766227895819667190500199505378",
+        "one_LR_formula_phase": "-0.000003466736410076648585463259739696576728669",
+        "relative_difference": "0.000159895251328628"
+      },
+      {
+        "lightest_quark_over_m0": "0.0001",
+        "largest_quark_over_m0": "0.002",
+        "minimum_squark_mass_squared_over_m0_squared": "0.9889487957439691822565803",
+        "full_squark_one_loop_mass_phase": "-0.00000346674195204944231383293867329096091621",
+        "one_LR_formula_phase": "-0.000003466736410076648585463259739696576728669",
+        "relative_difference": "1.59861383681197e-6"
+      }
+    ],
+    "scope": "Full 4x4 Hermitian squark mixing at one loop; separate gluino mass, Higgs, and other diagrams are not included. The gluino mass phase from these light quarks is parametrically suppressed as quark masses/m0 vanish."
+  },
+  "controlled_soft_expansion": {
+    "random_checks": 60,
+    "maximum_observed_remainder_over_bound": 0.04800815192634931,
+    "maximum_random_invariant_over_sharp_Frobenius_bound": 0.6804523894837881,
+    "sharp_extreme_pair_invariant": 19.95,
+    "linear_theta_formula": "k epsL epsR Im tr(D^-1 X D Y)/12 + R",
+    "remainder_bound": "|R| <= k n cond(D) epsL epsR (epsL+epsR-epsL epsR) / [20(1-epsL)(1-epsR)]",
+    "invariant_bound": "|Im tr(D^-1 X D Y)| <= (cond(D)-1/cond(D)) ||Xoff||F ||Yoff||F /2; sharp",
+    "scope": "The remainder is exact in soft splittings for the coefficient linear in the loop coupling. It does not bound unknown two-loop diagrams."
+  }
+}

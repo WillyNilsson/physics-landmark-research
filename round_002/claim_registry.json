@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-11",
+  "direction": "Willy Nilsson",
+  "research": "ChatGPT / GPT-6 Astra Pro",
+  "full_landmark_solution": false,
+  "novelty_certified": false,
+  "official_verifier": null,
+  "formal_proof_assistant": null,
+  "claims": [
+    {
+      "id": "R2-V1",
+      "problem": "PC-109",
+      "claim": "Exact projectability removes the ordinary local circumference fluctuation about the product background.",
+      "verification": "analytic proof; symbolic background checks",
+      "materials": [
+        "vacuum_energy/PC109_Action_Compatibility.md"
+      ],
+      "limits": "Not a theorem excluding all scalar modes or every geometry.",
+      "claim_type": "scoped partial research result",
+      "priority": "not established"
+    },
+    {
+      "id": "R2-V2",
+      "problem": "PC-109",
+      "claim": "In the specified fixed-metric/fixed-einbein shift law, a multiplier potential retains the original shift only if affine.",
+      "verification": "analytic proof; exact symbolic shift identity",
+      "materials": [
+        "vacuum_energy/PC109_Action_Compatibility.md"
+      ],
+      "limits": "Nonlinear potentials can still cancel a homogeneous constant vacuum. Other transformation laws and additional fields are outside the theorem.",
+      "claim_type": "scoped partial research result",
+      "priority": "not established"
+    },
+    {
+      "id": "R2-V3",
+      "problem": "PC-109",
+      "claim": "Quadratic softening with K<0 has a positive local radius mass; homogeneous cancellation survives.",
+      "verification": "reduced-action proof; full linear metric identities",
+      "materials": [
+        "vacuum_energy/PC109_Action_Compatibility.md",
+        "vacuum_energy/SOFTENED_SCALAR_COMPLETION.md"
+      ],
+      "limits": "Full nonlinear and quantum consistency, general-matter threshold response and global radius selection are unresolved.",
+      "claim_type": "scoped partial research result",
+      "priority": "not established"
+    },
+    {
+      "id": "R2-V4",
+      "problem": "PC-109",
+      "claim": "An independent canonical compact scalar restores nondegenerate principal signs and gives Delta R4 = -2 mA^2 at the reference radius.",
+      "verification": "analytic reduction; exact symbolic identities",
+      "materials": [
+        "vacuum_energy/SOFTENED_SCALAR_COMPLETION.md"
+      ],
+      "limits": "Changes the theory and spectrum; normal speed exceeds the 5D metric cone. The leading frozen-radius quartic cancels against the local radius response. No physical cutoff or full completion established.",
+      "claim_type": "scoped partial research result",
+      "priority": "not established"
+    },
+    {
+      "id": "R2-V5",
+      "problem": "PC-109",
+      "claim": "The specified ordinary-radion completion has m/H = 353.5626627331849 and unscreened gammaPPN = 1/2. Its selected stationary pair has an interval-certified local density fold near R = 382.94670780445.",
+      "verification": "analytic formulas; interval existence and nondegeneracy certificate",
+      "materials": [
+        "vacuum_energy/RADION_MATTER_TEST.md"
+      ],
+      "limits": "Conditional on ordinary circle gravity and chosen Jordan matter coupling. Not applied to the projectable theory. No global branch or stellar-profile theorem.",
+      "claim_type": "scoped partial research result",
+      "priority": "not established"
+    },
+    {
+      "id": "R2-M1",
+      "problem": "PC-308",
+      "claim": "Universal preservation of initial unconditional branch mean energy by a linear instrument with nonconstant input energy implies input-independent outcome probabilities.",
+      "verification": "analytic proof; exact four-state and finite-battery checks",
+      "materials": [
+        "measurement/RESEARCH_NOTE.md"
+      ],
+      "limits": "This selected-branch criterion is stronger than ordinary energy conservation and is not required by the catalogue statement.",
+      "claim_type": "scoped partial research result",
+      "priority": "not established"
+    },
+    {
+      "id": "R2-M2",
+      "problem": "PC-308",
+      "claim": "The specified autonomous relational apparatus and postulated selecting SSE have Born limiting records and pathwise preserved full energy distributions on the correlated input family. Equality of occupied branch energy distributions is necessary and sufficient.",
+      "verification": "analytic proof; finite exact moment checks including interaction energy",
+      "materials": [
+        "measurement/RESEARCH_NOTE.md"
+      ],
+      "limits": "Restricted preparations, relational observable and assumed collapse law. Phase noise shares the same averaged evolution without selection. No universal physical outcome mechanism.",
+      "claim_type": "scoped partial research result",
+      "priority": "not established"
+    },
+    {
+      "id": "R2-M3",
+      "problem": "PC-308",
+      "claim": "A coherent known Ising edge-mode source gives energy disturbance 2 gamma J a_N q^N; independent strings with the same coefficient-square normalization have disturbance at least 2 gamma h.",
+      "verification": "analytic proof; exact finite spin checks",
+      "materials": [
+        "measurement/APPARATUS_FRONTIER.md"
+      ],
+      "limits": "Known zero-mode physics; coherent source architecture not microscopically implemented, no macroscopic record or selected unraveling.",
+      "claim_type": "scoped partial research result",
+      "priority": "not established"
+    },
+    {
+      "id": "R2-M4",
+      "problem": "PC-308",
+      "claim": "For the odd-cycle optimum on n=2m+1 sites, the minimum possible maximum independent real-source containing arc is m+2 vertices. An explicit n-2-source three-site construction attains it.",
+      "verification": "all-n analytic proof; exact n=5 and numerical odd n=3..61 checks",
+      "materials": [
+        "measurement/SOURCE_SPAN.md"
+      ],
+      "limits": "A covariance-resource result, not a causality or outcome theorem. General three-site cycle factorizations are prior art; novelty of spatial-arc application unestablished.",
+      "claim_type": "scoped partial research result",
+      "priority": "not established"
+    },
+    {
+      "id": "R2-C1",
+      "problem": "PC-2",
+      "claim": "Within the stated one-scalar Abelian class, forbidding S^2 removes tree-level weak CP; allowing weak CP permits the specified dangerous operators.",
+      "verification": "analytic rephasing proof; finite charge checks",
+      "materials": [
+        "strong_cp/REPORT.md"
+      ],
+      "limits": "Requires listed minimal field content, conventional CP and renormalizable transmission. Other CP symmetries and additional fields can evade it.",
+      "claim_type": "scoped partial research result",
+      "priority": "not established"
+    },
+    {
+      "id": "R2-C2",
+      "problem": "PC-2",
+      "claim": "Sharp fixed-CP-basis mixing bounds and a constructive minimum, plus the sharp worst-case sensitivity bound for an allowed UV mass operator.",
+      "verification": "analytic proof; exact benchmark and 250 target reconstructions",
+      "materials": [
+        "strong_cp/REPORT.md"
+      ],
+      "limits": "The underlying parameterization is prior art. Coefficient robustness is not an unavoidable physical angle; no CKM fit or basis minimization.",
+      "claim_type": "scoped partial research result",
+      "priority": "not established"
+    },
+    {
+      "id": "R2-C3",
+      "problem": "PC-2",
+      "claim": "The explicit SUSY candidate allows a neutral-mediator deformation producing a complex heavy-quark mass at tree-level matching.",
+      "verification": "exact superpotential elimination and charge checks",
+      "materials": [
+        "strong_cp/REPORT.md"
+      ],
+      "limits": "An obstruction to protection by the listed symmetries, not a disproof of the fixed theory with the mediators omitted.",
+      "claim_type": "scoped partial research result",
+      "priority": "not established"
+    },
+    {
+      "id": "R2-C4",
+      "problem": "PC-2",
+      "claim": "A finite aligned-LR gluino/squark example has a strictly nonzero quark self-energy determinant phase, with controlled soft expansion and sharp flavor bound.",
+      "verification": "analytic moment proof; symbolic determinant; high-precision quadrature; full 4x4 squark check",
+      "materials": [
+        "strong_cp/REPORT.md",
+        "measurement/AUDIT_SOFT_THRESHOLD.md"
+      ],
+      "limits": "One-loop quark contribution, with explicit LR sign convention. Separate gluino/Higgs and higher-loop diagrams are not included.",
+      "claim_type": "scoped partial research result",
+      "priority": "not established"
+    }
+  ]
+}

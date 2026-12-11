@@ -1,0 +1,300 @@
+{
+  "scope": "Hashes of the curated round-002 publication files before the first round-002 commit. This manifest excludes itself; future verification reruns can update timing and generated outputs. Not a complete AI trajectory.",
+  "files": [
+    {
+      "path": "BASELINE_CI.json",
+      "bytes": 4751,
+      "sha256": "c593517f85fb5a4ed0fcf679ffa2a50ec8fe06be2dbfd9dff556c358892693b5"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 21866,
+      "sha256": "61f849c16ca53fc59b2b893956a8fbe02087594e49a70906562d13e08a5646e3"
+    },
+    {
+      "path": "REVIEW.md",
+      "bytes": 3913,
+      "sha256": "71ac7b40d8dd394a1fdef09f73b60d5fc8d1ee0b3016cb79b6906006a4b8dc75"
+    },
+    {
+      "path": "TARGETS.json",
+      "bytes": 1265,
+      "sha256": "12bcf90f4edbc782463fe4355a4255437eb22f70fd189a17ef13ef1864ddd663"
+    },
+    {
+      "path": "claim_registry.json",
+      "bytes": 8641,
+      "sha256": "d7da4e0cea84861c1b65453b37757072956d77f47b0090e3ca9dc69c82350bae"
+    },
+    {
+      "path": "log.md",
+      "bytes": 5962,
+      "sha256": "fd71c07163c62c0ec5efb932d494ea85d940f8a0d7a5714178f16d0980095e0a"
+    },
+    {
+      "path": "measurement/APPARATUS_FRONTIER.md",
+      "bytes": 10176,
+      "sha256": "bf974384132f0e6d7c95de3cf1c2150d1e171e75cfbc152bf19d171bbf26c019"
+    },
+    {
+      "path": "measurement/AUDIT_SCALAR_COMPLETION.md",
+      "bytes": 3029,
+      "sha256": "8d081efa3a2de1166364b145b447b550e1baae7ffc6d488a032061db6bc50364"
+    },
+    {
+      "path": "measurement/AUDIT_SOFT_THRESHOLD.md",
+      "bytes": 5038,
+      "sha256": "85c6dcdbcea7921e3c3403b103ce8a4d538a443329a86b1f82b36f8ba7a142ee"
+    },
+    {
+      "path": "measurement/RESEARCH_NOTE.md",
+      "bytes": 25243,
+      "sha256": "340d683da181b7b803b6f94261345e5f6ecf68f67924c62e95d1551b740cfa99"
+    },
+    {
+      "path": "measurement/SOURCE_SPAN.md",
+      "bytes": 8814,
+      "sha256": "eb506e229e97c84fbab80ce984bda251208c33dbcf082ca860687f8197b2fafe"
+    },
+    {
+      "path": "measurement/energy_outcome_results.json",
+      "bytes": 1394,
+      "sha256": "4cd9c7a0c0e85ea7acc67466cb6db7582e228c2d83d266eea43d5e3f67704b7a"
+    },
+    {
+      "path": "measurement/energy_outcome_stdout.txt",
+      "bytes": 1394,
+      "sha256": "4cd9c7a0c0e85ea7acc67466cb6db7582e228c2d83d266eea43d5e3f67704b7a"
+    },
+    {
+      "path": "measurement/log.md",
+      "bytes": 4566,
+      "sha256": "7d6672d2573427fd3a6ff75e7da503b2160dc68ab1aedff0144cf083279a6122"
+    },
+    {
+      "path": "measurement/soft_threshold_independent_check.txt",
+      "bytes": 200,
+      "sha256": "1d53201a5219b53e90b8a2303f1b0b8fa405c9450b007991990de8b7f349fcbb"
+    },
+    {
+      "path": "measurement/source_span_results.json",
+      "bytes": 12761,
+      "sha256": "38dba63793e2db85bc61547b888b1dfe23b5c8c451b80e58675e82ce3d5cbc03"
+    },
+    {
+      "path": "measurement/sources/retrieval_results.json",
+      "bytes": 1780,
+      "sha256": "0f327eb6b2718f3b4359f787248421efa2c5e0234e7077c1f7a48feed467fad4"
+    },
+    {
+      "path": "measurement/verify_energy_outcomes.py",
+      "bytes": 7021,
+      "sha256": "0ea05d462b31e96afb4474e924fef8a13f37937c5da7f4ce9266718a3269d9a8"
+    },
+    {
+      "path": "measurement/verify_source_span.py",
+      "bytes": 3916,
+      "sha256": "5b2877651a50039b5dd582e98097a3980ea20f264717eec41da13fc9b9178a61"
+    },
+    {
+      "path": "measurement/verify_zero_mode.py",
+      "bytes": 3171,
+      "sha256": "f27b5d657cf9e341289410c86c04cd9c6add6e7b456ab8d6770254cd766f78f3"
+    },
+    {
+      "path": "measurement/zero_mode_results.json",
+      "bytes": 2079,
+      "sha256": "8c8b6548e6942306f0ac547d7b20a601be4905329bd4503b0f20b54f13ef64bf"
+    },
+    {
+      "path": "measurement/zero_mode_stdout.txt",
+      "bytes": 2079,
+      "sha256": "8c8b6548e6942306f0ac547d7b20a601be4905329bd4503b0f20b54f13ef64bf"
+    },
+    {
+      "path": "run_all.py",
+      "bytes": 2524,
+      "sha256": "5dae6ec8b821e49c98a32e750c3a13492fd1fc2c3a26607f467255bd51768af9"
+    },
+    {
+      "path": "strong_cp/REPORT.md",
+      "bytes": 27648,
+      "sha256": "93df7f7a0c6c668b2775dfcef0dc6186f7dce05812f20c74c4fcd9e217df993c"
+    },
+    {
+      "path": "strong_cp/REVIEW.md",
+      "bytes": 1994,
+      "sha256": "2be9399d706cc14c9183038accd3cf2f12a05e324964456cf52fa84d16687f57"
+    },
+    {
+      "path": "strong_cp/log.md",
+      "bytes": 5834,
+      "sha256": "6bd8356085e562e38d9dbca853ae8a78186b71bc74db6094c72c820f603fe5c0"
+    },
+    {
+      "path": "strong_cp/problem.json",
+      "bytes": 646,
+      "sha256": "0d4480fbd28cf68b1610f6c27ded418d4a9bb33b76a7b9d22d8cd5b8173f4789"
+    },
+    {
+      "path": "strong_cp/requirements.txt",
+      "bytes": 41,
+      "sha256": "4b9e8258d2945cac6b69a295c9871188b18adf1233b8920bc0677d86dfc5e723"
+    },
+    {
+      "path": "strong_cp/soft_threshold_results.json",
+      "bytes": 4604,
+      "sha256": "7d96bbc0c98918776c9873f6a54b85aacee9a061cef77b8697bba5640f322b6e"
+    },
+    {
+      "path": "strong_cp/soft_threshold_stdout.txt",
+      "bytes": 4604,
+      "sha256": "7d96bbc0c98918776c9873f6a54b85aacee9a061cef77b8697bba5640f322b6e"
+    },
+    {
+      "path": "strong_cp/sources/retrieval_manifest.json",
+      "bytes": 1767,
+      "sha256": "8100206791a000ec60d3d339b150006614d6cc70b03f51a1fd536c034f0ed547"
+    },
+    {
+      "path": "strong_cp/uv_results.json",
+      "bytes": 6677,
+      "sha256": "79ad4b1a5c7af9976a683658291ecca7f9634df3c916698b26d15adf3949cb07"
+    },
+    {
+      "path": "strong_cp/uv_stdout.txt",
+      "bytes": 6677,
+      "sha256": "79ad4b1a5c7af9976a683658291ecca7f9634df3c916698b26d15adf3949cb07"
+    },
+    {
+      "path": "strong_cp/verify_soft_threshold.py",
+      "bytes": 8632,
+      "sha256": "969dba24f34b04e955d051a0a3cce15013700aafdcfb334472db43bcaa471b3d"
+    },
+    {
+      "path": "strong_cp/verify_uv_leads.py",
+      "bytes": 12194,
+      "sha256": "56bbfb5b411d8b45a925c29df2c5727d45067c793667cf848a1c2b11f1b31f47"
+    },
+    {
+      "path": "vacuum_energy/PC109_Action_Compatibility.md",
+      "bytes": 27000,
+      "sha256": "c0751cf5e2fb52d23c4105ccb39f7bacf6cc545f34b2f60abec1c56771e8ee05"
+    },
+    {
+      "path": "vacuum_energy/PC109_current_statement.json",
+      "bytes": 658,
+      "sha256": "def69f3fa5009c27c8c8a66dbf317d3030eecb323f571eb6629bdfa32796dcaa"
+    },
+    {
+      "path": "vacuum_energy/RADION_MATTER_TEST.md",
+      "bytes": 10065,
+      "sha256": "6527f4beaf7a81ef90890ae0a69dfe329a0c68b5d34726b73898b1f2d56f7a53"
+    },
+    {
+      "path": "vacuum_energy/SOFTENED_SCALAR_COMPLETION.md",
+      "bytes": 13662,
+      "sha256": "33a2eef989aa3cc8533e2c2815e2c49bebb50e296d0c56d6aa3c771565009165"
+    },
+    {
+      "path": "vacuum_energy/action_results.json",
+      "bytes": 4068,
+      "sha256": "4aab47c12fb312eb714140b949d6aeb354e5853de4796706130c81c067d08cb8"
+    },
+    {
+      "path": "vacuum_energy/check_output.txt",
+      "bytes": 4068,
+      "sha256": "4aab47c12fb312eb714140b949d6aeb354e5853de4796706130c81c067d08cb8"
+    },
+    {
+      "path": "vacuum_energy/log.md",
+      "bytes": 7312,
+      "sha256": "b26f9f14c07735e0861ebd8ba4a0bbcb441d0ae613cc0986a4b77af77ca05d68"
+    },
+    {
+      "path": "vacuum_energy/radion_density_response.png",
+      "bytes": 177776,
+      "sha256": "28124fc21954472a94a10e9887a5a5ab8f81207b36b02298d42ceab74b8d8d73"
+    },
+    {
+      "path": "vacuum_energy/radion_matter_results.json",
+      "bytes": 5144,
+      "sha256": "ed8e04589b97ff5c2cb7f888f8a4733c0577f06fc741c15ad9c41c6001bdd7f5"
+    },
+    {
+      "path": "vacuum_energy/softened_scalar_output.txt",
+      "bytes": 2721,
+      "sha256": "4febb21f4bc89de2fd8c6b65c79e4850c77b3ff1a65e8450c7642908e905b31d"
+    },
+    {
+      "path": "vacuum_energy/softened_scalar_results.json",
+      "bytes": 2721,
+      "sha256": "4febb21f4bc89de2fd8c6b65c79e4850c77b3ff1a65e8450c7642908e905b31d"
+    },
+    {
+      "path": "vacuum_energy/source_manifest.json",
+      "bytes": 1699,
+      "sha256": "7b34b14178223db75e0bd741273619f5054d985150a99ccc427453d0b9099fca"
+    },
+    {
+      "path": "vacuum_energy/verify_action_compatibility.py",
+      "bytes": 9593,
+      "sha256": "6923020eda45a2f647ca52a081a86a8a6ef461c90814a675cfdf65b369be6f2a"
+    },
+    {
+      "path": "vacuum_energy/verify_radion_matter.py",
+      "bytes": 7889,
+      "sha256": "8b2dbcbb17605433c496656aec7b347cbfa552ecc3e24afd3507a8ce26cd4401"
+    },
+    {
+      "path": "vacuum_energy/verify_softened_scalar.py",
+      "bytes": 7589,
+      "sha256": "c4b1eb242ef9d8efa6240f00fe8e89076c46a4e141a4d8fb742055a0f7abcdb5"
+    },
+    {
+      "path": "verification/measurement__verify_energy_outcomes.py.stdout.txt",
+      "bytes": 1394,
+      "sha256": "4cd9c7a0c0e85ea7acc67466cb6db7582e228c2d83d266eea43d5e3f67704b7a"
+    },
+    {
+      "path": "verification/measurement__verify_source_span.py.stdout.txt",
+      "bytes": 12761,
+      "sha256": "38dba63793e2db85bc61547b888b1dfe23b5c8c451b80e58675e82ce3d5cbc03"
+    },
+    {
+      "path": "verification/measurement__verify_zero_mode.py.stdout.txt",
+      "bytes": 2079,
+      "sha256": "8c8b6548e6942306f0ac547d7b20a601be4905329bd4503b0f20b54f13ef64bf"
+    },
+    {
+      "path": "verification/strong_cp__verify_soft_threshold.py.stdout.txt",
+      "bytes": 4604,
+      "sha256": "7d96bbc0c98918776c9873f6a54b85aacee9a061cef77b8697bba5640f322b6e"
+    },
+    {
+      "path": "verification/strong_cp__verify_uv_leads.py.stdout.txt",
+      "bytes": 6677,
+      "sha256": "79ad4b1a5c7af9976a683658291ecca7f9634df3c916698b26d15adf3949cb07"
+    },
+    {
+      "path": "verification/vacuum_energy__verify_action_compatibility.py.stdout.txt",
+      "bytes": 4068,
+      "sha256": "4aab47c12fb312eb714140b949d6aeb354e5853de4796706130c81c067d08cb8"
+    },
+    {
+      "path": "verification/vacuum_energy__verify_radion_matter.py.stdout.txt",
+      "bytes": 5144,
+      "sha256": "ed8e04589b97ff5c2cb7f888f8a4733c0577f06fc741c15ad9c41c6001bdd7f5"
+    },
+    {
+      "path": "verification/vacuum_energy__verify_softened_scalar.py.stdout.txt",
+      "bytes": 2721,
+      "sha256": "4febb21f4bc89de2fd8c6b65c79e4850c77b3ff1a65e8450c7642908e905b31d"
+    },
+    {
+      "path": "verification_summary.json",
+      "bytes": 3385,
+      "sha256": "daa62908ef5582be9119e84749bdf90e3514943f7ac41b4c384ff886ecc1c671"
+    }
+  ]
+}

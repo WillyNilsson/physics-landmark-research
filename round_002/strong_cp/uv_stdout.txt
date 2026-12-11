@@ -1,0 +1,209 @@
+{
+  "problem": "PC-000002",
+  "full_solution": false,
+  "novelty_established": false,
+  "versions": {
+    "numpy": "2.3.5",
+    "sympy": "1.14.0"
+  },
+  "benchmark": {
+    "scope": "m and Mu are light-mass coefficient matrices; physical light blocks equal epsilon times these matrices. Not a measured flavor fit.",
+    "epsilon_light_heavy": 0.001,
+    "m": "Matrix([[1, 1, 0], [0, 2, 1], [1, 0, 3]])",
+    "M_u": "Matrix([[1, 0, 0], [0, 4, 0], [0, 0, 9]])",
+    "B": "Matrix([[1, I, 0]])",
+    "heavy_bare_M": "1",
+    "full_down_determinant": "7*epsilon^3",
+    "total_colored_determinant": "252*epsilon^6",
+    "H_d_divided_by_epsilon_squared": "Matrix([[4/3, 4/3 - 2*I/3, 2/3 + I/3], [4/3 + 2*I/3, 11/3, 3 + 2*I/3], [2/3 - I/3, 3 - 2*I/3, 29/3]])",
+    "Im_det_commutator_divided_by_epsilon_to_12": "-1040000/3",
+    "lambda_squared": "1/4",
+    "full_4_by_4_light_CKM_quartet_Im": -0.010000128082305743,
+    "maximum_relative_light_squared_mass_matching_error": 3.5421847177641297e-07,
+    "norm_B_squared_over_M_squared": "2",
+    "sharp_lower_bound": "2",
+    "orthogonal_scalar_vectors_dot": "0",
+    "Yukawa_induced_inner_product_source_unscaled": "1"
+  },
+  "abelian_symmetry": {
+    "finite_group_checks": [
+      {
+        "N": 2,
+        "charge_assignments_with_both_couplings": 4
+      },
+      {
+        "N": 3,
+        "charge_assignments_with_both_couplings": 3
+      },
+      {
+        "N": 4,
+        "charge_assignments_with_both_couplings": 8
+      },
+      {
+        "N": 5,
+        "charge_assignments_with_both_couplings": 5
+      },
+      {
+        "N": 6,
+        "charge_assignments_with_both_couplings": 12
+      },
+      {
+        "N": 7,
+        "charge_assignments_with_both_couplings": 7
+      },
+      {
+        "N": 8,
+        "charge_assignments_with_both_couplings": 16
+      },
+      {
+        "N": 9,
+        "charge_assignments_with_both_couplings": 9
+      },
+      {
+        "N": 10,
+        "charge_assignments_with_both_couplings": 20
+      },
+      {
+        "N": 11,
+        "charge_assignments_with_both_couplings": 11
+      },
+      {
+        "N": 12,
+        "charge_assignments_with_both_couplings": 24
+      },
+      {
+        "N": 13,
+        "charge_assignments_with_both_couplings": 13
+      },
+      {
+        "N": 14,
+        "charge_assignments_with_both_couplings": 28
+      },
+      {
+        "N": 15,
+        "charge_assignments_with_both_couplings": 15
+      },
+      {
+        "N": 16,
+        "charge_assignments_with_both_couplings": 32
+      },
+      {
+        "N": 17,
+        "charge_assignments_with_both_couplings": 17
+      },
+      {
+        "N": 18,
+        "charge_assignments_with_both_couplings": 36
+      },
+      {
+        "N": 19,
+        "charge_assignments_with_both_couplings": 19
+      },
+      {
+        "N": 20,
+        "charge_assignments_with_both_couplings": 40
+      },
+      {
+        "N": 21,
+        "charge_assignments_with_both_couplings": 21
+      },
+      {
+        "N": 22,
+        "charge_assignments_with_both_couplings": 44
+      },
+      {
+        "N": 23,
+        "charge_assignments_with_both_couplings": 23
+      },
+      {
+        "N": 24,
+        "charge_assignments_with_both_couplings": 48
+      },
+      {
+        "N": 25,
+        "charge_assignments_with_both_couplings": 25
+      },
+      {
+        "N": 26,
+        "charge_assignments_with_both_couplings": 52
+      },
+      {
+        "N": 27,
+        "charge_assignments_with_both_couplings": 27
+      },
+      {
+        "N": 28,
+        "charge_assignments_with_both_couplings": 56
+      },
+      {
+        "N": 29,
+        "charge_assignments_with_both_couplings": 29
+      },
+      {
+        "N": 30,
+        "charge_assignments_with_both_couplings": 60
+      },
+      {
+        "N": 31,
+        "charge_assignments_with_both_couplings": 31
+      },
+      {
+        "N": 32,
+        "charge_assignments_with_both_couplings": 64
+      }
+    ],
+    "Z4_texture_escape": {
+      "Q_and_d_charges": [
+        1,
+        3,
+        3
+      ],
+      "D_charge": 0,
+      "S_charge": 1,
+      "max_imaginary_rephased_Hd": 1.366598618323966e-16,
+      "Im_det_commutator_numeric": -1.626926681247654e-14,
+      "scope": "Supports the written all-Abelian tree-level rephasing proof; not a theorem about loops or non-Abelian symmetries"
+    }
+  },
+  "sharp_matching_geometry": {
+    "random_targets": 250,
+    "maximum_reconstruction_entry_error": 2.4884851026246754e-14,
+    "maximum_sharp_bound_saturation_error": 1.7763568394002505e-13,
+    "minimum_random_mixing_bound_gap": 0.007252397322935034,
+    "minimum_random_product_bound_gap": 0.0012042228032638214,
+    "formula": "lambda^2=1-det(H)/det(Re H); ||B||^2/M^2 >= 2 lambda/(1-lambda)",
+    "product_formula": "||Re B|| ||Im B|| / M^2 >= lambda/(1-lambda)",
+    "scope": "fixed ultraviolet CP basis; not invariant under arbitrary complex rephasing of a phenomenological CKM input"
+  },
+  "supersymmetric_mediator": {
+    "mediator_superpotential": "DD*N*k + Lambda*N*Nb + Nb*S1*S2*y",
+    "solutions": {
+      "N": "-S1*S2*y/Lambda",
+      "Nb": "-DD*k/Lambda"
+    },
+    "matched_superpotential": "-DD*S1*S2*k*y/Lambda",
+    "symmetry_checks": "All three mediator couplings respect CP with real coefficients, Z2, and the specified Z4^R",
+    "vevs": "S1=i f1, S2=f2, N=-i y f1 f2/Lambda, Nb=0",
+    "exact_colored_determinant_phase": "arg(M - i y k f1 f2/Lambda) = -atan(y k f1 f2/(M Lambda)) for positive M",
+    "robust_quality_bound": "sup_{|c|<=C}|theta| >= atan[C M lambda/(gmax^2 Lambda (1-lambda))] when both real Yukawa-vector norms <=gmax",
+    "bound_scope": "A sharp adversarial coefficient bound for this allowed operator and this field/symmetry class; not an unavoidable lower bound for every UV completion"
+  },
+  "scalar_threshold": {
+    "source": "https://arxiv.org/html/2506.03257v2, eq. (152)",
+    "CP_and_Z2_invariant_scalar_potential_realizing_the_Hessian": "(-f**2 + s1**2)**2/4 + 3*(-f**2 + s2**2)**2/8 + (-f**2 + s2**2)*(-3*f**2/40 + 3*s1**2/40)",
+    "chi_exact": "-13/591",
+    "theta_leading_log_per_a_dot_b_at_scale_ratio_100": -0.0012829561809524826,
+    "consistent_separated_scale_example": {
+      "g": 0.005,
+      "a": "g*(1,0,0)",
+      "b": "g*(1,1,0)",
+      "vevs": "u1=u2=f",
+      "bare_heavy_mass": "M=g*f",
+      "physical_VLQ_mass_at_zero_EW_vev": "2*g*f",
+      "f_over_physical_VLQ_mass": 100.0,
+      "theta_leading_log": -3.2073904523812066e-08
+    },
+    "orthogonal_case": "a.b=0 removes this term, but SM right-handed wave-function running changes a.b by 2 a(Yd^T Yd)b^T log(mu/Lambda)/(16 pi^2)",
+    "status": "Leading-log diagnostic, not a full one-loop numerical matching or complete two-loop result"
+  }
+}

@@ -58,6 +58,12 @@ records fresh combined runs and preserves their actual outputs. The
 [baseline CI record](round_002/BASELINE_CI.json) also contains the independently
 retrieved result of the first public ten-script run.
 
+Both rounds then passed together in
+[run 48790405057](https://github.com/WillyNilsson/physics-landmark-research/actions/runs/48790405057),
+testing commit `949b0a7d4ce20b7e390b6ddfde0f0a01481126b5`.
+The [retrieved CI record](ci/round_002_github_actions.json) preserves all eighteen
+exit codes and script hashes from the actual job log.
+
 ## Evidence and publication status
 
 Analytic proofs, exact algebra, finite numerical tests and interval certificates

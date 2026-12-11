@@ -1,0 +1,7 @@
+{
+  "status": "all checks passed",
+  "result_file": "RESULTS.json",
+  "construction_sizes": 6,
+  "local_support_sizes": 4,
+  "maximum_construction_error": 1.9539925233402755e-14
+}

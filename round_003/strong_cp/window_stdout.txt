@@ -1,0 +1,142 @@
+{
+  "status": "common-scale CKM/mass fit and conditional EFT window; unknown mixed thresholds not certified",
+  "input_source": "https://arxiv.org/html/2510.01312v2 (Table 2, MSbar, 3 TeV, PDG-2024 inputs)",
+  "input_yu": [
+    5.84e-06,
+    0.00295,
+    0.8242
+  ],
+  "input_yd": [
+    1.28e-05,
+    0.000254,
+    0.01321
+  ],
+  "input_angles_radians": [
+    0.22705,
+    0.04307,
+    0.0038,
+    1.139
+  ],
+  "target_J": 3.256076657707135e-05,
+  "target_abs_CKM": [
+    [
+      0.9743276563735168,
+      0.22510259459898405,
+      0.0037999908546732693
+    ],
+    [
+      0.2249622277182758,
+      0.9734157101287001,
+      0.04305637437905258
+    ],
+    [
+      0.008809887951658702,
+      0.04231639374337037,
+      0.9990654176253102
+    ]
+  ],
+  "theta_complex_12": 0.2048815589512477,
+  "real_up_Hu": [
+    [
+      2.9637480345424726e-07,
+      -1.7123690786779126e-05,
+      0.0003756625201832491
+    ],
+    [
+      -1.7123690786779126e-05,
+      0.0012775308469214332,
+      -0.029331907526910308
+    ],
+    [
+      0.0003756625201832491,
+      -0.029331907526910308,
+      0.6780365153123808
+    ]
+  ],
+  "real_up_O": [
+    [
+      0.9949214278820424,
+      -0.10065309676120304,
+      0.0005535824578989174
+    ],
+    [
+      0.10058286340456901,
+      0.9939894882430653,
+      -0.04322019032381793
+    ],
+    [
+      0.0037999908546732693,
+      0.04305637437905258,
+      0.9990654176253102
+    ]
+  ],
+  "bare_Yd_diagonal": [
+    7.462090719559042e-05,
+    0.0003490076133471961,
+    0.01321
+  ],
+  "r_each_B_component_over_Mhat": 5.619865660388614,
+  "B_imaginary_sign": -1.0,
+  "CKM_modulus_fit_max_error": 1.3877787807814457e-16,
+  "C12": -4.4595681224857837e-13,
+  "C_squared_12": -5.007717688631326e-17,
+  "irreducible_analytic_CP_invariant": 5.102928053007184e-20,
+  "irreducible_analytic_theta_per_unknown_coefficient": 1.2958664945651094e-26,
+  "down_sector_CP_errors_mass_and_three_yukawas": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "full_4x4_CKM_modulus_max_error": 1.0149570073281211e-10,
+  "full_4x4_light_mass_relative_error": 8.832456988017157e-11,
+  "full_4x4_unitarity_defect_norm": 2.1090575823599196e-10,
+  "discrete_charges": {
+    "S": 2,
+    "DL": 2,
+    "DR": 1,
+    "Q": 1,
+    "d": 1,
+    "u": 1,
+    "X": 1,
+    "H": 0
+  },
+  "operator_raw_charges_mod4": {
+    "mass": 3,
+    "lower": 1,
+    "upper": 2,
+    "S2_mass": 3
+  },
+  "epsilon": 0.0001,
+  "cutoff_GeV": 2.4e+18,
+  "heavy_mass_GeV": 3000.0,
+  "bare_Mhat_GeV": 374.5152576900933,
+  "scalar_vev_each_GeV": 21047254.35984148,
+  "scalar_mass_benchmark_GeV": 9412618.297666874,
+  "scalar_quartic": 0.1,
+  "portal": 1e-10,
+  "dim5_S1S2_heavy_mass_phase_bound": 4.9284476828330234e-11,
+  "dim5_upper_block_phase_bound": 1.603355801607725e-14,
+  "all_dim5_block_phase_bound_including_real_denominator": 4.93005103912066e-11,
+  "plain_Z2_upper_block_phase_bound_without_spurion_suppression": 8.016778927870831e-07,
+  "generic_dim6_quark_yukawa_trace_bound": 1.445207208186873e-17,
+  "direct_GdualG_dim6_scale": 7.6907450709699e-23,
+  "small_epsilon_dim5_tradeoff_A_over_epsilon_plus_B_epsilon": {
+    "A": 4.9284475842640696e-15,
+    "B": 1.6033557855741663e-10,
+    "epsilon_minimizing_only_quality": 0.0055442157135484746,
+    "quality_minimum_only": 1.7778700681578302e-12
+  },
+  "Wilson_coefficient_sample_max_phase": 4.927345264610979e-11,
+  "Schur_vs_full_det_max_error": 1.9387045606711586e-26,
+  "SM_Yukawa_only_overlap_leading_double_log": -3.47772470329778e-23,
+  "known_scalar_leading_log_norm_envelope_if_alignment_discarded": 1.0196956514561045e-18,
+  "Valenti_Vecchi_generic_analytic_order_estimate": 1.8949734024489088e-16,
+  "Valenti_Vecchi_generic_decoupling_order_estimate_with_log_cubed": 5.182871421759881e-13,
+  "uncomputed": [
+    "complete mixed up-quark/heavy-scalar finite thresholds",
+    "full RG transport from CP scale with all new fields",
+    "gauged/anomaly-free or renormalizable UV realization of approximate discrete spurion",
+    "full flavor/collider likelihood and cosmological history"
+  ]
+}

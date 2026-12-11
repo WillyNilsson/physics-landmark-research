@@ -1,0 +1,52 @@
+{
+  "problem": "PC-109",
+  "round": 3,
+  "full_solution": false,
+  "novelty_established": false,
+  "sympy_version": "1.14.0",
+  "mpmath_version": "1.3.0",
+  "general_variation": {
+    "general_action": "integral sqrt(-g) [ L R/(2 kappa5^2) - rho_f L - L F(eta/L,V) - W(L,eta,R) ]",
+    "exact_curvature_identity": "R/(4 kappa5^2)=W_L+(eta/L)W_eta-W/L+R W_R/(2L)",
+    "exact_flux_identity": "rho_f=-F+W_L+(eta/L)W_eta-2W/L+R W_R/L",
+    "auxiliary_equation": "F_q+W_eta=0",
+    "homogeneous_protection": "Terms L F(q,V), including arbitrary differentiable non-derivative corrections, drop out of the explicit curvature identity after the auxiliary equation. Their influence on selected q and global data remains.",
+    "flat_leading_loop_shift_criterion": "At fixed L with the flux allowed to follow the background, dR1/dV=0 iff w(L,V)=W0(L)+L G(V), on a connected L,V domain.",
+    "fixed_flux_monomial_relation": "For W=A(V)L^(-p), p>=0, R=4 kappa5^2 (p+1)/(p+2) [rho_f+V+V^2/(2K)] wherever a radius solution exists.",
+    "fixed_flux_monomial_sensitivity": "4*k*(1 + V/K)*(p + 1)/(p + 2)",
+    "scope": "Constant-product reduced action, including a specified W(R) dependence; omitted curvature invariants and metric-dependent global boundary terms must be treated separately. Fixed f is a defined ensemble, not a claim that every sequestering theory uses it."
+  },
+  "fixed_metric_scalar": {
+    "fixed_metric_kinetic_T": "-K*eta**2 + L*eta*(K + V) + Z",
+    "fixed_metric_kinetic_N": "-K*eta**2 + Z",
+    "stable_domain": "T>0 and N>0; on the classical auxiliary solution, T=Z>0 and N=Z-K L^2 q0^2.",
+    "finite_massless_scalar_winding": "W=-C (N/T)^2/L^4, C=3 zeta(5)/(4 pi^2), after subtracting the uncompactified local contribution.",
+    "classical_auxiliary_solution": "q0=1+V/K, eta=L q0",
+    "a_definition": "a=-K q0^2/Z; b=a L^2",
+    "on_classical_path": "w=-C [L^-4+2 a L^-2+a^2]",
+    "first_order_flat_curvature": "R1=4 kappa5^2 C (b^2+6b+5)/L^5",
+    "vacuum_shift_sensitivity": "dR1/dV=-16 kappa5^2 C q0 (b+3)/(Z L^3)",
+    "first_order_auxiliary_shift": "delta q/q0=-2 C (b^2-1)/(Z L^3)",
+    "curvature_over_flux_correction": "[R1/(4 kappa5^2)]/delta rho_f=(b+5)/(2(b+3)), between 1/2 and 5/6 for b>=0.",
+    "scope": "Exact Gaussian fixed-metric determinant on flat R4 times a circle. A controlled gravity-decoupling or short-curvature regime is required before using it as a contribution to a gravitational background. It is not the full coupled off-shell determinant."
+  },
+  "old_benchmark": {
+    "normalization": "dimensionless illustrative normalization m=B=kappa_5^2=1; not a cosmological prediction",
+    "parameters": {
+      "K": "-2.0",
+      "V": "-1.0",
+      "q0": "1.5",
+      "L": "109.69660929507235604539604831599167",
+      "W_C": "7.6533577478071448517945149103458481e-56"
+    },
+    "positive_old_curvature_bound_Zmax": "8.3954739465661527851740611361617925e-54",
+    "illustrative_Z_half_bound": "4.1977369732830763925870305680808962e-54",
+    "cy": "113577380848103765790185730342.53761",
+    "first_scalar_KK_over_M5": "6505467535948737564895424549.2641244",
+    "smallest_possible_cy_over_LM5_under_Z_bound": "732122320855626675558664026.60776783",
+    "formal_abs_Wscalar_over_WC": "1.1831848094901098880077249466130597e+162",
+    "formal_abs_deltaq_over_q": "4.7327392379604395520308997864522389e+162",
+    "valid_EFT_prediction": false,
+    "meaning": "For the earlier illustrative K,V,kappa normalization, no positive Z retaining the old positive curvature puts the characteristic scalar winding momentum below M5. If the EFT cutoff is at or below M5, its formal huge loop values are outside control and must not be interpreted as physical predictions. This rejects that benchmark completion, not all parameter choices or all vacuum mechanisms."
+  }
+}

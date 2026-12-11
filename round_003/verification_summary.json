@@ -1,0 +1,97 @@
+{
+  "recorded_utc": "2026-12-11T14:15:24.298028+00:00",
+  "status": "all included scripts passed",
+  "scope": "Reproduction of explicitly scoped calculations. No official verdict, full landmark solution, Lean certificate or novelty certification is implied.",
+  "scripts": [
+    {
+      "script": "measurement/verify_measurement_003.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.849,
+      "script_sha256": "81b2a141bbe1d5b2486b1095a5cab54e608cecb8a7b38ccbee853ec33ee18f26",
+      "stdout_file": "verification/measurement__verify_measurement_003.py.stdout.txt",
+      "stdout_sha256": "00d838d2681ccd8e94218893e9dbaa64343e0daf089e90f193c9bdcf892fbcba",
+      "generated_results": [
+        {
+          "source": "measurement/RESULTS.json",
+          "captured_file": "verification/measurement__verify_measurement_003.py__RESULTS.json",
+          "sha256": "6e9cc11d004aed880dbec6c6cbcad3e309160bb6475ddfb84900b08795be537a"
+        }
+      ]
+    },
+    {
+      "script": "strong_cp/verify_flavor_protection.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.926,
+      "script_sha256": "720baef474db8409ca83dc79b0a47d92f76806d899f1ab5ab3dc041993cbde50",
+      "stdout_file": "verification/strong_cp__verify_flavor_protection.py.stdout.txt",
+      "stdout_sha256": "3ee8fa6001524217df0ce7a0a318f7514e58a07fe9f2205539ade1c17f6d404c",
+      "generated_results": [
+        {
+          "source": "strong_cp/flavor_results.json",
+          "captured_file": "verification/strong_cp__verify_flavor_protection.py__flavor_results.json",
+          "sha256": "3ee8fa6001524217df0ce7a0a318f7514e58a07fe9f2205539ade1c17f6d404c"
+        }
+      ]
+    },
+    {
+      "script": "strong_cp/verify_consistency_window.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.402,
+      "script_sha256": "7bc8f3867f1ea05f4d2b373495e64166e53c750ff80506e2b1c21b63591dbad2",
+      "stdout_file": "verification/strong_cp__verify_consistency_window.py.stdout.txt",
+      "stdout_sha256": "0701cfeae59705ded0551bce8979c21d091e36bf6a589ee87afa158ba62e7cc4",
+      "generated_results": [
+        {
+          "source": "strong_cp/window_results.json",
+          "captured_file": "verification/strong_cp__verify_consistency_window.py__window_results.json",
+          "sha256": "0701cfeae59705ded0551bce8979c21d091e36bf6a589ee87afa158ba62e7cc4"
+        }
+      ]
+    },
+    {
+      "script": "vacuum_quantum/verify_quantum_spectrum.py",
+      "exit_code": 0,
+      "elapsed_seconds": 2.238,
+      "script_sha256": "7606fea81db6dbb38350fa0f9d6cb5852f8412600b7149903842f81074dba88a",
+      "stdout_file": "verification/vacuum_quantum__verify_quantum_spectrum.py.stdout.txt",
+      "stdout_sha256": "dbb86427a6d179fcd90d8115143d50c9a3e9891bb5caa7a7c02ea68ff9b374ae",
+      "generated_results": [
+        {
+          "source": "vacuum_quantum/quantum_spectrum_results.json",
+          "captured_file": "verification/vacuum_quantum__verify_quantum_spectrum.py__quantum_spectrum_results.json",
+          "sha256": "61a4478c73c7f4abf05b9dcb6c051e06629efed4c5d25da8b9a0f50a67daef9d"
+        }
+      ]
+    },
+    {
+      "script": "vacuum_quantum/verify_leading_branch.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.675,
+      "script_sha256": "68b047a21ebd01e9c29394b67d8fb69bb736cb342d8692e63f00296ead4e9d19",
+      "stdout_file": "verification/vacuum_quantum__verify_leading_branch.py.stdout.txt",
+      "stdout_sha256": "6d5e31f8e0a9480a645404986ee72dc09b6cb90362f8730bdfaf04eb4afd4f47",
+      "generated_results": [
+        {
+          "source": "vacuum_quantum/leading_branch_results.json",
+          "captured_file": "verification/vacuum_quantum__verify_leading_branch.py__leading_branch_results.json",
+          "sha256": "df5aef7d19d10ccfabbbd89cc56e87ca30f703f79dff16801037e02b456d635f"
+        }
+      ]
+    },
+    {
+      "script": "global_response/verify_global_response.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.089,
+      "script_sha256": "a0558e5d54aa2a727843fd3623767a7a6d44e74c69e766c19f5038eea7e0a04b",
+      "stdout_file": "verification/global_response__verify_global_response.py.stdout.txt",
+      "stdout_sha256": "4f821911cf9213433580e62a562ecce9f0972c69c92eed243a02dec9f02ba672",
+      "generated_results": [
+        {
+          "source": "global_response/global_response_results.json",
+          "captured_file": "verification/global_response__verify_global_response.py__global_response_results.json",
+          "sha256": "4f821911cf9213433580e62a562ecce9f0972c69c92eed243a02dec9f02ba672"
+        }
+      ]
+    }
+  ]
+}

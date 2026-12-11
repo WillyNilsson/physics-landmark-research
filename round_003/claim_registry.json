@@ -1,0 +1,167 @@
+{
+  "round": 3,
+  "date": "2026-12-11",
+  "full_landmark_solutions": 0,
+  "external_acceptance": false,
+  "novelty_certified": false,
+  "proof_assistant_verified": false,
+  "claims": [
+    {
+      "id": "R3-M1",
+      "problem": "PC-308",
+      "title": "Exact qubit conditioning-bias minimax",
+      "statement": "For E=(I+eta X)/2 and G=g0 I−omega Z/2, 0<=eta<1, the unique optimum has A={E,G}/2 and worst-state weighted conditioning bias omega eta/8.",
+      "status": "proved under stated instrument/output assumptions",
+      "note": "measurement/RESEARCH_NOTE.md",
+      "verifiers": [
+        "measurement/verify_measurement_003.py"
+      ],
+      "limits": "Conditional bias is not work. The necessary energy-range bound is not an optimum resource theorem; the sharp conserving endpoint has no feasible finite instrument.",
+      "novelty": "not established"
+    },
+    {
+      "id": "R3-M2",
+      "problem": "PC-308",
+      "title": "Finite apparatus for independent arbitrary inputs",
+      "statement": "A finite coherent work ladder and energy-preserving swap attain the above optimum and preserve all total-energy spectral populations nonselectively.",
+      "status": "explicit construction with algebra and finite checks",
+      "note": "measurement/RESEARCH_NOTE.md",
+      "verifiers": [
+        "measurement/verify_measurement_003.py"
+      ],
+      "limits": "The effective input measurement is unsharp. Coherent batteries and sine-optimal states are prior art.",
+      "novelty": "not established"
+    },
+    {
+      "id": "R3-M3",
+      "problem": "PC-308",
+      "title": "Autonomous device-specific stochastic pointer model",
+      "statement": "A finite clock, bounded-below pointer Hamiltonian and dressed commuting noise accept product inputs and give asymptotic Born records with full ensemble spectral conservation.",
+      "status": "specified model; analytic construction and finite regression",
+      "note": "measurement/RESEARCH_NOTE.md",
+      "verifiers": [
+        "measurement/verify_measurement_003.py"
+      ],
+      "limits": "The collapse law is chosen for the device and generally nonlocal. No universal selector, empirical viability, finite-time exact collapse or relativistic completion is established.",
+      "novelty": "not established"
+    },
+    {
+      "id": "R3-V1",
+      "problem": "PC-109",
+      "title": "Exact coupled scalar pole and positive residue",
+      "statement": "On the specified classical AdS4 times circle background, M_n^2=mrad^2+cy^2 k_n^2 and the scalar residue is L mA^2/[8 kappa5^2(k_n^2+mA^2/3)]>0.",
+      "status": "analytic local quadratic result",
+      "note": "vacuum_quantum/QUANTUM_SPECTRUM.md",
+      "verifiers": [
+        "vacuum_quantum/verify_quantum_spectrum.py"
+      ],
+      "limits": "Global/auxiliary modes, nonlinear stability, the quantum measure and other backgrounds are outside the claim.",
+      "novelty": "not established"
+    },
+    {
+      "id": "R3-V2",
+      "problem": "PC-109",
+      "title": "Canonical propagating winding determinants",
+      "statement": "Normalizable H4 spin spectral measures give convergent winding integrals, with leading flat value −3 zeta(5)(5+cy^4)/(4 pi^2 L^4).",
+      "status": "on-shell Gaussian calculation",
+      "note": "vacuum_quantum/QUANTUM_SPECTRUM.md",
+      "verifiers": [
+        "vacuum_quantum/verify_quantum_spectrum.py"
+      ],
+      "limits": "Uses canonical propagating mode normalization. Not the complete five-dimensional gauge-fixed off-shell effective action. Anisotropic Casimir enhancement is prior art.",
+      "novelty": "not established"
+    },
+    {
+      "id": "R3-V3",
+      "problem": "PC-109",
+      "title": "Heavy-radius and cutoff tests",
+      "statement": "mA L/sqrt(3)<=mrad L/cy<=mA L. The previous tiny-positive benchmark requires cy/(L M5)>7.32e26; its formal large loop values are not EFT predictions. A separate weak-coupling AdS example exists.",
+      "status": "analytic bound and numerical examples",
+      "note": "vacuum_quantum/QUANTUM_SPECTRUM.md",
+      "verifiers": [
+        "vacuum_quantum/verify_quantum_spectrum.py",
+        "global_response/verify_global_response.py"
+      ],
+      "limits": "Rejects the named benchmark completion, not all theories or parameter choices. The controlled example has negative curvature.",
+      "novelty": "not established"
+    },
+    {
+      "id": "R3-V4",
+      "problem": "PC-109",
+      "title": "Conditional instability of the leading radiative branch",
+      "statement": "For W=−C[5+(N/T)^2]/L^4 and the stated positive-kinetic domain with q0>0, every R4>=0 stationary point has a negative fixed-einbein radius Hessian.",
+      "status": "proved for an explicitly stipulated finite functional",
+      "note": "vacuum_quantum/LEADING_RADIATIVE_BRANCH.md",
+      "verifiers": [
+        "vacuum_quantum/verify_leading_branch.py"
+      ],
+      "limits": "Not a no-go theorem for the missing complete gravity functional, extra species, curvature corrections, higher loops or q0<=0 branches.",
+      "novelty": "not established"
+    },
+    {
+      "id": "R3-G1",
+      "problem": "PC-109",
+      "title": "General reduced-action global response",
+      "statement": "For the constant-product action, R/(4 kappa5^2)=W_L+(eta/L)W_eta−W/L+R W_R/(2L), with the corresponding exact flux identity.",
+      "status": "proved for stated reduced action",
+      "note": "global_response/GLOBAL_RESPONSE.md",
+      "verifiers": [
+        "global_response/verify_global_response.py"
+      ],
+      "limits": "Cancellation of homogeneous potential terms from the explicit identity does not eliminate their effect on selected q, spectrum or boundary data.",
+      "novelty": "not established"
+    },
+    {
+      "id": "R3-G2",
+      "problem": "PC-109",
+      "title": "Restricted threshold and fixed-flux criteria",
+      "statement": "At fixed radius in the flat leading response, vacuum-shift independence is equivalent to w=W0(L)+L G(V). For eta-independent monomials at fixed flux, dR/dV=4 kappa5^2(p+1)q0/(p+2).",
+      "status": "proved under different explicitly separated ensembles",
+      "note": "global_response/GLOBAL_RESPONSE.md",
+      "verifiers": [
+        "global_response/verify_global_response.py"
+      ],
+      "limits": "An on-shell AdS determinant cannot supply independent curvature or einbein derivatives. These are not all-loop or general sequestering theorems.",
+      "novelty": "not established"
+    },
+    {
+      "id": "R3-S1",
+      "problem": "PC-2",
+      "title": "Common-scale aligned flavor benchmark",
+      "statement": "Specified real Yukawas and one complex vectorlike mixing reproduce six running Yukawas and four CKM inputs at 3 TeV; the full four-by-four mass check differs in CKM moduli by about 1.02e−10.",
+      "status": "constructive numerical fit",
+      "note": "strong_cp/REPORT.md",
+      "verifiers": [
+        "strong_cp/verify_consistency_window.py"
+      ],
+      "limits": "A fit to supplied inputs is not a prediction; no complete matching/RG refit or collider likelihood is supplied.",
+      "novelty": "not established"
+    },
+    {
+      "id": "R3-S2",
+      "problem": "PC-2",
+      "title": "Renormalizable sector protection and quality-operator bound",
+      "statement": "The aligned renormalizable down/scalar sector has generalized CP. Applying a known spurion rule gives a <=4.93006e−11 phase bound for the specified dimension-five operators and coefficient class.",
+      "status": "restricted symmetry proof and exact Schur bound",
+      "note": "strong_cp/REPORT.md",
+      "verifiers": [
+        "strong_cp/verify_consistency_window.py"
+      ],
+      "limits": "This is not a total-angle bound. Mixed up/scalar thresholds and ultraviolet protection are uncomputed. The approximate-discrete mechanism is established prior art; admitted quality operators break the restricted symmetry.",
+      "novelty": "not established"
+    },
+    {
+      "id": "R3-S3",
+      "problem": "PC-2",
+      "title": "Six-contraction flavor-reflection certificate",
+      "statement": "For real invertible m, real symmetric Hu and B=a+ib in three generations, vanishing of the six specified contractions is equivalent to the stated common reflection property and forces weak CP to vanish.",
+      "status": "proved in specified one-mediator class",
+      "note": "strong_cp/REPORT.md",
+      "verifiers": [
+        "strong_cp/verify_flavor_protection.py"
+      ],
+      "limits": "Does not exclude other mediator/symmetry classes. Delayed contractions and iterated one-loop logs do not establish the order of full thresholds.",
+      "novelty": "not established"
+    }
+  ]
+}

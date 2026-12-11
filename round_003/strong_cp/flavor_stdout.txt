@@ -1,0 +1,58 @@
+{
+  "status": "scoped exact algebra; full strong-CP problem not solved",
+  "examples": {
+    "A_delayed": {
+      "A": "Matrix([[1, 0, 1], [0, 4, 2], [1, 2, 11]])",
+      "C": "Matrix([[1, 0, 1], [0, 64, 32], [1, 32, 746]])",
+      "Hd": "Matrix([[5/3, 1 - 2*I/3, 3], [1 + 2*I/3, 11/3, 3], [3, 3, 9]])",
+      "contractions_I_A_C_A2_C2_ACplusCA": [
+        "0",
+        "0",
+        "0",
+        "2",
+        "32",
+        "34"
+      ],
+      "Im_det_commutator": "-936000"
+    },
+    "C_delayed": {
+      "A": "Matrix([[1, 0, 0], [0, 4, 0], [0, 0, 9]])",
+      "C": "Matrix([[2, 0, 3], [0, 12, 6], [3, 6, 36]])",
+      "Hd": "Matrix([[2/3, -2*I/3, 0], [2*I/3, 8/3, 0], [0, 0, 9]])",
+      "contractions_I_A_C_A2_C2_ACplusCA": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "18",
+        "0"
+      ],
+      "Im_det_commutator": "-628/9"
+    }
+  },
+  "delayed_texture_weak_CP_formula": "2*k*r*s*(-k**2 + (alpha - gamma)*(beta - gamma))*(p - q)",
+  "SM_Yukawa_only_overlap_jets_order0_to4": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "3888"
+  ],
+  "SM_Yukawa_only_overlap_coefficient_t4": "162",
+  "SM_Yukawa_only_fourth_jet_words": {
+    "AAAA": 880,
+    "CAA": -384,
+    "ACA": -312,
+    "AAC": -384,
+    "CC": 216
+  },
+  "random_reflection_checks": {
+    "cases": 64,
+    "max_absolute_errors": {
+      "cross": 1.8247969619683264e-14,
+      "orthogonality": 3.023806659434235e-15,
+      "Hu_CP": 5.518405954680298e-15,
+      "Hd_CP": 6.482152052708651e-15
+    }
+  }
+}

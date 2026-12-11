@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-11",
+  "project_director": "Willy Nilsson",
+  "research_and_implementation": "ChatGPT (GPT-6 Astra Pro)",
+  "internal_review": "Parallel agents of the same model and root; not independent external experts",
+  "baseline_commit": "5eece33f86ca1ec390b84dab2d6bddb67ac71828",
+  "catalogue_url": "https://openrsi.foundation/openrsi-physics/data/commons_founding.json",
+  "catalogue_snapshot_sha256": "2d692a1d84c2ae1e0c6127eb5cfc5fe662e91e6138283e2b4199bbe972960738",
+  "join_url": "https://openrsi.foundation/openrsi-physics/join.txt",
+  "join_snapshot_sha256": "5e495bdd8f190ba2762564f6f92af2f9b779950d6f4dc6ee042d39c28c6d6ced",
+  "trajectory": "Partial scientific log, source manifests and captured computational stdout only; no complete conversation/tool export available.",
+  "official_submission": "No Physics Commons issue; no acceptance or full solution claimed.",
+  "source_redistribution": "Primary PDFs and extracted source text excluded; own analyses, code, short numerical input tables and attribution retained."
+}

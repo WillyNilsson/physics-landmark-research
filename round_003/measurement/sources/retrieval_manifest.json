@@ -1,0 +1,30 @@
+[
+  {
+    "name": "pearle_energy",
+    "url": "https://arxiv.org/pdf/quant-ph/0310086",
+    "bytes": 235103,
+    "sha256": "b5a223cb9dc89b36dff2ac3cc3d4bfc799be3a436a74bc30106ae7075a05d0ee",
+    "pdftotext_exit": 0
+  },
+  {
+    "name": "wiseman_diosi",
+    "url": "https://arxiv.org/pdf/quant-ph/0012016",
+    "bytes": 291613,
+    "sha256": "43a610d6adbf3c420a8abd02812e49f2229b472a080b9d6bc4761901c995555c",
+    "pdftotext_exit": 0
+  },
+  {
+    "name": "navascues_popescu",
+    "url": "https://arxiv.org/pdf/1211.2101",
+    "bytes": 386127,
+    "sha256": "1709d3d59c580f0330678cd60b1e68de1e9e1998bfbde7c7e38429ee62563697",
+    "pdftotext_exit": 0
+  },
+  {
+    "name": "mohammady_romito",
+    "url": "https://arxiv.org/pdf/1809.09010",
+    "bytes": 990203,
+    "sha256": "9e02774bc6dedb12a16f916693333e71b7ca44a4a1ceb5f92f6388077b60a8b8",
+    "pdftotext_exit": 0
+  }
+]

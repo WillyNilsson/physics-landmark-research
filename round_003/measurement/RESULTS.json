@@ -1,0 +1,226 @@
+{
+  "status": "all checks passed",
+  "scope": "finite/symbolic verification; no universal-collapse claim",
+  "symbolic": {
+    "weighted_defect": "eta*omega*x*z/4",
+    "generalized_eigenvalue_determinant": "-(4*eta**2*g0**2 - 8*eta**2*g0*lambda + 4*eta**2*lambda**2 - 4*g0**2 + 8*g0*lambda - 4*lambda**2 + omega**2)/16",
+    "sharp_endpoint_max_squared": "27/16"
+  },
+  "ordinary_input_construction": [
+    {
+      "work_support_size": 1,
+      "hilbert_dimension": 8,
+      "omega": 1.7,
+      "visibility": 0.0,
+      "weighted_minimax": 0.0,
+      "four_state_defects": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "random_state_maximum": 0.0,
+      "full_spectral_conservation_error": 0.0,
+      "largest_matrix_error": 4.440892098500626e-16,
+      "required_spectral_span": 1.7,
+      "reachable_spectral_span": 1.7,
+      "checks": 426
+    },
+    {
+      "work_support_size": 2,
+      "hilbert_dimension": 12,
+      "omega": 1.7,
+      "visibility": 0.5,
+      "weighted_minimax": 0.10625,
+      "four_state_defects": [
+        0.10624999999999996,
+        -0.10624999999999984,
+        -0.10624999999999973,
+        0.10625000000000062,
+        -0.10624999999999973,
+        0.10625000000000062,
+        0.10624999999999996,
+        -0.10624999999999984
+      ],
+      "random_state_maximum": 0.10234121875409108,
+      "full_spectral_conservation_error": 0.0,
+      "largest_matrix_error": 1.7763568394002505e-15,
+      "required_spectral_span": 1.9629909152447276,
+      "reachable_spectral_span": 3.4,
+      "checks": 426
+    },
+    {
+      "work_support_size": 3,
+      "hilbert_dimension": 16,
+      "omega": 1.7,
+      "visibility": 0.7071067811865477,
+      "weighted_minimax": 0.15026019100214139,
+      "four_state_defects": [
+        0.15026019100214105,
+        -0.1502601910021415,
+        -0.1502601910021406,
+        0.15026019100214105,
+        -0.1502601910021406,
+        0.15026019100214105,
+        0.15026019100214105,
+        -0.1502601910021415
+      ],
+      "random_state_maximum": 0.13713837526324468,
+      "full_spectral_conservation_error": 0.0,
+      "largest_matrix_error": 2.6645352591003757e-15,
+      "required_spectral_span": 2.404163056034262,
+      "reachable_spectral_span": 5.1,
+      "checks": 426
+    },
+    {
+      "work_support_size": 5,
+      "hilbert_dimension": 24,
+      "omega": 1.7,
+      "visibility": 0.8660254037844385,
+      "weighted_minimax": 0.18403039830419318,
+      "four_state_defects": [
+        0.18403039830419288,
+        -0.1840303983041931,
+        -0.1840303983041931,
+        0.184030398304194,
+        -0.1840303983041931,
+        0.184030398304194,
+        0.18403039830419288,
+        -0.1840303983041931
+      ],
+      "random_state_maximum": 0.17900220541030887,
+      "full_spectral_conservation_error": 0.0,
+      "largest_matrix_error": 2.6645352591003757e-15,
+      "required_spectral_span": 3.3999999999999977,
+      "reachable_spectral_span": 8.5,
+      "checks": 426
+    },
+    {
+      "work_support_size": 8,
+      "hilbert_dimension": 36,
+      "omega": 1.7,
+      "visibility": 0.9396926207859085,
+      "weighted_minimax": 0.19968468191700556,
+      "four_state_defects": [
+        0.19968468191700484,
+        -0.1996846819170055,
+        -0.19968468191700595,
+        0.19968468191700595,
+        -0.19968468191700595,
+        0.19968468191700595,
+        0.19968468191700484,
+        -0.1996846819170055
+      ],
+      "random_state_maximum": 0.1888018660343369,
+      "full_spectral_conservation_error": 0.0,
+      "largest_matrix_error": 1.9539925233402755e-14,
+      "required_spectral_span": 4.970467480277254,
+      "reachable_spectral_span": 13.6,
+      "checks": 426
+    },
+    {
+      "work_support_size": 12,
+      "hilbert_dimension": 52,
+      "omega": 1.7,
+      "visibility": 0.9709418174260522,
+      "weighted_minimax": 0.2063251362030361,
+      "four_state_defects": [
+        0.2063251362030365,
+        -0.20632513620303605,
+        -0.20632513620303428,
+        0.20632513620303428,
+        -0.20632513620303428,
+        0.20632513620303428,
+        0.2063251362030365,
+        -0.20632513620303605
+      ],
+      "random_state_maximum": 0.19594026117361274,
+      "full_spectral_conservation_error": 0.0,
+      "largest_matrix_error": 5.329070518200751e-15,
+      "required_spectral_span": 7.103588497062665,
+      "reachable_spectral_span": 20.4,
+      "checks": 426
+    }
+  ],
+  "local_commutant": [
+    {
+      "support_sites": 1,
+      "operator_basis_size": 4,
+      "commuting_subspace_dimension": 1,
+      "smallest_nonzero_singular_value": 8.74279190570473
+    },
+    {
+      "support_sites": 2,
+      "operator_basis_size": 16,
+      "commuting_subspace_dimension": 1,
+      "smallest_nonzero_singular_value": 5.038025633095857
+    },
+    {
+      "support_sites": 3,
+      "operator_basis_size": 64,
+      "commuting_subspace_dimension": 1,
+      "smallest_nonzero_singular_value": 3.7266782796210096
+    },
+    {
+      "support_sites": 4,
+      "operator_basis_size": 256,
+      "commuting_subspace_dimension": 1,
+      "smallest_nonzero_singular_value": 3.0153988485681955
+    }
+  ],
+  "nonhermitian_escape": {
+    "energy_drift": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "energy_second_moment_drift": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        2.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "finite_clock_model": {
+    "status": "passed",
+    "hilbert_dimension": 96,
+    "pointer_momenta": [
+      -0.3,
+      0.0,
+      0.3
+    ],
+    "full_energy_spectral_groups": 40,
+    "spectral_conservation_error": 4.948190398787906e-14,
+    "maximum_matrix_error": 8.035991302611595e-15,
+    "analytic_energy_lower_bound": -0.784,
+    "finite_matrix_minimum_energy": -0.39999999999999625,
+    "checks": 11
+  }
+}

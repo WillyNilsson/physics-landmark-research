@@ -1,0 +1,56 @@
+[
+  {
+    "name": "carroll_tam",
+    "arxiv": "0802.0521",
+    "url": "https://arxiv.org/pdf/0802.0521",
+    "bytes": 137277,
+    "sha256": "80d862ea93f1fc664b08bfa6e5dc5367d28954f92742a8b804a3c1e50489e772",
+    "retrieved_utc": "2026-12-11T13:47:53.620374+00:00",
+    "status": "ok"
+  },
+  {
+    "name": "obousy_cleaver",
+    "arxiv": "0805.0019",
+    "url": "https://arxiv.org/pdf/0805.0019",
+    "bytes": 164317,
+    "sha256": "a9a91590783ddee77e41038b9c628d2eaaa04ac42804a03b805118f78a3436bf",
+    "retrieved_utc": "2026-12-11T13:47:53.612292+00:00",
+    "status": "ok"
+  },
+  {
+    "name": "chatrabhuti_et_al",
+    "arxiv": "0905.0328",
+    "url": "https://arxiv.org/pdf/0905.0328",
+    "bytes": 722540,
+    "sha256": "e5fd74b8028601821e7eff9d8727f39bf7173e7403b464c80a713a168c6fadb3",
+    "retrieved_utc": "2026-12-11T13:47:53.742154+00:00",
+    "status": "ok"
+  },
+  {
+    "name": "biswas_et_al",
+    "arxiv": "2611.12765",
+    "url": "https://arxiv.org/pdf/2611.12765",
+    "bytes": 7421800,
+    "sha256": "51d2bbc226168557c174ee27252a8becd8ae295056b0f6b02718bb229496fd46",
+    "retrieved_utc": "2026-12-11T13:47:54.278728+00:00",
+    "status": "ok"
+  },
+  {
+    "name": "lovrekovic",
+    "arxiv": "1512.07130",
+    "url": "https://arxiv.org/pdf/1512.07130",
+    "bytes": 181139,
+    "sha256": "c7cf85660913939c6b24efefc328c39346c69845d5c4db6346091c99edb0feb5",
+    "retrieved_utc": "2026-12-11T13:49:32.809717+00:00",
+    "status": "ok"
+  },
+  {
+    "name": "giombi_klebanov",
+    "arxiv": "1308.2337",
+    "url": "https://arxiv.org/pdf/1308.2337",
+    "bytes": 433072,
+    "sha256": "6d62d3de8f3c3aaab3000417d2ab3e97b3ba52e76f01679382025a02d541eb20",
+    "retrieved_utc": "2026-12-11T13:49:33.228961+00:00",
+    "status": "ok"
+  }
+]

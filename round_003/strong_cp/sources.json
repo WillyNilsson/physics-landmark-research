@@ -1,0 +1,132 @@
+{
+  "sources": [
+    {
+      "authors": "Alves and Nishi",
+      "title": "Effective description of Nelson-Barr models and the theta parameter",
+      "url": "https://arxiv.org/html/2506.03257v2",
+      "version_or_publication_date": "2025-09-23",
+      "sections_inspected": "Sections VI-VII, Eq. (152)",
+      "accessed": "2026-12-11",
+      "source_type": "primary research",
+      "previous_round_text_sha256": "8e36b3ebb2509c09a9d52e6e2f501cf9370a675d37bb261362a187e422458224"
+    },
+    {
+      "authors": "Valenti and Vecchi",
+      "title": "The CKM Phase and bar-theta in Nelson-Barr Models",
+      "url": "https://arxiv.org/pdf/2105.09122",
+      "version_or_publication_date": "2021-07-08",
+      "sections_inspected": "Eqs. (26)-(28); Appendix B",
+      "accessed": "2026-12-11",
+      "source_type": "primary research",
+      "previous_round_text_sha256": "9516a13707b4e1df17f11bf0fbea16d1c8b4e34b809f28a6e61841f6d582ae69"
+    },
+    {
+      "authors": "Murai and Nakayama",
+      "title": "Revisiting the Minimal Nelson-Barr Model",
+      "url": "https://arxiv.org/html/2407.16202v2",
+      "version_or_publication_date": "2024-11-15",
+      "sections_inspected": "Section 2.2, Table 1, Eqs. (11)-(13)",
+      "accessed": "2026-12-11",
+      "source_type": "primary research",
+      "retrieval": "Read public primary text through web tool; no full copyrighted source text is redistributed."
+    },
+    {
+      "authors": "Takahashi",
+      "title": "Nelson-Barr Inflation",
+      "url": "https://arxiv.org/html/2608.00498v1",
+      "version_or_publication_date": "2026-08-01",
+      "sections_inspected": "Section II, Table 1, Eqs. (20),(26)-(28)",
+      "accessed": "2026-12-11",
+      "source_type": "primary research",
+      "retrieval": "Read public primary text through web tool; no full copyrighted source text is redistributed."
+    },
+    {
+      "authors": "Cherchiglia and Nishi",
+      "title": "Solving the strong CP problem with non-conventional CP",
+      "url": "https://arxiv.org/html/1901.02024v2",
+      "version_or_publication_date": "2019-03-27",
+      "sections_inspected": "Section IV, including two-loop estimate",
+      "accessed": "2026-12-11",
+      "source_type": "primary research",
+      "previous_round_text_sha256": "174c415924cc94a89cdf4145ea19d14c9a90b6291c729120de53153e6bb0e729"
+    },
+    {
+      "authors": "Antusch, Hinze, and Saad",
+      "title": "Updated Running Quark and Lepton Parameters at Various Scales",
+      "url": "https://arxiv.org/html/2510.01312v2",
+      "version_or_publication_date": "2026-03-23",
+      "sections_inspected": "Table 2, MSbar, 3 TeV column, PDG-2024 inputs",
+      "accessed": "2026-12-11",
+      "source_type": "primary research",
+      "retrieval": "Read public primary text through web tool; no full copyrighted source text is redistributed."
+    },
+    {
+      "authors": "Dine and Draper",
+      "title": "Challenges for the Nelson-Barr Mechanism",
+      "url": "https://arxiv.org/html/1506.05433v2",
+      "version_or_publication_date": "2015",
+      "sections_inspected": "Scalar one- and two-loop thresholds; supersymmetric sections",
+      "accessed": "2026-12-11",
+      "source_type": "primary research",
+      "previous_round_text_sha256": "d7231ff97207af7a187a683ad3de81385d021843f12c0b53da6ec61afe1d846c"
+    },
+    {
+      "authors": "Bednyakov, Pikelner, and Velizhanin",
+      "title": "Three-loop SM beta-functions for matrix Yukawa couplings",
+      "url": "https://arxiv.org/pdf/1406.7171",
+      "version_or_publication_date": "2014-09-04",
+      "sections_inspected": "Eqs. (23)-(24); logarithmic derivative convention",
+      "accessed": "2026-12-11",
+      "source_type": "primary research",
+      "retrieval": "Read public primary text through web tool; no full copyrighted source text is redistributed."
+    },
+    {
+      "authors": "Hiller and Schmaltz",
+      "title": "Strong-Weak CP Hierarchy from Non-Renormalization Theorems",
+      "url": "https://arxiv.org/html/hep-ph/0201251v1",
+      "version_or_publication_date": "2002",
+      "sections_inspected": "Nonrenormalization, low-scale mediation, Appendix D",
+      "accessed": "2026-12-11",
+      "source_type": "primary research",
+      "previous_round_text_sha256": "f76de47ba660f7e26e187388a583dc7b9d0f54667010e70860afd2c6cc6c27bf"
+    },
+    {
+      "authors": "Dine, Perez, Ratzinger, and Savoray",
+      "title": "Nelson-Barr ultralight dark matter",
+      "url": "https://arxiv.org/html/2405.06744v1",
+      "version_or_publication_date": "2024-05-10",
+      "sections_inspected": "Appendix A flavor-spurion construction; distinction between g orthogonal g-prime and Re B orthogonal Im B",
+      "accessed": "2026-12-11",
+      "source_type": "primary research",
+      "previous_round_text_sha256": "a4963b0382d4d3baa1994077b4c54a54eb524cbab892dd860af95822299470d3"
+    }
+  ],
+  "input_table": {
+    "source_url": "https://arxiv.org/html/2510.01312v2",
+    "table": 2,
+    "scheme": "MSbar",
+    "scale_GeV": 3000,
+    "input_release": "PDG 2024",
+    "quark_yukawas": {
+      "u": 5.84e-06,
+      "c": 0.00295,
+      "t": 0.8242,
+      "d": 1.28e-05,
+      "s": 0.000254,
+      "b": 0.01321
+    },
+    "ckm_angles_radians": {
+      "theta12": 0.22705,
+      "theta23": 0.04307,
+      "theta13": 0.0038,
+      "delta": 1.139
+    },
+    "note": "Uses rounded central angles; their calculated J need not equal a separately tabulated median J."
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  }
+}

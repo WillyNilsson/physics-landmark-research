@@ -1,0 +1,4 @@
+PASS: 36 symbolic/numerical checks
+Exact H4 winding, controlled AdS example: -4.25200509698215777425658815898
+Earlier candidate cy/L lower bound: 7.3212232085562667564e+26
+Wrote quantum_spectrum_results.json

@@ -1,0 +1,5 @@
+PASS: 20 conditional branch checks
+Small-shift strict infimum: 16/57
+Positive-flux example R4: 0.000006934141335179416969354508
+Its radion mass squared: -0.00001134677673029359140439829
+Wrote leading_branch_results.json

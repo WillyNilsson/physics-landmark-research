@@ -1,0 +1,68 @@
+name: Partial exploration 002 public verification
+on:
+  push:
+    branches:
+      - partial-exploration-002-20261211
+    paths:
+      - 'partial_exploration_002/**'
+      - '.github/workflows/partial-exploration-002-lean.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: partial-exploration-002-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: partial_exploration_002
+          auto-config: false
+          build: false
+          use-github-cache: false
+          use-mathlib-cache: true
+      - name: Compile and audit exact named declarations
+        working-directory: partial_exploration_002
+        run: |
+          set -o pipefail
+          lean --version
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = 56a005855ea17e0b0958f73ec801ae140b0a1679
+          git diff --exit-code -- lake-manifest.json
+          lake env lean Proofs.lean | tee lean_output.txt
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          s=Path("lean_output.txt").read_text()
+          allowed={"propext","Classical.choice","Quot.sound"}
+          wanted={"PartialExploration002."+x for x in ("binomial_head_tail","extensive_moment_kernel","clock_shift_bound")}
+          got={n:set(filter(None,map(str.strip,a.split(",")))) for n,a in re.findall(r"'([^']+)' depends on axioms: \[(.*?)\]",s)}
+          got.update({n:set() for n in re.findall(r"'([^']+)' does not depend on any axioms",s)})
+          assert set(got)==wanted, got
+          assert all(a<=allowed for a in got.values()), got
+          print("PASS: all three declarations compiled and audited",got)
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reproduce diagnostics
+        working-directory: partial_exploration_002
+        run: |
+          python -m pip install mpmath numpy scipy
+          python verify_moments.py
+          OPENBLAS_NUM_THREADS=1 python verify_clocks.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: partial-exploration-002-evidence
+          path: |
+            partial_exploration_002/lean_output.txt
+            partial_exploration_002/moment_results.json
+            partial_exploration_002/clock_results.json
+          if-no-files-found: warn
+          retention-days: 30

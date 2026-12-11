@@ -1,0 +1,321 @@
+{
+  "status": "One-radiative-order aligned renormalizable protection; exact specified heavy-F CW calculation; higher-loop physical theta unbounded",
+  "symbolic": {
+    "H_zero_characteristic_polynomial": "(lambda-b)[(lambda-a)(lambda-b)-M^2 rho]",
+    "lambda_plus_first_order": "r + x",
+    "lambda_plus_second_order": "r*x*(d - 1)/t",
+    "heavy_CW_background_quadratic_before_minus_Nc_over_16pi2": "2*t*(ell - 1)*(r + 2*x)",
+    "heavy_CW_background_quartic_before_minus_Nc_over_16pi2": "ell*(r**2 + 2*x**2) + r*x*(2*d*(ell - 1) + 2)",
+    "Higgs_derivative_at_eta_zero": "x*y**2/(t + x)"
+  },
+  "spectral_and_CP": {
+    "random_backgrounds": 128,
+    "relative_spectrum_error": 1.0579575034660544e-15,
+    "relative_full_Higgs_phase_independence_error": 9.173709638878901e-16,
+    "generalized_CP_covariance_error": 0.0
+  },
+  "charged_currents": {
+    "random_mass_matrices": 128,
+    "gR_identity_error": 6.784308128021482e-15,
+    "gL_identity_error": 9.381852228901244e-15,
+    "largest_pairwise_CP_odd_product": 2.0400401509657455e-15,
+    "arbitrary_real_kernel_imaginary_part": 3.434657928493228e-15
+  },
+  "Higgs_derivative": {
+    "exact_heavy_Higgs_mass_coefficient": 3.964461805947383e-05,
+    "full_six_by_six_finite_difference": 3.964461805947383e-05,
+    "absolute_error": 2.255166035206658e-47
+  },
+  "radial_and_retuned_vacuum": [
+    {
+      "MF_GeV": 10000000000.0,
+      "epsilon": 0.0001,
+      "X_vev_GeV": 1000000.0,
+      "eta_vev_each_GeV": 21047347.702281706,
+      "lambda_D": 0.00037451691675472436,
+      "exact_heavy_F_delta_mX_squared_GeV2": 7.599055110061923e+18,
+      "exact_heavy_F_delta_meta_squared_GeV2": 3.79954434844344e+18,
+      "delta_mX_squared_over_f_squared": 7599055.110061924,
+      "delta_meta_squared_over_u_squared": 8577.026791296239,
+      "required_CP_even_quadratic_counterterm_X_GeV2": -7.599055110061923e+18,
+      "required_CP_even_quadratic_counterterm_eta_GeV2": -3.79954434844344e+18,
+      "exact_heavy_F_Higgs_mass_threshold_GeV2": 4839.611356961043,
+      "retuned_Hessian_positive_eigenvalues_in_Re_Im_coordinates_GeV2": [
+        7997110826158.411,
+        3543926762405943.5,
+        3543934612041504.5,
+        7087853524811887.0,
+        7087855223644646.0,
+        8.000000000078496e+20
+      ],
+      "retuned_Hessian_gauge_modes": 2,
+      "retuned_Hessian_gauge_residual_MF_units": 1.6318101187750614e-79,
+      "common_scalar_quartic_interval_with_positive_retuned_heavy_F_Hessian": [
+        0.1,
+        1.0
+      ],
+      "minimum_Re_Im_Hessian_eigenvalue_at_common_quartic_0p1_GeV2": 771097294942.0059,
+      "leading_cross_flavor_dimension5_quality_scale_only": 9.85693893214404e-11,
+      "scope": "Heavy-F potential only, lambda scalar couplings=1; not a full phenomenological or total-theta point"
+    },
+    {
+      "MF_GeV": 10000000000.0,
+      "epsilon": 0.001,
+      "X_vev_GeV": 10000000.0,
+      "eta_vev_each_GeV": 2104726.5815833323,
+      "lambda_D": 3.745152742806469e-05,
+      "exact_heavy_F_delta_mX_squared_GeV2": 7.599088436541829e+18,
+      "exact_heavy_F_delta_meta_squared_GeV2": 3.7995405870455066e+18,
+      "delta_mX_squared_over_f_squared": 75990.88436541829,
+      "delta_meta_squared_over_u_squared": 857708.5039969283,
+      "required_CP_even_quadratic_counterterm_X_GeV2": -7.599088436541829e+18,
+      "required_CP_even_quadratic_counterterm_eta_GeV2": -3.7995405870455066e+18,
+      "exact_heavy_F_Higgs_mass_threshold_GeV2": 483965.380615305,
+      "retuned_Hessian_positive_eigenvalues_in_Re_Im_coordinates_GeV2": [
+        35438991865787.67,
+        35438992650739.01,
+        70849918570006.66,
+        70877983731575.34,
+        800028037338962.9,
+        8.000000000000008e+20
+      ],
+      "retuned_Hessian_gauge_modes": 2,
+      "retuned_Hessian_gauge_residual_MF_units": 1.6844368521517611e-81,
+      "common_scalar_quartic_interval_with_positive_retuned_heavy_F_Hessian": [
+        0.1,
+        1.0
+      ],
+      "minimum_Re_Im_Hessian_eigenvalue_at_common_quartic_0p1_GeV2": 3543899186578.767,
+      "leading_cross_flavor_dimension5_quality_scale_only": 9.85690546207177e-12,
+      "scope": "Heavy-F potential only, lambda scalar couplings=1; not a full phenomenological or total-theta point"
+    },
+    {
+      "MF_GeV": 100000.0,
+      "epsilon": 0.1,
+      "X_vev_GeV": 10000.0,
+      "eta_vev_each_GeV": 22167.269040196352,
+      "lambda_D": 0.03924872663034547,
+      "exact_heavy_F_delta_mX_squared_GeV2": 724567972.9137843,
+      "exact_heavy_F_delta_meta_squared_GeV2": 374731021.297868,
+      "delta_mX_squared_over_f_squared": 7.2456797291378425,
+      "delta_meta_squared_over_u_squared": 0.7625972980243949,
+      "required_CP_even_quadratic_counterterm_X_GeV2": -724567972.9137843,
+      "required_CP_even_quadratic_counterterm_eta_GeV2": -374731021.297868,
+      "exact_heavy_F_Higgs_mass_threshold_GeV2": 0.4421248272463103,
+      "retuned_Hessian_positive_eigenvalues_in_Re_Im_coordinates_GeV2": [
+        800481379.8071223,
+        3931102533.6035814,
+        4027687328.1642346,
+        7844416573.585564,
+        7862205067.207163,
+        80101839771.36476
+      ],
+      "retuned_Hessian_gauge_modes": 2,
+      "retuned_Hessian_gauge_residual_MF_units": 7.847318212891331e-73,
+      "common_scalar_quartic_interval_with_positive_retuned_heavy_F_Hessian": [
+        0.1,
+        1.0
+      ],
+      "minimum_Re_Im_Hessian_eigenvalue_at_common_quartic_0p1_GeV2": 78072039.812418,
+      "leading_cross_flavor_dimension5_quality_scale_only": 1.0433200829852471e-13,
+      "scope": "Heavy-F potential only, lambda scalar couplings=1; not a full phenomenological or total-theta point"
+    },
+    {
+      "MF_GeV": 1000000.0,
+      "epsilon": 0.05,
+      "X_vev_GeV": 50000.0,
+      "eta_vev_each_GeV": 42222.16324747974,
+      "lambda_D": 0.007503646322568241,
+      "exact_heavy_F_delta_mX_squared_GeV2": 75855762779.15155,
+      "exact_heavy_F_delta_meta_squared_GeV2": 37900672413.16569,
+      "delta_mX_squared_over_f_squared": 30.34230511166062,
+      "delta_meta_squared_over_u_squared": 21.260131866525736,
+      "required_CP_even_quadratic_counterterm_X_GeV2": -75855762779.15155,
+      "required_CP_even_quadratic_counterterm_eta_GeV2": -37900672413.16569,
+      "exact_heavy_F_Higgs_mass_threshold_GeV2": 12.05630987883513,
+      "retuned_Hessian_positive_eigenvalues_in_Re_Im_coordinates_GeV2": [
+        14261688554.374632,
+        14274400789.401005,
+        19975635099.19496,
+        28523377108.749264,
+        28546557747.499977,
+        8000012734978.32
+      ],
+      "retuned_Hessian_gauge_modes": 2,
+      "retuned_Hessian_gauge_residual_MF_units": 5.011702880074626e-75,
+      "common_scalar_quartic_interval_with_positive_retuned_heavy_F_Hessian": [
+        0.1,
+        1.0
+      ],
+      "minimum_Re_Im_Hessian_eigenvalue_at_common_quartic_0p1_GeV2": 1426168855.437463,
+      "leading_cross_flavor_dimension5_quality_scale_only": 1.9798275316884737e-13,
+      "scope": "Heavy-F potential only, lambda scalar couplings=1; not a full phenomenological or total-theta point"
+    }
+  ],
+  "kinetic_mixing_and_gauge_hierarchy": {
+    "one_loop_abelian_charge_matrix": [
+      [
+        "155/18",
+        "12",
+        "-8/3"
+      ],
+      [
+        "12",
+        "373/3",
+        "16"
+      ],
+      [
+        "-8/3",
+        "16",
+        "10"
+      ]
+    ],
+    "RG_convention": "dZ_ab/dlog(mu)=-b_ab/(8pi^2), covariant derivative d-i q^T A",
+    "examples": [
+      {
+        "MF_and_chi_vev_GeV": 10000000000.0,
+        "epsilon": 0.001,
+        "UV_gY": 0.35,
+        "UV_gA_equal_gT": 0.1,
+        "UV_reference_GeV": 2.4e+18,
+        "charge_normalized_log": 19.296149481306266,
+        "canonical_kinetic_correlation_matrix": [
+          [
+            1.0,
+            0.08015123354679726,
+            -0.02009414674541348
+          ],
+          [
+            0.08015123354679726,
+            1.0,
+            0.03383319319995297
+          ],
+          [
+            -0.02009414674541348,
+            0.03383319319995297,
+            1.0
+          ]
+        ],
+        "two_new_gauge_masses_GeV": [
+          618526.8363269388,
+          5618308372.504439
+        ],
+        "Higgs_couplings_to_mass_eigenvectors": [
+          -0.009021991984854039,
+          0.00942774124031792
+        ],
+        "gauge_CW_delta_mH_squared_GeV2_at_mu_heavy_vector": -17766709196533.33,
+        "pure_gauge_beta_H_eta": 2.665004467298648e-07,
+        "scope": "Landau/MS potential with one-loop common-threshold kinetic running; no experimental viability assertion"
+      },
+      {
+        "MF_and_chi_vev_GeV": 10000000000.0,
+        "epsilon": 0.001,
+        "UV_gY": 0.35,
+        "UV_gA_equal_gT": 0.0003,
+        "UV_reference_GeV": 2.4e+18,
+        "charge_normalized_log": 19.296149481306266,
+        "canonical_kinetic_correlation_matrix": [
+          [
+            1.0,
+            0.000274565373654835,
+            -6.101460419719011e-05
+          ],
+          [
+            0.000274565373654835,
+            1.0,
+            3.5191904703343687e-07
+          ],
+          [
+            -6.101460419719011e-05,
+            3.5191904703343687e-07,
+            1.0
+          ]
+        ],
+        "two_new_gauge_masses_GeV": [
+          1897.3661692807182,
+          18973643.159537863
+        ],
+        "Higgs_couplings_to_mass_eigenvectors": [
+          -2.7675472347914544e-05,
+          3.40620652699663e-05
+        ],
+        "gauge_CW_delta_mH_squared_GeV2_at_mu_heavy_vector": -2644.9888391856834,
+        "pure_gauge_beta_H_eta": 3.9674814096595654e-17,
+        "scope": "Landau/MS potential with one-loop common-threshold kinetic running; no experimental viability assertion"
+      },
+      {
+        "MF_and_chi_vev_GeV": 100000.0,
+        "epsilon": 0.1,
+        "UV_gY": 0.35,
+        "UV_gA_equal_gT": 0.1,
+        "UV_reference_GeV": 2.4e+18,
+        "charge_normalized_log": 30.809074946276493,
+        "canonical_kinetic_correlation_matrix": [
+          [
+            1.0,
+            0.11318682209704034,
+            -0.030071604720023418
+          ],
+          [
+            0.11318682209704034,
+            1.0,
+            0.050258750576874435
+          ],
+          [
+            -0.030071604720023418,
+            0.050258750576874435,
+            1.0
+          ]
+        ],
+        "two_new_gauge_masses_GeV": [
+          611.2096120887123,
+          53774.27542798593
+        ],
+        "Higgs_couplings_to_mass_eigenvectors": [
+          -0.012683075235699039,
+          0.012217437176551967
+        ],
+        "gauge_CW_delta_mH_squared_GeV2_at_mu_heavy_vector": -2743.9177789801006,
+        "pure_gauge_beta_H_eta": 3.9985263776090024e-07,
+        "scope": "Landau/MS potential with one-loop common-threshold kinetic running; no experimental viability assertion"
+      },
+      {
+        "MF_and_chi_vev_GeV": 1000000.0,
+        "epsilon": 0.05,
+        "UV_gY": 0.35,
+        "UV_gA_equal_gT": 0.03,
+        "UV_reference_GeV": 2.4e+18,
+        "charge_normalized_log": 28.50648985328245,
+        "canonical_kinetic_correlation_matrix": [
+          [
+            1.0,
+            0.037953490491919276,
+            -0.008588849456374491
+          ],
+          [
+            0.037953490491919276,
+            1.0,
+            0.0050887584329005345
+          ],
+          [
+            -0.008588849456374491,
+            0.0050887584329005345,
+            1.0
+          ]
+        ],
+        "two_new_gauge_masses_GeV": [
+          945.8526223152886,
+          186497.60039385897
+        ],
+        "Higgs_couplings_to_mass_eigenvectors": [
+          -0.0037130481804404595,
+          0.00446343585662723
+        ],
+        "gauge_CW_delta_mH_squared_GeV2_at_mu_heavy_vector": -4390.541767666782,
+        "pure_gauge_beta_H_eta": 6.5749179064058525e-09,
+        "scope": "Landau/MS potential with one-loop common-threshold kinetic running; no experimental viability assertion"
+      }
+    ]
+  }
+}

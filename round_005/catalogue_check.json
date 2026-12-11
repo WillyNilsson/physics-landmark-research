@@ -1,0 +1,35 @@
+{
+  "url": "https://openrsi.foundation/openrsi-physics/data/commons_founding.json",
+  "sha256": "779db1337f70586aeee39ae139d197ed8e586d8142ebbd6d0b75cdf55ea78cf6",
+  "read_date": "2026-12-11",
+  "target_definitions_unchanged_from_round002": true,
+  "targets": [
+    {
+      "id": "PC-000002",
+      "no": 2,
+      "title": "Strong CP problem",
+      "tier": "landmark",
+      "status": "disputed",
+      "verification": "expert",
+      "statement": "Quantum chromodynamics (QCD), the theory of the strong interaction, admits a gluon topological term that violates CP, the combination of charge conjugation and spatial reflection. When all quarks are massive, the invariant angle \u03b8\u0304 combines the coefficient \u03b8 of this term with the phase of the quark mass determinant. In the conventional formulation of QCD, a small nonzero \u03b8\u0304 induces a neutron electric dipole moment proportional to \u03b8\u0304. Applying the experimental upper limit to this contribution gives |\u03b8\u0304| \u2272 10\u207b\u00b9\u2070 near zero. What explains this small angle while allowing the CP violation observed in weak interactions?"
+    },
+    {
+      "id": "PC-000109",
+      "no": 109,
+      "title": "Cosmological constant problem",
+      "tier": "landmark",
+      "status": "open",
+      "verification": "expert",
+      "statement": "In general relativity the vacuum can source curvature through a constant energy density. If a cosmological constant accounts for the observed acceleration, its effective energy density is of order 10\u207b\u2074\u2077 GeV\u2074 in units with \u210f = c = 1. Quantum fields contribute constant terms to the stress-energy that can be much larger at ordinary particle-physics scales. In an effective theory with gravity these contributions add to a cosmological term in the gravitational action. What physical mechanism explains the small gravitating sum and keeps it small when quantum corrections or heavy-particle thresholds are accounted for?"
+    },
+    {
+      "id": "PC-000308",
+      "no": 308,
+      "title": "The quantum measurement problem",
+      "tier": "landmark",
+      "status": "disputed",
+      "verification": "expert",
+      "statement": "Suppose a measuring device interacts with a quantum system in a superposition of two eigenstates of the quantity it records. Applying linear Schr\u00f6dinger dynamics to both gives an entangled state with a distinct pointer reading correlated to each eigenstate. The usual measurement rule instead assigns a definite reading in each run, with probabilities given by the Born rule. Coupling the pointer to its surroundings can suppress interference between readings in local observations. What account of the system, device and surroundings explains definite records and their statistics using precise physical rules that also apply during the measurement?"
+    }
+  ]
+}

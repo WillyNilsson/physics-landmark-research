@@ -1,0 +1,87 @@
+{
+  "recorded_utc": "2026-12-11T15:39:59.981485+00:00",
+  "status": "all included scripts passed",
+  "scope": "Reproduction of explicitly scoped calculations. No official verdict, full landmark solution, Lean certificate or novelty certification is implied.",
+  "scripts": [
+    {
+      "script": "strong_cp_quality/verify_quality.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.587,
+      "script_sha256": "a95e5168e222dfd73790144cfaf667e2f028df138089f95d7a9a4f674b13e416",
+      "stdout_file": "verification/strong_cp_quality__verify_quality.py.stdout.txt",
+      "stdout_sha256": "ec0fa3a44d30ca3f921aa4af985087864e52b27e633bdc8ff26ee219fc6d21a1",
+      "generated_results": [
+        {
+          "source": "strong_cp_quality/quality_results.json",
+          "captured_file": "verification/strong_cp_quality__verify_quality.py__quality_results.json",
+          "sha256": "ec0fa3a44d30ca3f921aa4af985087864e52b27e633bdc8ff26ee219fc6d21a1"
+        },
+        {
+          "source": "strong_cp_quality/operator_catalogue.json",
+          "captured_file": "verification/strong_cp_quality__verify_quality.py__operator_catalogue.json",
+          "sha256": "edb2166f36ed2f65c3bab22dc5483f9fad9db3f14e562207abb2aae0499a04f3"
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_uv_loops/verify_uv_loops.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.775,
+      "script_sha256": "20d212c17785d0e46cf8605cf7e8bf148d3affac08b314808334b4087e67a086",
+      "stdout_file": "verification/strong_cp_uv_loops__verify_uv_loops.py.stdout.txt",
+      "stdout_sha256": "0fe246d4d6bd8d9055903ce88d73a694eda8458a6268c85b0642c45b6f1c59e4",
+      "generated_results": [
+        {
+          "source": "strong_cp_uv_loops/uv_loop_results.json",
+          "captured_file": "verification/strong_cp_uv_loops__verify_uv_loops.py__uv_loop_results.json",
+          "sha256": "0fe246d4d6bd8d9055903ce88d73a694eda8458a6268c85b0642c45b6f1c59e4"
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_electroweak/verify_massive_kernel.py",
+      "exit_code": 0,
+      "elapsed_seconds": 4.052,
+      "script_sha256": "7a6ffe42484a09656ede790b52fbca9c248da008aed320107167f046641c2c70",
+      "stdout_file": "verification/strong_cp_electroweak__verify_massive_kernel.py.stdout.txt",
+      "stdout_sha256": "348ca76cd300e1d167203866d9a2b7fd84205583cc05d7329b3adb88dc3cb6cf",
+      "generated_results": [
+        {
+          "source": "strong_cp_electroweak/kernel_results.json",
+          "captured_file": "verification/strong_cp_electroweak__verify_massive_kernel.py__kernel_results.json",
+          "sha256": "348ca76cd300e1d167203866d9a2b7fd84205583cc05d7329b3adb88dc3cb6cf"
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_electroweak/verify_neutral_factorization.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.436,
+      "script_sha256": "3bbdbe696582a6f8f605310b6e9f0a4780ae61548ea4dd2b93d8872d4403f78b",
+      "stdout_file": "verification/strong_cp_electroweak__verify_neutral_factorization.py.stdout.txt",
+      "stdout_sha256": "056b33a145e3fe5534e4d3a23da9a812514bf9624d494ebd429b5ab93d8c0ef1",
+      "generated_results": [
+        {
+          "source": "strong_cp_electroweak/neutral_factorization_results.json",
+          "captured_file": "verification/strong_cp_electroweak__verify_neutral_factorization.py__neutral_factorization_results.json",
+          "sha256": "056b33a145e3fe5534e4d3a23da9a812514bf9624d494ebd429b5ab93d8c0ef1"
+        }
+      ]
+    },
+    {
+      "script": "vacuum_control/verify_corrected_saddle.py",
+      "exit_code": 0,
+      "elapsed_seconds": 3.568,
+      "script_sha256": "26c5b358efe51d57f54a2c5564076e381b0c3b650ee9855948dca904e13248ff",
+      "stdout_file": "verification/vacuum_control__verify_corrected_saddle.py.stdout.txt",
+      "stdout_sha256": "7a98143390c77f1bdc8c458d4bcc5d733214ec553da2bc6ab0e74812ee30ead9",
+      "generated_results": [
+        {
+          "source": "vacuum_control/corrected_saddle_results.json",
+          "captured_file": "verification/vacuum_control__verify_corrected_saddle.py__corrected_saddle_results.json",
+          "sha256": "d1204b5d18509c71f5dcf30eadd9786044d8ec4c9d8d6827d5883b8c5247de47"
+        }
+      ]
+    }
+  ]
+}

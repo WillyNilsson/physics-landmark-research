@@ -1,0 +1,101 @@
+{
+  "claim": "Scoped five-Yukawa neutral-scalar/up linear-H vertex factorization",
+  "hypotheses": [
+    "unbroken electroweak theory",
+    "one external Higgs",
+    "two up Yukawa vertices",
+    "one down-Higgs Yukawa vertex",
+    "two neutral-scalar Yukawa vertices coupling only down singlets",
+    "full heavy/light mass blocks and matched subtraction retained"
+  ],
+  "excluded": [
+    "scalar-Higgs portals",
+    "gauge links",
+    "extra down-Higgs Yukawa pairs",
+    "internal Higgs-vev insertions",
+    "higher-dimensional couplings",
+    "a theorem about every two-loop physical-theta graph"
+  ],
+  "topology": {
+    "allowed_open_words": [
+      [
+        "U",
+        "Udag",
+        "Y",
+        "S",
+        "S"
+      ]
+    ],
+    "external_H_placements": [
+      {
+        "external_H_at": "Y",
+        "higgs_chord": [
+          0,
+          1
+        ],
+        "scalar_chord": [
+          3,
+          4
+        ],
+        "fermion_bridge_after_Y": true
+      },
+      {
+        "external_H_at": "Udag",
+        "higgs_chord": [
+          0,
+          2
+        ],
+        "scalar_chord": [
+          3,
+          4
+        ],
+        "fermion_bridge_after_Y": true
+      }
+    ],
+    "neutral_tadpole_open_word": [
+      "U",
+      "Udag",
+      "Y",
+      "S"
+    ],
+    "closed_up_factor": "Tr(Yu Yu_dagger), real",
+    "extra_down_Yukawa_pair_example": [
+      "U",
+      "Udag",
+      "Y",
+      "S",
+      "Ydag",
+      "Y",
+      "S"
+    ],
+    "extra_example_Higgs_and_scalar_chords": [
+      [
+        0,
+        5
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "extra_example_SU2_factor": "-delta_external_indices",
+    "loop_counts": {
+      "original": 2,
+      "extra_pair": 3,
+      "extra_pair_with_two_vevs": 2
+    }
+  },
+  "determinant": {
+    "common_left_determinant": "h11*h22*u**2 + h11*u - h12**2*u**2 + h22*u + 1",
+    "exact_general_block_identity": "det(L_u M_S)=det(L_u) det(M_S)",
+    "real_near_identity_left_determinant": true,
+    "complex_example_isolated_mixed_trace": "1/3 - 7*I/3",
+    "complex_example_logdet_product": "1/3 - 7*I/3",
+    "mixed_logdet_coefficient": "0 exactly",
+    "heavy_left_row_only_case": "0 separately"
+  }
+}

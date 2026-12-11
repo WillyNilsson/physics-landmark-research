@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-11",
+  "scope": "Targeted primary-source audit. New correction and source coefficients follow direct equations in the notes. Novelty is not established.",
+  "sources": [
+    {
+      "id": "casimir_uv",
+      "authors": [
+        "Yu Asai",
+        "Yutaka Sakamura"
+      ],
+      "title": "UV sensitivity of Casimir energy",
+      "arxiv": "2112.04708",
+      "url": "https://arxiv.org/abs/2112.04708",
+      "journal_url": "https://academic.oup.com/ptep/article/2022/3/033B07/6528386",
+      "read_scope": "Primary abstract and journal-text discussion of regulator profiles and cutoff sensitivity. Used only for the distinction between a specified regulator diagnostic and an unknown ultraviolet completion.",
+      "retrieval_refs": [
+        "turn544234098view2",
+        "turn698681542search0"
+      ]
+    },
+    {
+      "id": "heat_kernel",
+      "authors": [
+        "D. V. Vassilevich"
+      ],
+      "title": "Heat kernel expansion: user's manual",
+      "arxiv": "hep-th/0306138",
+      "url": "https://arxiv.org/abs/hep-th/0306138",
+      "pdf_url": "https://arxiv.org/pdf/hep-th/0306138",
+      "read_scope": "Primary technical review: spinor squared operator in Section 3.3, equation (3.27), and the bulk Laplace coefficient (4.27) read in the full PDF. Not a full 120-page review.",
+      "retrieval_refs": [
+        "turn943292039view0",
+        "turn725603341view1",
+        "turn725603341view2"
+      ]
+    },
+    {
+      "id": "parity_5d",
+      "authors": [
+        "Federico Bonetti",
+        "Thomas W. Grimm",
+        "Stefan Hohenegger"
+      ],
+      "title": "One-loop Chern-Simons terms in five dimensions",
+      "arxiv": "1302.2918",
+      "url": "https://arxiv.org/abs/1302.2918",
+      "pdf_url": "https://arxiv.org/pdf/1302.2918",
+      "read_scope": "Primary research paper: full Section 2 and Tables 2.1-2.2 read for signed massive representations, charges and gauge/mixed Chern-Simons coefficients. Not used to claim a complete global-anomaly classification.",
+      "retrieval_refs": [
+        "turn544234098view1",
+        "turn943292039view1",
+        "turn943292039view2"
+      ]
+    },
+    {
+      "id": "massive_spectrum_prior",
+      "authors": [
+        "Emilian Dudas",
+        "Mariano Quiros"
+      ],
+      "title": "Five-dimensional Massive Vector Fields and Radion Stabilization",
+      "arxiv": "hep-th/0503157",
+      "url": "https://arxiv.org/abs/hep-th/0503157",
+      "read_scope": "Relevant full Section 5 was audited in round004: massive supersymmetric spectra and positive/zero Casimir minima. Existing prior art, not proof of the present completion.",
+      "prior_round_manifest": "../../round_004/vacuum/SOURCES.json"
+    },
+    {
+      "id": "two_loop_casimir_prior",
+      "authors": [
+        "Gero von Gersdorff",
+        "Arthur Hebecker"
+      ],
+      "title": "Radius Stabilization by Two-Loop Casimir Energy",
+      "arxiv": "hep-th/0504002",
+      "url": "https://arxiv.org/abs/hep-th/0504002",
+      "read_scope": "Primary abstract only for prior two-loop stabilization and perturbative control. No full-paper audit claimed.",
+      "retrieval_refs": [
+        "turn544234098view3"
+      ]
+    },
+    {
+      "id": "global_sequestering_context",
+      "authors": [
+        "N. Kaloper",
+        "A. Padilla",
+        "D. Stefanyszyn",
+        "G. Zahariade"
+      ],
+      "title": "A Manifestly Local Theory of Vacuum Energy Sequestering",
+      "arxiv": "1505.01492",
+      "url": "https://arxiv.org/abs/1505.01492",
+      "read_scope": "Background audited in round004; not newly reread and not used as a substitute for direct variation of the present reduced action.",
+      "prior_round_manifest": "../../round_004/vacuum/SOURCES.json"
+    },
+    {
+      "id": "omnia_context",
+      "authors": [
+        "Ben Coltman",
+        "Yixuan Li",
+        "Antonio Padilla"
+      ],
+      "title": "Cosmological consequences of Omnia Sequestra",
+      "arxiv": "1903.02829",
+      "url": "https://arxiv.org/abs/1903.02829",
+      "read_scope": "Background audited in round004, including affine-function and global-history qualifications; no assertion that its measure is identical to the present fixed-flux ensemble.",
+      "prior_round_manifest": "../../round_004/vacuum/SOURCES.json"
+    }
+  ]
+}

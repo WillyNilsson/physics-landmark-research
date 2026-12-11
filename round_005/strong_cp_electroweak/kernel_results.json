@@ -1,0 +1,134 @@
+{
+  "scope": "Finite positive-common-Higgs-mass three-graph remainder only",
+  "algebra": {
+    "primitive_derivative": "0",
+    "primitive_at_zero": "0",
+    "primitive_at_infinity": "-1",
+    "integral_of_f": "-1 exactly",
+    "soft_region_combination": "0 in d dimensions",
+    "hard_inner_coefficient": "2 epsilon^2 B11 h/P^2",
+    "kernel_bound": "-h/[(16pi^2)^2 A B] < R < 0 for h,A,B>0",
+    "no_total_angle_claim": true
+  },
+  "numerics": {
+    "parameter_kernel_cross_checks": [
+      {
+        "z": "0.01",
+        "kernel": "-0.007172715262599708909391419",
+        "independent_parameter_error": "3.2816682e-62"
+      },
+      {
+        "z": "0.1",
+        "kernel": "-0.05517815781521612065174466",
+        "independent_parameter_error": "7.292596e-62"
+      },
+      {
+        "z": "1.0",
+        "kernel": "-0.132875171850064787806351",
+        "independent_parameter_error": "0.0"
+      },
+      {
+        "z": "10.0",
+        "kernel": "-0.02222315307816876320317586",
+        "independent_parameter_error": "2.1683319e-60"
+      },
+      {
+        "z": "100.0",
+        "kernel": "-0.0005997662044557886724342304",
+        "independent_parameter_error": "1.0875616e-59"
+      }
+    ],
+    "independent_full_parameter_quadrature_Q11": [
+      {
+        "nodes": 128,
+        "value": -0.08597681105351579
+      },
+      {
+        "nodes": 256,
+        "value": -0.08597680975937991
+      },
+      {
+        "nodes": 512,
+        "value": -0.08597680967783011
+      }
+    ],
+    "Q11_reference": "-0.085976809672364722650390572218069267",
+    "independent_Q11_final_error": 5.465390093244455e-12,
+    "finite_mass_samples": [
+      {
+        "a": 1,
+        "b": 1,
+        "normalized_kernel": "-0.08597680967236472265039057"
+      },
+      {
+        "a": 10,
+        "b": 10,
+        "normalized_kernel": "-0.4057839015958929402841181"
+      },
+      {
+        "a": 100,
+        "b": 100,
+        "normalized_kernel": "-0.776299532794590984768146"
+      },
+      {
+        "a": 1000,
+        "b": 1000,
+        "normalized_kernel": "-0.9453514499265883069268441"
+      },
+      {
+        "a": 1000000,
+        "b": 1000000,
+        "normalized_kernel": "-0.9997515632347187506903614"
+      }
+    ],
+    "hard_region_epsilon_limit": [
+      {
+        "epsilon": ".001",
+        "AB_times_hard_coefficient": "-1.00146824099521570814615"
+      },
+      {
+        "epsilon": ".00001",
+        "AB_times_hard_coefficient": "-1.000014615521352595784926"
+      },
+      {
+        "epsilon": ".0000001",
+        "AB_times_hard_coefficient": "-1.000000146148535837605853"
+      }
+    ]
+  },
+  "benchmark": {
+    "M_GeV": "3000.0",
+    "m_s_GeV": "9412618.297666874",
+    "positive_probe_h_GeV2": "15625.0",
+    "normalized_kernel": "-0.953013483761620470814896425763",
+    "R_GeV_minus2": "-7.48886860695208765435924850417e-22",
+    "rigorous_absolute_kernel_bound_GeV_minus2": "7.8580930223494048372978185562e-22",
+    "scalar_scale_illustrations": [
+      {
+        "epsilon": "0.0001",
+        "scalar_mass_GeV": "9412618.297666874",
+        "normalized_kernel": "-0.9530134837616204708149",
+        "status": "Fixed-low-energy-mixing scaling only; not a UV-spectrum fit."
+      },
+      {
+        "epsilon": "0.001",
+        "scalar_mass_GeV": "941261.8297666874",
+        "normalized_kernel": "-0.9530130112667683676",
+        "status": "Fixed-low-energy-mixing scaling only; not a UV-spectrum fit."
+      },
+      {
+        "epsilon": "0.1",
+        "scalar_mass_GeV": "9412.618297666874",
+        "normalized_kernel": "-0.9487173950666289892249",
+        "status": "Fixed-low-energy-mixing scaling only; not a UV-spectrum fit."
+      }
+    ],
+    "angle": "Not computed: coupling completion and physical matching are missing."
+  },
+  "missing": [
+    "quartic/vev/EOM operator completion",
+    "gauge/Goldstone and full fermion-mass matching",
+    "direct topological and dipole matching",
+    "new UV-messenger/scalar/gauge thresholds"
+  ]
+}

@@ -1,5 +1,7 @@
 # PC-109: a fixed-flux symmetry completion and a stable leading radius branch
 
+> **Correction added in round 005, 11 December 2026:** the classical homogeneous flux constraints below cannot be imposed unchanged on a multiplier-dependent quantum effective action. The quantum curvature, zero multiplier-Hessian block and unchanged-geometry threshold interpretations are superseded. The conditional microscopic additive-shift identity and stated local potential algebra retain their original scope. See the [complete correction and recomputation](../../round_005/vacuum_control/CORRECTED_GLOBAL_SADDLE.md).
+
 **Round 004 — 11 December 2026. A constructive reduced-action result, not a full solution of PC-109.**
 
 The round-003 instability theorem can be evaded by changing the global action and adding a specified physical sector. This note gives an explicit completion with rigid topological compensators, a bosonic sector of free Abelian gauge fields, and an open positive-curvature interval with a positive **fixed-η leading local radius Hessian**. It also checks a massive Gaussian threshold without adjusting the prescribed flux data.

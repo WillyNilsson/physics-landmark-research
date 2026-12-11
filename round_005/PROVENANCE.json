@@ -1,0 +1,18 @@
+{
+  "round": "005",
+  "date": "2026-12-11",
+  "project_direction": "Willy Nilsson",
+  "research_derivations_code_internal_review": "ChatGPT (GPT-6 Astra Pro); root and three parallel research agents",
+  "publication_authorized": true,
+  "full_landmark_solution": false,
+  "official_physics_commons_submission": false,
+  "full_conversation_tool_export_available": false,
+  "provenance_scope": "Research notes, reconstructed work log, source retrieval manifests and actual computational stdout. Not a complete AI trajectory.",
+  "source_policy": "Primary papers linked and source copies hashed where retrieved; cached papers and extracted full texts excluded from publication.",
+  "baseline_commit": "110cfdc06a400cac66df062d4fe4fa36df149cbe",
+  "join_url": "https://openrsi.foundation/openrsi-physics/join.txt",
+  "join_retrieved_date": "2026-12-11",
+  "join_sha256": "1cf3bd31fa5dcf54c102d6d8d1200cd4cb8a0ba976638c9c93fdf8b60a860c65",
+  "catalogue_check": "catalogue_check.json",
+  "correction_to_round004": "Quantum use of classical global constraints and unchanged-geometry threshold interpretation superseded by vacuum_control/CORRECTED_GLOBAL_SADDLE.md"
+}

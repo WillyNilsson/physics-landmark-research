@@ -1,0 +1,69 @@
+{
+  "retrieved_or_rechecked_on": "2026-12-11",
+  "scope": "Primary-source checks for the calculation's method and operator/matching limitations; the massive kernel derivation is supplied in this directory.",
+  "sources": [
+    {
+      "id": "beneke_smirnov_1998",
+      "authors": "M. Beneke; V. A. Smirnov",
+      "title": "Asymptotic expansion of Feynman integrals near threshold",
+      "arxiv": "hep-ph/9711391",
+      "journal": "Nuclear Physics B 522 (1998) 321-344",
+      "url": "https://arxiv.org/abs/hep-ph/9711391",
+      "primary_pdf": "https://cds.cern.ch/record/338987/files/9711391.pdf",
+      "use": "Original expansion-by-regions prescription; not the source of the specific kernel coefficient."
+    },
+    {
+      "id": "smirnov_2024",
+      "authors": "V. A. Smirnov",
+      "title": "Expansion by regions: an overview",
+      "arxiv": "2406.11475v1",
+      "version_date": "2024-06-17",
+      "url": "https://arxiv.org/html/2406.11475v1",
+      "sections": "Section 1, prescription and Euclidean large-mass discussion",
+      "use": "Author's primary methodological account; regional expansions are integrated over the full domain with a common dimensional regulator."
+    },
+    {
+      "id": "jenkins_manohar_trott_2013",
+      "authors": "E. E. Jenkins; A. V. Manohar; M. Trott",
+      "title": "Renormalization Group Evolution of the Standard Model Dimension Six Operators I: Formalism and lambda Dependence",
+      "arxiv": "1308.2627v4",
+      "version_date": "2020-07-15",
+      "journal": "JHEP 10 (2013) 087",
+      "url": "https://arxiv.org/html/1308.2627v4",
+      "sections": "Sections 2.2, 3 and 4; Eqs. (19), (25), (63), (64)",
+      "use": "Higgs equations of motion, operator-basis dependence, and dimension-six corrections to dimension-four parameters and topological coefficients."
+    },
+    {
+      "id": "alves_nishi_2025",
+      "authors": "G. H. S. Alves; C. C. Nishi",
+      "title": "Effective description of Nelson-Barr models and the theta parameter",
+      "arxiv": "2506.03257v2",
+      "version_date": "2025-09-23",
+      "journal": "JHEP 09 (2025) 162",
+      "url": "https://arxiv.org/html/2506.03257v2",
+      "sections": "VI.4-VI.5, Eqs. (102)-(110), appendix B",
+      "use": "Higgs-dependent mass/topological compensation and the requirement to track the complete EFT rather than a single mass vertex.",
+      "prior_cached_text": "../../physics_landmarks_002/strong_cp/sources/nb_eft_2025.txt"
+    },
+    {
+      "id": "banno_hisano_kitahara_osamura_2024",
+      "authors": "T. Banno; J. Hisano; T. Kitahara; N. Osamura",
+      "title": "Closer look at the matching condition for radiative QCD theta parameter",
+      "arxiv": "2311.07817v2",
+      "version_date": "2024-02-28",
+      "journal": "JHEP 02 (2024) 195",
+      "url": "https://arxiv.org/html/2311.07817v2",
+      "sections": "Sections 3-4 and conclusions",
+      "use": "Primary examples where direct topological matching contains contributions missed by a loop-corrected mass determinant.",
+      "prior_cache_directory": "../../physics_landmarks_004/strong_cp_thresholds/source_cache/"
+    }
+  ],
+  "prior_work_read": [
+    "../../physics_landmarks_004/strong_cp_thresholds/REPORT.md",
+    "../../physics_landmarks_004/strong_cp_thresholds/TWO_LOOP_PORTAL_DERIVATION.md",
+    "../../physics_landmarks_004/strong_cp_uv/GAUGED_TREE_EMBEDDING.md",
+    "../strong_cp_quality/ALL_DEGREE_QUALITY.md",
+    "../strong_cp_quality/verify_quality.py"
+  ],
+  "novelty_statement": "The calculation is derived and checked here; no claim of historical priority or absence from the literature is made."
+}

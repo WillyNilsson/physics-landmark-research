@@ -79,7 +79,8 @@
       "verification_script": "vacuum/verify_global_completion.py",
       "limits": [
         "The new full coupled spectrum and off-shell quantum functional are uncomputed.",
-        "This changes the action and auxiliary equation of the prior instability theorem."
+        "This changes the action and auxiliary equation of the prior instability theorem.",
+        "Round005 retains this local algebraic result but corrects the independent global quantum equations needed for a simultaneous saddle."
       ],
       "full_landmark_solution": false,
       "novelty_established": false
@@ -87,16 +88,18 @@
     {
       "id": "004-VAC-3",
       "problem_id": "PC-000109",
-      "status": "Gaussian_threshold_and_power_counting_checked",
+      "status": "historical_calculation_with_corrected_quantum_interpretation",
       "statement": "A massive free scalar threshold is recomputed at unchanged flux data; a large-species scaling example satisfies the stated loop and species-cutoff inequalities.",
       "note": "vacuum/GLOBAL_COMPLETION.md",
       "verification_script": "vacuum/verify_global_completion.py",
       "limits": [
         "Finite Gaussian constant-product determinants only.",
-        "The tiny curvature is selected by input flux ratios; enormous species multiplicity is not phenomenologically justified."
+        "The tiny curvature is selected by input flux ratios; enormous species multiplicity is not phenomenologically justified.",
+        "Round005 corrects the global saddle. The old threshold test imposed incomplete classical constraints at loop order and does not establish unchanged quantum geometry."
       ],
       "full_landmark_solution": false,
-      "novelty_established": false
+      "novelty_established": false,
+      "historical_status_before_correction": "Gaussian_threshold_and_power_counting_checked"
     },
     {
       "id": "004-MEAS-1",
@@ -126,5 +129,13 @@
       "novelty_established": false
     }
   ],
-  "full_landmark_solutions": 0
+  "full_landmark_solutions": 0,
+  "correction_in_round_005": {
+    "note": "../round_005/vacuum_control/CORRECTED_GLOBAL_SADDLE.md",
+    "summary": "Historical classical constraints and zero multiplier block do not remain the full quantum saddle; multiplier derivatives of the loop functional must be included. Unchanged-geometry quantum threshold interpretation withdrawn. Conditional microscopic shift identity retained.",
+    "affected_claims": [
+      "004-VAC-2",
+      "004-VAC-3"
+    ]
+  }
 }

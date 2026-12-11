@@ -1,0 +1,133 @@
+{
+  "round": "005",
+  "date": "2026-12-11",
+  "claims": [
+    {
+      "id": "005-SCP-1",
+      "problem_id": "PC-000002",
+      "status": "scoped_analytic_protection_theorem",
+      "statement": "The aligned renormalizable model has no CP-odd correction at one radiative order on the stable CP-prime branch, including direct matching by the stated coupling argument.",
+      "note": "strong_cp_uv_loops/ONE_LOOP_CLOSURE.md",
+      "verification_script": "strong_cp_uv_loops/verify_uv_loops.py",
+      "limits": [
+        "Excludes generic reflection-breaking quality insertions, mixed higher loops, extra charged/up Yukawas and global CP/gravity anomalies.",
+        "Boundary alignment and stable vacuum branch are assumptions; no total-angle bound."
+      ],
+      "full_landmark_solution": false,
+      "novelty_established": false
+    },
+    {
+      "id": "005-SCP-2",
+      "problem_id": "PC-000002",
+      "status": "exact_spectral_potential_and_local_numerical_stability",
+      "statement": "Exact two-heavy-F potential and Higgs derivative; finite CP-even scalar mass adjustments give a locally stable low-MF branch for a common quartic interval.",
+      "note": "strong_cp_uv_loops/COLEMAN_WEINBERG.md",
+      "verification_script": "strong_cp_uv_loops/verify_uv_loops.py",
+      "limits": [
+        "Specified heavy-F-corrected potential only, not all radial thresholds or a global vacuum theorem.",
+        "MS at mu=MF with displayed boundary inputs; no running/refitted phenomenology."
+      ],
+      "full_landmark_solution": false,
+      "novelty_established": false
+    },
+    {
+      "id": "005-SCP-3",
+      "problem_id": "PC-000002",
+      "status": "conditional_all_degree_tree_certificate",
+      "statement": "At MF=1e5 GeV and epsilon=.1, the stated all-degree derivative-free tree-quality box has |delta theta|<1.1253e-13; full six-state tree flavor continuation is checked.",
+      "note": "strong_cp_quality/ALL_DEGREE_QUALITY.md",
+      "verification_script": "strong_cp_quality/verify_quality.py",
+      "limits": [
+        "Real monomial/flavor coefficients bounded by one; convergent expansion; fixed scalar magnitudes; lambda_E=1; specified topological normalization.",
+        "All-degree means scalar operator degree, not all loop orders.",
+        "Excludes scalar-potential magnitude shifts, loop insertions, nonperturbative condensates and a total-angle prediction."
+      ],
+      "full_landmark_solution": false,
+      "novelty_established": false
+    },
+    {
+      "id": "005-SCP-4",
+      "problem_id": "PC-000002",
+      "status": "scoped_topology_and_determinant_zero",
+      "statement": "The unbroken five-Yukawa neutral-exchange/up sector factorizes and has zero mixed determinant phase when the complete heavy/light mass block is retained.",
+      "note": "strong_cp_electroweak/NEUTRAL_EXCHANGE_ZERO.md",
+      "verification_script": "strong_cp_electroweak/verify_neutral_factorization.py",
+      "limits": [
+        "One external Higgs; exactly two up, one down-Higgs and two neutral-singlet Yukawa vertices.",
+        "Excludes portals, gauge links, extra down Yukawas, background vevs and general two-loop closure."
+      ],
+      "full_landmark_solution": false,
+      "novelty_established": false
+    },
+    {
+      "id": "005-SCP-5",
+      "problem_id": "PC-000002",
+      "status": "exact_kernel_and_asymptotic_bound",
+      "statement": "The specified positive-common-Higgs-mass two-loop remainder has an exact negative kernel with integral -1 and rigorous bound |R|<h/[(16pi^2)^2 A B].",
+      "note": "strong_cp_electroweak/MASSIVE_KERNEL.md",
+      "verification_script": "strong_cp_electroweak/verify_massive_kernel.py",
+      "limits": [
+        "A,B,h positive, zero external momentum, specified three graphs and subtraction.",
+        "Not a completed electroweak operator basis or total physical-angle bound."
+      ],
+      "full_landmark_solution": false,
+      "novelty_established": false
+    },
+    {
+      "id": "005-VAC-1",
+      "problem_id": "PC-000109",
+      "status": "correction_by_direct_variation",
+      "statement": "The global quantum saddle includes W_D,W_Sigma,W_Theta; corrected leading stationary and threshold examples satisfy all six equations and generally change geometry.",
+      "note": "vacuum_control/CORRECTED_GLOBAL_SADDLE.md",
+      "verification_script": "vacuum_control/verify_corrected_saddle.py",
+      "limits": [
+        "Supersedes quantum interpretation of round004 classical constraints/zero multiplier Hessian block/unchanged geometry.",
+        "Conditional microscopic fixed-sector additive-shift identity remains; full off-shell determinant and measure are uncomputed."
+      ],
+      "full_landmark_solution": false,
+      "novelty_established": false
+    },
+    {
+      "id": "005-VAC-2",
+      "problem_id": "PC-000109",
+      "status": "scoped_composite_source_obstruction",
+      "statement": "At the canonical point, scalar source coefficients 1+2a-11a^2+180a^3 show the specified small-pair positive-curvature window has |two-loop|/one-loop>1.9367.",
+      "note": "vacuum_control/CORRECTED_GLOBAL_SADDLE.md",
+      "verification_script": "vacuum_control/verify_corrected_saddle.py",
+      "limits": [
+        "Stated scalar action and local zero-winding subtraction; no general no-go against resummations or other matched theories.",
+        "Not a convergent all-order composite or full-gravity calculation."
+      ],
+      "full_landmark_solution": false,
+      "novelty_established": false
+    },
+    {
+      "id": "005-VAC-3",
+      "problem_id": "PC-000109",
+      "status": "decoupling_amplitude_and_cutoff_diagnostics",
+      "statement": "Explicit contact plus radion exchange gives the stated elastic partial wave; winding proper-time tails include radius derivatives.",
+      "note": "vacuum_control/LOCAL_SCATTERING_AND_CONTROL.md",
+      "verification_script": "vacuum_control/verify_corrected_saddle.py",
+      "limits": [
+        "Decoupling amplitude and specified regulator diagnostics; no all-channel unitarity, universal UV error or complete foliation path integral."
+      ],
+      "full_landmark_solution": false,
+      "novelty_established": false
+    },
+    {
+      "id": "005-VAC-4",
+      "problem_id": "PC-000109",
+      "status": "exploratory_spectrum_diagnostics_only",
+      "statement": "A specified replicated Maxwell/paired-Dirac spectrum reduces known source-loop ratios to .0022 at p=1000.",
+      "note": "vacuum_control/LOCAL_SCATTERING_AND_CONTROL.md",
+      "verification_script": "vacuum_control/verify_corrected_saddle.py",
+      "limits": [
+        "Not yet a certified controlled branch.",
+        "Composite matching, all vertices, gradient domain, gravity, flux selection and Lorentzian completion remain open."
+      ],
+      "full_landmark_solution": false,
+      "novelty_established": false
+    }
+  ],
+  "full_landmark_solutions": 0
+}

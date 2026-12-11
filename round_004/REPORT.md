@@ -1,5 +1,7 @@
 # Physics landmark research, round 004
 
+> **Correction added in round 005, 11 December 2026:** the classical homogeneous flux constraints below cannot be imposed unchanged on a multiplier-dependent quantum effective action. The quantum curvature, zero multiplier-Hessian block and unchanged-geometry threshold interpretations are superseded. The conditional microscopic additive-shift identity and stated local potential algebra retain their original scope. See the [complete correction and recomputation](../round_005/vacuum_control/CORRECTED_GLOBAL_SADDLE.md).
+
 **The strongest progress is on strong CP: an explicit gauged tree embedding and a cancellation of a specified two-loop vertex contribution. No full Physics Commons landmark has been solved.** The vacuum investigation has a stable positive-curvature window in a modified leading reduced model, together with an exact conditional vacuum-shift identity. The measurement investigation closes the apparatus-dependent law by adopting established Bell dynamics.
 
 Willy Nilsson directed the research. ChatGPT performed the derivations, coding, literature checks and internal cross-review. Date: 11 December 2026. This report continues [round003](../round_003/REPORT.md); it does not change the scope of earlier claims.

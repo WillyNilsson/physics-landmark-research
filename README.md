@@ -14,7 +14,18 @@ distinct from external expert review.
 
 ## Read the work
 
-- [Round 004 report](round_004/REPORT.md): the current continuation, with an
+- [Round 005 report](round_005/REPORT.md): the current continuation, with a
+  scoped one-radiative-order strong-CP zero, an all-degree conditional tree-quality
+  bound and a lower messenger-scale branch, a finite two-loop kernel and another
+  factorization zero, plus corrected vacuum global equations and a small-spectrum
+  control obstruction.
+- [Round 005 claim registry](round_005/claim_registry.json) and
+  [internal cross-review](round_005/REVIEW.md).
+- **[Vacuum correction notice](round_005/vacuum_control/CORRECTED_GLOBAL_SADDLE.md):**
+  round 004's classical geometric constraints were incorrectly imposed unchanged
+  on its multiplier-dependent quantum effective action. The quantum-background
+  and unchanged-geometry threshold interpretations are superseded explicitly.
+- [Round 004 report](round_004/REPORT.md): the previous continuation, with an
   anomaly-free gauged tree embedding of the strong-CP benchmark, a specified
   two-loop vertex cancellation, an explicit fixed-flux vacuum completion, and
   a finite measurement completion using established Bell dynamics.
@@ -39,9 +50,9 @@ distinct from external expert review.
 
 | Landmark | Checked results | What remains unresolved |
 | --- | --- | --- |
-| Cosmological constant, PC-109 | Prior conditional instability theorem; modified fixed-flux action with an exact conditional additive-shift identity; open positive fixed-eta local-radion window and massive Gaussian threshold tests | Selected small flux ratio; full coupled off-shell spectrum and interacting thresholds; Lorentzian and ultraviolet completion; viable hidden-field content |
+| Cosmological constant, PC-109 | Prior conditional instability theorem; conditional fixed-sector additive-shift identity; corrected global quantum equations; explicit scalar-composite obstruction to a small-spectrum shortcut | Selected flux data; renormalized composite constraints, all vertices and full off-shell gravity spectrum; Lorentzian and ultraviolet completion; viable hidden-field content |
 | Quantum measurement, PC-308 | Prior finite apparatus results; established Bell law applied to arbitrary finite interacting Hamiltonians and a programmed X/Z apparatus; explicit noninvasive-feedback signalling counterexample | An original empirically discriminating or regulator-independent physical completion; the broad finite law is adopted prior art |
-| Strong CP, PC-2 | Common-scale quark benchmark; reflection theorem; anomaly-free renormalizable tree embedding and stable scalar vacuum; specified leading two-loop portal/up vertex cancellation | Complete physical-angle matching including the new UV fields; electroweak-suppressed and higher-loop terms; full quality, phenomenology and cosmology |
+| Strong CP, PC-2 | Anomaly-free tree embedding; scoped renormalizable one-radiative-order zero; all-degree conditional derivative-free tree-quality bound; lower-scale messenger branch; two specified two-loop zeros and a finite positive-mass kernel | Complete physical-angle matching, genuine linked and electroweak-suppressed higher-loop terms, quality insertions, scalar spectrum, running/refit, phenomenology and cosmology |
 
 The original positive vacuum-energy minimum is a result for an **assumed
 potential**. The motivating exactly projectable action does not have the
@@ -69,6 +80,16 @@ quantum thresholds absent from the separate two-loop vertex calculation. Those
 results cannot be combined into an uncomputed total-angle bound. Bell dynamics
 closes a finite measurement-model gap through an established theory.
 
+Round 005 corrects the global quantum saddle: multiplier derivatives of the loop
+functional must appear in its constraint equations. The old exact quantum
+curvature/unchanged-geometry interpretation is withdrawn; the conditional
+microscopic additive-shift identity survives. The minimal fermion alternative
+fails its next composite-source loop test. In the strong-CP branch, the
+100 TeV messenger point has a conditional all-degree **tree** quality bound
+below 1.1253e-13 and a checked one-radiative-order zero for the aligned
+**renormalizable** theory. The latter excludes generic quality insertions;
+neither result bounds the uncomputed higher-loop sum.
+
 ## Reproduce
 
     python -m pip install -r requirements.txt
@@ -76,12 +97,13 @@ closes a finite measurement-model gap through an established theory.
     python round_002/run_all.py
     python round_003/run_all.py
     python round_004/run_all.py
+    python round_005/run_all.py
 
 The runner downloads nothing. The original published glass figure data are
 included with pinned provenance and individual hashes. Source papers are linked,
-not redistributed. The four rounds contain ten, eight, six and five calculation
+not redistributed. The five rounds contain ten, eight, six, five and five calculation
 scripts respectively. The latest local results are in the
-[round-004 verification summary](round_004/verification_summary.json).
+[round-005 verification summary](round_005/verification_summary.json).
 [GitHub Actions](https://github.com/WillyNilsson/physics-landmark-research/actions)
 records fresh combined runs and preserves their actual outputs. The
 [baseline CI record](round_002/BASELINE_CI.json) also contains the independently
@@ -107,6 +129,11 @@ testing research commit `826115fae11919a8572abe2dab7ec586791589d2`.
 The [round-004 CI record](ci/round_004_github_actions.json) contains all four
 runner summaries from the actual completed job log. Every new script, stdout
 and generated-result hash matches the published local run.
+
+The five round-005 calculations pass locally. Actual combined GitHub Actions
+verification will be recorded after the research commit is published. Historical
+scripts reproduce their stated calculations; a passing run does not reinstate a
+physical interpretation explicitly corrected in a later round.
 
 ## Evidence and publication status
 

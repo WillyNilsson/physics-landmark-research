@@ -1,0 +1,7 @@
+PASS: 26 corrected-saddle and bounded-control checks
+Reference corrected area ratio: 1.8
+All six reference equations residual: 5.1239042e-76
+Small-spectrum one/two/three-loop source terms: 0.8 -1.76 11.52
+Canonical dS two-/one-loop ratio lower bound: 1.93671908587908
+Fixed-flux threshold saddles: 6
+Wrote corrected_saddle_results.json

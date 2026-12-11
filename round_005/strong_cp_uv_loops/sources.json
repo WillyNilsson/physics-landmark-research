@@ -1,0 +1,26 @@
+[
+  {
+    "file": "martin_effective_potential.pdf",
+    "url": "https://arxiv.org/pdf/hep-ph/0111209v2",
+    "bytes": 313395,
+    "sha256": "05faaa98a9865df4b8f52a47f4658a541d3c9ab1852a08a59c1473ed2fa61f9a"
+  },
+  {
+    "file": "kinetic_mixing.pdf",
+    "url": "https://arxiv.org/pdf/1308.1674v2",
+    "bytes": 165634,
+    "sha256": "d705b5f0705383f38a647ea5cf74ab8dd4789e89cfdde9641dca9410d2988a1f"
+  },
+  {
+    "file": "nb_eft.pdf",
+    "url": "https://arxiv.org/pdf/2506.03257v2",
+    "bytes": 1105282,
+    "sha256": "fef66d64071118ed830a6989e1049b2e2aca14663221f9f90ecc14dd16eb54d9"
+  },
+  {
+    "file": "theta_matching.pdf",
+    "url": "https://arxiv.org/pdf/2311.07817v2",
+    "bytes": 957259,
+    "sha256": "1b5fd99797e66890faab60d7c264be410252ba1fd12beb6935159dee7bb68319"
+  }
+]

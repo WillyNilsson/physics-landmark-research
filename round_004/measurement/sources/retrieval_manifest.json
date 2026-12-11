@@ -1,0 +1,37 @@
+[
+  {
+    "name": "bell_type",
+    "url": "https://arxiv.org/pdf/quant-ph/0407116",
+    "bytes": 603793,
+    "sha256": "05fb01e427a7ae00d3c26cc31e47e006d157d53e7a9139321dd6f6b5d57b0ff0",
+    "pdftotext_exit": 0
+  },
+  {
+    "name": "bell_existence",
+    "url": "https://arxiv.org/pdf/math/0312294",
+    "bytes": 225697,
+    "sha256": "ed3e34d814884bc37cff4610d3e54f07c65954eddc367a75899bc4729f45c714",
+    "pdftotext_exit": 0
+  },
+  {
+    "name": "measurement_feedback",
+    "url": "https://arxiv.org/pdf/1509.08705",
+    "bytes": 587129,
+    "sha256": "864e72af875aac26a54e93a8f6cfe28107dbb15ae9134bf1d9adf7956c669f09",
+    "pdftotext_exit": 0
+  },
+  {
+    "name": "perfect_transfer",
+    "url": "https://arxiv.org/pdf/quant-ph/0309131",
+    "bytes": 141189,
+    "sha256": "875e900a236afc14c3ea3f27729cda76e629c7f1854750323d4c554fe82622cc",
+    "pdftotext_exit": 0
+  },
+  {
+    "name": "curie_weiss",
+    "url": "https://arxiv.org/pdf/cond-mat/0203460",
+    "bytes": 125075,
+    "sha256": "f71c1d6576f9e28f273c7bc8ada10dac9c63d76b981630f963cd40fd5a521f33",
+    "pdftotext_exit": 0
+  }
+]

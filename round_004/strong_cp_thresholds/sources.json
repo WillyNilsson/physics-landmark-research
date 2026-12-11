@@ -1,0 +1,72 @@
+[
+  {
+    "id": "AN25",
+    "authors": "G. H. S. Alves; C. C. Nishi",
+    "title": "Effective description of Nelson-Barr models and the theta parameter",
+    "url": "https://arxiv.org/html/2506.03257v2",
+    "publication": "JHEP 09 (2025) 162",
+    "used": "Tree C_BdHH; one-loop matching and theta running, equations 41, 51, 55, 95-98, 102-111",
+    "accessed_date": "2026-12-11",
+    "cache_status": "Existing round002 source cache, excluded from current artifacts",
+    "cache_sha256": "8e36b3ebb2509c09a9d52e6e2f501cf9370a675d37bb261362a187e422458224"
+  },
+  {
+    "id": "AHS26",
+    "authors": "S. Antusch; K. Hinze; S. Saad",
+    "title": "Updated Running Quark and Lepton Parameters at Various Scales",
+    "url": "https://arxiv.org/html/2510.01312v2",
+    "publication": "Phys. Rev. D 113 (2026) 095011",
+    "used": "Table 2, 3 TeV, MSbar, PDG-2024 input column; inherited round003 reconstruction",
+    "accessed_date": "2026-12-11"
+  },
+  {
+    "id": "VV21",
+    "authors": "A. Valenti; L. Vecchi",
+    "title": "The CKM phase and theta in Nelson-Barr models",
+    "url": "https://arxiv.org/abs/2105.09122",
+    "publication": "JHEP 07 (2021) 203",
+    "used": "Irreducible mediator corrections distinct from scalar-sector thresholds",
+    "accessed_date": "2026-12-11"
+  },
+  {
+    "id": "ANV26",
+    "authors": "G. H. S. Alves; C. C. Nishi; L. Vecchi",
+    "title": "Nelson-Barr Models with Vector-Like Quark Doublets",
+    "url": "https://arxiv.org/html/2604.02506v1",
+    "used": "Section V scope of the accidental symmetry and irreducible corrections",
+    "cache": "source_cache/doublet_2026.html",
+    "accessed_date": "2026-12-11",
+    "cache_sha256": "001a4788efba3f74b325c177e95d849014c78096642ce5add93dfb08ace9f64c"
+  },
+  {
+    "id": "BHKO24",
+    "authors": "T. Banno; J. Hisano; T. Kitahara; N. Osamura",
+    "title": "Closer look at the matching condition for radiative QCD theta parameter",
+    "url": "https://arxiv.org/html/2311.07817v2",
+    "publication": "JHEP 02 (2024) 195",
+    "used": "Physical topological matching can require contributions beyond the mass-determinant phase",
+    "cache": "source_cache/banno_matching_2024.html",
+    "accessed_date": "2026-12-11",
+    "cache_sha256": "5b3173b58f2ff9a5d8b125bab1cccefc133d83553bcd4c6ae8711a5eff0847e1"
+  },
+  {
+    "id": "VV23",
+    "authors": "A. Valenti; L. Vecchi",
+    "title": "Perturbative running of topological angles",
+    "url": "https://arxiv.org/html/2210.09328v2",
+    "publication": "JHEP 01 (2023) 131",
+    "used": "Checked distinction between direct theta running and Yukawa-phase running; no numerical bound imported",
+    "cache": "source_cache/theta_running_2023.html",
+    "accessed_date": "2026-12-11",
+    "cache_sha256": "2e35868cd579694c3bc0df43339652b9d87387fe74ff40a5567a681f365f2b35"
+  },
+  {
+    "id": "LX03",
+    "authors": "M. Luo; Y. Xiao",
+    "title": "Two-loop Renormalization Group Equations in the Standard Model",
+    "url": "https://arxiv.org/pdf/hep-ph/0207271",
+    "publication": "Phys. Rev. Lett. 90 (2003) 011601",
+    "used": "Equations (3)-(4): common opposite-Yukawa coefficient; discussion after (7), Fig. 1: related known SU(2) cancellation",
+    "accessed_date": "2026-12-11"
+  }
+]

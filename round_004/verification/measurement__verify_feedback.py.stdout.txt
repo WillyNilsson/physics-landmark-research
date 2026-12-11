@@ -1,0 +1,22 @@
+{
+  "status": "all exact symbolic checks passed",
+  "model_tested": "noninvasively latch the actual Bob configuration; feed X into the wavefunction iff the latch is one",
+  "alice_options": [
+    "identity",
+    "Hadamard on her qubit"
+  ],
+  "bob_initial_reduced_state": "I/2 for both Alice choices",
+  "latched_one_Z_branch_jump_rate": "2*tan(theta)",
+  "latched_one_Z_branch_survival_probability": "cos(theta)**2",
+  "X_prepared_global_state_currents": "identically zero under Bob X evolution",
+  "noninvasive_feedback_P_Bob_zero_identity_Alice": "sin(theta)**2/2 + 1/2",
+  "noninvasive_feedback_P_Bob_zero_Hadamard_Alice": "1/2",
+  "noninvasive_feedback_probability_difference": "sin(theta)**2/2",
+  "difference_at_pi_over_2": 0.5,
+  "ordinary_quantum_copy_then_feedback_both_choices": "1 - cos(theta)**2/2",
+  "ordinary_quantum_protocol_difference": 0,
+  "record_erasure_P_X_plus_at_visibility_v": "v/2 + 1/2",
+  "unitary_completion_record_erasure_P_X_plus": 1,
+  "fundamental_dephasing_record_erasure_P_X_plus": "(1+exp(-2*gamma*tau))/2",
+  "scope": "explicit feedback extension is ruled out; standard Bell theory and consistent measurement-feedback models are not ruled out"
+}

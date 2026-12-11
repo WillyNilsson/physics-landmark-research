@@ -1,0 +1,13 @@
+{
+  "round": "004",
+  "date": "2026-12-11",
+  "project_direction": "Willy Nilsson",
+  "research_derivations_code_internal_review": "ChatGPT (GPT-6 Astra Pro)",
+  "publication_authorized": true,
+  "full_landmark_solution": false,
+  "official_physics_commons_submission": false,
+  "full_conversation_tool_export_available": false,
+  "provenance_scope": "Research notes, reconstructed work log, source retrieval manifests and actual computational stdout. Not a complete AI trajectory.",
+  "source_policy": "Primary papers linked and hashed; cached PDFs and extracted full texts excluded from publication.",
+  "baseline_commit": "14c26e9ed4108f43220744555b70cdfd6eb10c8c"
+}

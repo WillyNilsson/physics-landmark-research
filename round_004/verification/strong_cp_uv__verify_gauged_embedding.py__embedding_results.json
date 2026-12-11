@@ -1,0 +1,158 @@
+{
+  "status": "Tree embedding checked; full radiative angle and UV quality not bounded",
+  "anomalies": {
+    "continuous_anomalies": {
+      "gravity^2_Y": "0",
+      "SU3^2_Y": "0",
+      "SU2^2_Y": "0",
+      "gravity^2_A": "0",
+      "SU3^2_A": "0",
+      "SU2^2_A": "0",
+      "gravity^2_T": "0",
+      "SU3^2_T": "0",
+      "SU2^2_T": "0",
+      "Y_Y_Y": "0",
+      "Y_Y_A": "0",
+      "Y_Y_T": "0",
+      "Y_A_A": "0",
+      "Y_A_T": "0",
+      "Y_T_T": "0",
+      "A_A_A": "0",
+      "A_A_T": "0",
+      "A_T_T": "0",
+      "T_T_T": "0",
+      "SU3^3": "0"
+    },
+    "weak_doublets": 12,
+    "kinetic_mixing_beta_traces": {
+      "YA": "12",
+      "YT": "-8/3",
+      "AT": "16"
+    },
+    "generalized_CP_reflection_even_parity_checks": {
+      "SU3_instanton_sign_exponent": 6,
+      "SU2_instanton_sign_exponent": 4,
+      "Weyl_component_count": 22,
+      "integer_charge_square_YY": 144,
+      "integer_charge_square_YA": 48,
+      "integer_charge_square_YT": 0,
+      "integer_charge_square_AA": 48,
+      "integer_charge_square_AT": 0,
+      "integer_charge_square_TT": 0
+    }
+  },
+  "selection_rules": {
+    "renormalizable_singlet_yukawas": {
+      "DL_d": [],
+      "DL_DR": [
+        "X"
+      ],
+      "DL_FR": [
+        "eta1",
+        "eta2"
+      ],
+      "FL_d": [
+        "Xc"
+      ],
+      "FL_DR": [],
+      "FL_FR": [
+        "bare"
+      ]
+    },
+    "SM_Higgs_yukawas_allowed": {
+      "d": true,
+      "DR": false,
+      "FR": false
+    },
+    "finite_operator_enumeration": {
+      "barDL_DR": {
+        "0": [],
+        "1": [
+          "X"
+        ],
+        "2": [],
+        "3": [
+          "X*X*Xc",
+          "X*chi*chic",
+          "X*eta1*eta1c",
+          "X*eta1*eta2c",
+          "X*eta1c*eta2",
+          "X*eta2*eta2c"
+        ],
+        "4": [
+          "X*chi*eta1c*eta1c",
+          "X*chi*eta1c*eta2c",
+          "X*chi*eta2c*eta2c",
+          "X*chic*eta1*eta1",
+          "X*chic*eta1*eta2",
+          "X*chic*eta2*eta2"
+        ]
+      },
+      "barQ_H_DR": {
+        "0": [],
+        "1": [],
+        "2": [],
+        "3": [
+          "X*X*eta1c",
+          "X*X*eta2c"
+        ],
+        "4": [
+          "X*X*chic*eta1",
+          "X*X*chic*eta2"
+        ]
+      },
+      "barQ_H_FR": {
+        "0": [],
+        "1": [
+          "X"
+        ],
+        "2": []
+      }
+    }
+  },
+  "scalar_vacuum": {
+    "potential_at_vacuum": "0",
+    "hessian_rank": 6,
+    "hessian_eigenvalues": {
+      "72": 1,
+      "0": 2,
+      "64": 1,
+      "3332/25 - 4*sqrt(190689)/25": 1,
+      "4*sqrt(190689)/25 + 3332/25": 1,
+      "32": 1,
+      "864/25": 1
+    },
+    "two_zero_modes_are_gauge": true,
+    "CP_odd_Im_eta1c_eta2": "-4"
+  },
+  "determinant": {
+    "symbolic_block_identity": "0",
+    "colored_determinant": "det(m) * det(M_F) * lambda_D * lambda_E * abs(X)^2",
+    "assumption": "real positive determinant factors, CP sets bare theta=0 branch"
+  },
+  "matching": {
+    "MF_GeV": 10000000000.0,
+    "chi_vev_GeV": 10000000000.0,
+    "X_vev_GeV": 1000000.0,
+    "eta_vev_each_GeV": 21047347.702281706,
+    "epsilon": 0.0001,
+    "lambda_D": 0.00037451691675472436,
+    "K_DL": 1.000008859816906,
+    "K_d_first_two": 1.00000001,
+    "canonical_mass_matching_max_error_GeV": 0.0,
+    "full_six_by_six_vs_four_by_four_light_mass_relative_error": 2.47469677243139e-25,
+    "full_six_by_six_vs_four_by_four_CKM_modulus_error": 2.8470050759672183e-25,
+    "full_six_by_six_Jarlskog": 3.256077435790591e-05,
+    "full_colored_determinant_phase": 0.0,
+    "full_down_matrix_generalized_CP_error": 0.0,
+    "symbolic_determinant_numerical_relative_error": 2.4545467326488633e-91,
+    "down_type_mass_singular_values_GeV": [
+      0.002226537832561965,
+      0.04418286011176255,
+      2.2978566225506762,
+      3000.000000316436,
+      10000000050.0,
+      10000044348.985746
+    ]
+  }
+}

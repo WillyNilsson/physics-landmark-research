@@ -14,7 +14,13 @@ distinct from external expert review.
 
 ## Read the work
 
-- [Round 003 report](round_003/REPORT.md): the current continuation, with an
+- [Round 004 report](round_004/REPORT.md): the current continuation, with an
+  anomaly-free gauged tree embedding of the strong-CP benchmark, a specified
+  two-loop vertex cancellation, an explicit fixed-flux vacuum completion, and
+  a finite measurement completion using established Bell dynamics.
+- [Round 004 claim registry](round_004/claim_registry.json) and
+  [internal cross-review](round_004/REVIEW.md).
+- [Round 003 report](round_003/REPORT.md): the previous continuation, with an
   arbitrary-input measurement construction, a realistic strong-CP benchmark,
   the coupled vacuum spectrum and a conditional instability theorem.
 - [Round 003 claim registry](round_003/claim_registry.json) and
@@ -33,9 +39,9 @@ distinct from external expert review.
 
 | Landmark | Checked results | What remains unresolved |
 | --- | --- | --- |
-| Cosmological constant, PC-109 | Coupled local AdS scalar/gravity spectrum and positive residue; physical-mode winding integrals; reduced global-response identities; conditional instability of every nonnegative-curvature stationary point in a specified leading ansatz | Complete off-shell quantum functional; stable small positive solution; protected heavy-threshold response; global selection and nonlinear/causal viability |
-| Quantum measurement, PC-308 | Exact conditioning-bias minimax; finite apparatus for arbitrary independent qubits; bounded-below autonomous clock/pointer model with a specified collapse law and Born limiting records | A universal choice of record dynamics; microscopic/local implementation; environmental and experimental/relativistic viability |
-| Strong CP, PC-2 | Common-scale six-Yukawa/four-CKM benchmark; renormalizable down-sector generalized CP; exact specified-operator quality bound; six-contraction reflection theorem | Mixed scalar/up finite thresholds; complete running/matching; ultraviolet protection; full phenomenological and cosmological completion |
+| Cosmological constant, PC-109 | Prior conditional instability theorem; modified fixed-flux action with an exact conditional additive-shift identity; open positive fixed-eta local-radion window and massive Gaussian threshold tests | Selected small flux ratio; full coupled off-shell spectrum and interacting thresholds; Lorentzian and ultraviolet completion; viable hidden-field content |
+| Quantum measurement, PC-308 | Prior finite apparatus results; established Bell law applied to arbitrary finite interacting Hamiltonians and a programmed X/Z apparatus; explicit noninvasive-feedback signalling counterexample | An original empirically discriminating or regulator-independent physical completion; the broad finite law is adopted prior art |
+| Strong CP, PC-2 | Common-scale quark benchmark; reflection theorem; anomaly-free renormalizable tree embedding and stable scalar vacuum; specified leading two-loop portal/up vertex cancellation | Complete physical-angle matching including the new UV fields; electroweak-suppressed and higher-loop terms; full quality, phenomenology and cosmology |
 
 The original positive vacuum-energy minimum is a result for an **assumed
 potential**. The motivating exactly projectable action does not have the
@@ -56,18 +62,26 @@ strong zero modes, Nelson–Barr matching and several other ingredients have
 established prior art. The notes acknowledge that overlap. Novelty of the
 derived applications and bounds is not certified.
 
+Round 004 changes the vacuum action and global auxiliary equation explicitly.
+Its positive local-radion result does not imply stability of every mode or
+explain the selected flux ratio. The strong-CP tree embedding introduces new
+quantum thresholds absent from the separate two-loop vertex calculation. Those
+results cannot be combined into an uncomputed total-angle bound. Bell dynamics
+closes a finite measurement-model gap through an established theory.
+
 ## Reproduce
 
     python -m pip install -r requirements.txt
     python round_001/run_all.py
     python round_002/run_all.py
     python round_003/run_all.py
+    python round_004/run_all.py
 
 The runner downloads nothing. The original published glass figure data are
 included with pinned provenance and individual hashes. Source papers are linked,
-not redistributed. The three rounds contain ten, eight and six calculation
+not redistributed. The four rounds contain ten, eight, six and five calculation
 scripts respectively. The latest local results are in the
-[round-003 verification summary](round_003/verification_summary.json).
+[round-004 verification summary](round_004/verification_summary.json).
 [GitHub Actions](https://github.com/WillyNilsson/physics-landmark-research/actions)
 records fresh combined runs and preserves their actual outputs. The
 [baseline CI record](round_002/BASELINE_CI.json) also contains the independently

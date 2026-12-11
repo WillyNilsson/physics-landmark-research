@@ -1,0 +1,161 @@
+{
+  "scope": "Targeted primary-source audit for round 004 PC-109. Not an exhaustive novelty search. Cached PDFs are research inputs, not required release artifacts.",
+  "date": "2026-12-11",
+  "sources": [
+    {
+      "name": "local_sequestering",
+      "arxiv": "1505.01492",
+      "url": "https://arxiv.org/pdf/1505.01492",
+      "bytes": 128906,
+      "sha256": "4a4f9dfab05e8fa89df3b441b273e1199e53aff55ec2f042e6364ec1df396540",
+      "retrieved_utc": "2026-12-11T14:24:28.129236+00:00",
+      "status": "ok",
+      "title": "A Manifestly Local Theory of Vacuum Energy Sequestering",
+      "authors": [
+        "N. Kaloper",
+        "A. Padilla",
+        "D. Stefanyszyn",
+        "G. Zahariade"
+      ],
+      "source_type": "primary research paper",
+      "read_scope": "Relevant action, global constraints and residual-vacuum interpretation in full PDF.",
+      "novelty_claim_supported": false
+    },
+    {
+      "name": "graviton_sequestering",
+      "arxiv": "1606.04958",
+      "url": "https://arxiv.org/pdf/1606.04958",
+      "bytes": 266016,
+      "sha256": "5d117ec33f56d7d771e2805c02f71a65a3b9591619c482f88b93c0cf1bf57fda",
+      "retrieved_utc": "2026-12-11T14:24:28.275619+00:00",
+      "status": "ok",
+      "title": "Vacuum Energy Sequestering and Graviton Loops",
+      "authors": [
+        "N. Kaloper",
+        "A. Padilla"
+      ],
+      "source_type": "primary research paper",
+      "read_scope": "Full argument surrounding equations (8)-(13), including the topological Gauss-Bonnet coupling.",
+      "novelty_claim_supported": false
+    },
+    {
+      "name": "omnia_cosmology",
+      "arxiv": "1903.02829",
+      "url": "https://arxiv.org/pdf/1903.02829",
+      "bytes": 308072,
+      "sha256": "1c9cb03a1803353ac9eb80f6f6063c09d3c0bc33162c97d85c9fab4c218edfab",
+      "retrieved_utc": "2026-12-11T14:24:28.202008+00:00",
+      "status": "ok",
+      "title": "Cosmological consequences of Omnia Sequestra",
+      "authors": [
+        "B. Coltman",
+        "Y. Li",
+        "A. Padilla"
+      ],
+      "source_type": "primary research paper",
+      "read_scope": "Global equations, footnote 3 concerning affine functions, phase-transition and historical-integral caveats in full PDF.",
+      "novelty_claim_supported": false
+    },
+    {
+      "name": "monodromy_sequestering",
+      "arxiv": "1903.07612",
+      "url": "https://arxiv.org/pdf/1903.07612",
+      "bytes": 312931,
+      "sha256": "9a4022e37fdd6a22a01b2c44d7df7a856921a9c156381dbdbe4b61c7b3b8bced",
+      "retrieved_utc": "2026-12-11T14:24:28.321575+00:00",
+      "status": "ok",
+      "title": "Quantum corrections to vacuum energy sequestering (with monodromy)",
+      "authors": [
+        "B. K. El-Menoufi",
+        "S. Nagy",
+        "F. Niedermann",
+        "A. Padilla"
+      ],
+      "source_type": "primary research paper",
+      "read_scope": "Construction and path-integral discussion; axion-loop generation of additional structures and the conditional survival of cancellation in that enlarged model. Title and authors checked against PDF first page.",
+      "novelty_claim_supported": false
+    },
+    {
+      "name": "ss_radion",
+      "arxiv": "hep-th/0310190",
+      "url": "https://arxiv.org/pdf/hep-th/0310190",
+      "bytes": 254725,
+      "sha256": "7754935c833bf7f5931e247abeb010b1eaa0a4b3d21e179dd861c9afea307067",
+      "retrieved_utc": "2026-12-11T14:24:28.304140+00:00",
+      "status": "ok",
+      "title": "Scherk-Schwarz Supersymmetry Breaking with Radion Stabilization",
+      "authors": [
+        "G. von Gersdorff",
+        "M. Quiros",
+        "A. Riotto"
+      ],
+      "source_type": "primary research paper",
+      "read_scope": "Off-shell supergravity implementation and explicit bulk/brane counterterms in full PDF.",
+      "novelty_claim_supported": false
+    },
+    {
+      "name": "ss_massive_vectors",
+      "arxiv": "hep-th/0503157",
+      "url": "https://arxiv.org/pdf/hep-th/0503157",
+      "bytes": 250129,
+      "sha256": "e4c144c9c3c63773380959acbe42197a717acb84a85ad6c51eb48a5ca125ff03",
+      "retrieved_utc": "2026-12-11T14:31:37.486825+00:00",
+      "status": "ok",
+      "title": "Five-dimensional Massive Vector Fields and Radion Stabilization",
+      "authors": [
+        "E. Dudas",
+        "M. Quiros"
+      ],
+      "source_type": "primary research paper",
+      "read_scope": "Full Section 5, equations (5.7)-(5.18), massive determinants and Figure 1 positive/zero-minimum examples.",
+      "novelty_claim_supported": false
+    },
+    {
+      "name": "canonical_sequester",
+      "arxiv": "1606.01282",
+      "url": "https://arxiv.org/pdf/1606.01282",
+      "bytes": 373891,
+      "sha256": "7c07994a830ed110d3f1e221e5aad590404da130aaad862e607286c3ef8fc834",
+      "retrieved_utc": "2026-12-11T14:31:37.566214+00:00",
+      "status": "ok",
+      "title": "Canonical formulation and path integral for local vacuum energy sequestering",
+      "authors": [
+        "R. Bufalo",
+        "J. Kluson",
+        "M. Oksanen"
+      ],
+      "source_type": "primary research paper",
+      "read_scope": "Relevant Sections 3-4 on measure, zero modes, fixed-parameter boundary states and additional global-parameter integration.",
+      "novelty_claim_supported": false
+    },
+    {
+      "name": "species_strings",
+      "arxiv": "1004.3744",
+      "url": "https://arxiv.org/abs/1004.3744",
+      "title": "Species and Strings",
+      "authors": [
+        "G. Dvali",
+        "C. Gomez"
+      ],
+      "source_type": "primary research paper",
+      "read_scope": "Primary abstract only, for the dimension-dependent species-length scaling. No full-paper audit claimed.",
+      "novelty_claim_supported": false
+    },
+    {
+      "name": "analyticity_uv",
+      "arxiv": "hep-th/0602178",
+      "url": "https://arxiv.org/abs/hep-th/0602178",
+      "title": "Causality, Analyticity and an IR Obstruction to UV Completion",
+      "authors": [
+        "A. Adams",
+        "N. Arkani-Hamed",
+        "S. Dubovsky",
+        "A. Nicolis",
+        "R. Rattazzi"
+      ],
+      "source_type": "primary research paper",
+      "read_scope": "Primary abstract only, to identify an unresolved ultraviolet-consistency question. Not used to claim a model-specific no-go theorem.",
+      "novelty_claim_supported": false
+    }
+  ]
+}

@@ -1,0 +1,1090 @@
+{
+  "status": "all checks passed",
+  "novelty": "Bell jump ontology and quantum equilibrium are established theory",
+  "generic_family": {
+    "interacting_chains": [
+      {
+        "sites": 2,
+        "dimension": 4,
+        "continuity_error": 1.8041124150158794e-16,
+        "current_antisymmetry_error": 1.4098389984023063e-16,
+        "energy_distribution_error": 7.771561172376096e-16,
+        "mean_energy_error": 5.030698080332741e-16,
+        "maximum_equilibrium_jump_flux": 0.7046748428692151,
+        "frobenius_jump_flux_bound": 1.3935566009315876
+      },
+      {
+        "sites": 3,
+        "dimension": 8,
+        "continuity_error": 1.4007892068512717e-16,
+        "current_antisymmetry_error": 1.0185597245739991e-16,
+        "energy_distribution_error": 6.938893903907228e-16,
+        "mean_energy_error": 1.2351231148954867e-15,
+        "maximum_equilibrium_jump_flux": 1.275711404399013,
+        "frobenius_jump_flux_bound": 2.681641288464958
+      },
+      {
+        "sites": 4,
+        "dimension": 16,
+        "continuity_error": 1.1102230246251565e-16,
+        "current_antisymmetry_error": 9.042215635959492e-17,
+        "energy_distribution_error": 3.3306690738754696e-16,
+        "mean_energy_error": 1.2212453270876722e-15,
+        "maximum_equilibrium_jump_flux": 1.4608932350948756,
+        "frobenius_jump_flux_bound": 4.825101035211594
+      },
+      {
+        "sites": 5,
+        "dimension": 32,
+        "continuity_error": 1.0234868508263162e-16,
+        "current_antisymmetry_error": 5.133679438917223e-17,
+        "energy_distribution_error": 2.914335439641036e-16,
+        "mean_energy_error": 9.71445146547012e-16,
+        "maximum_equilibrium_jump_flux": 2.263705300426727,
+        "frobenius_jump_flux_bound": 8.352436770188687
+      }
+    ],
+    "real_stationary_state_has_zero_rates": true,
+    "zero_amplitude_instantaneous_flux_is_zero": true
+  },
+  "programmed_apparatus": {
+    "dimension": 192,
+    "clock_cells": 6,
+    "register_bits": 5,
+    "fixed_hamiltonian_programs": 2,
+    "results": [
+      {
+        "program": "Z",
+        "input": "zero",
+        "exact_record_zero_probability": 1.0,
+        "absolute_sampling_error": 0.0,
+        "sampling_standard_error": 0.0,
+        "current_continuity_error": 1.6653345369377348e-16,
+        "energy_mean_error": 0.0,
+        "energy_second_moment_error": 1.3322676295501878e-15,
+        "full_energy_distribution_error": 6.106226635438361e-16,
+        "schrodinger_equation_error": 5.204170427930421e-16,
+        "state_normalization_error": 8.881784197001252e-16,
+        "shots": 1200,
+        "record_zero_frequency": 1.0,
+        "mean_jump_count": 5.0,
+        "max_jump_count": 5,
+        "backward_clock_jumps": 0,
+        "record_disagreements": 0,
+        "example_paths": [
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "00000"
+            },
+            {
+              "t": 1.176113598,
+              "clock": 1,
+              "register_bits": "00000"
+            },
+            {
+              "t": 1.197624292,
+              "clock": 2,
+              "register_bits": "00000"
+            },
+            {
+              "t": 1.797231749,
+              "clock": 3,
+              "register_bits": "00000"
+            },
+            {
+              "t": 2.304082535,
+              "clock": 4,
+              "register_bits": "00000"
+            },
+            {
+              "t": 2.543597544,
+              "clock": 5,
+              "register_bits": "00000"
+            }
+          ],
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "00000"
+            },
+            {
+              "t": 0.982224423,
+              "clock": 1,
+              "register_bits": "00000"
+            },
+            {
+              "t": 1.101574617,
+              "clock": 2,
+              "register_bits": "00000"
+            },
+            {
+              "t": 2.087432074,
+              "clock": 3,
+              "register_bits": "00000"
+            },
+            {
+              "t": 2.8832861,
+              "clock": 4,
+              "register_bits": "00000"
+            },
+            {
+              "t": 3.12031863,
+              "clock": 5,
+              "register_bits": "00000"
+            }
+          ]
+        ]
+      },
+      {
+        "program": "Z",
+        "input": "one",
+        "exact_record_zero_probability": 0.0,
+        "absolute_sampling_error": 0.0,
+        "sampling_standard_error": 0.0,
+        "current_continuity_error": 1.6653345369377348e-16,
+        "energy_mean_error": 0.0,
+        "energy_second_moment_error": 1.3322676295501878e-15,
+        "full_energy_distribution_error": 6.106226635438361e-16,
+        "schrodinger_equation_error": 5.204170427930421e-16,
+        "state_normalization_error": 8.881784197001252e-16,
+        "shots": 1200,
+        "record_zero_frequency": 0.0,
+        "mean_jump_count": 5.0,
+        "max_jump_count": 5,
+        "backward_clock_jumps": 0,
+        "record_disagreements": 0,
+        "example_paths": [
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "01000"
+            },
+            {
+              "t": 0.871945097,
+              "clock": 1,
+              "register_bits": "01000"
+            },
+            {
+              "t": 1.12405695,
+              "clock": 2,
+              "register_bits": "01100"
+            },
+            {
+              "t": 1.632148404,
+              "clock": 3,
+              "register_bits": "01100"
+            },
+            {
+              "t": 1.861032493,
+              "clock": 4,
+              "register_bits": "01110"
+            },
+            {
+              "t": 2.170020382,
+              "clock": 5,
+              "register_bits": "01111"
+            }
+          ],
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "01000"
+            },
+            {
+              "t": 0.561260905,
+              "clock": 1,
+              "register_bits": "01000"
+            },
+            {
+              "t": 1.014351381,
+              "clock": 2,
+              "register_bits": "01100"
+            },
+            {
+              "t": 1.148567477,
+              "clock": 3,
+              "register_bits": "01100"
+            },
+            {
+              "t": 2.17269829,
+              "clock": 4,
+              "register_bits": "01110"
+            },
+            {
+              "t": 2.41704983,
+              "clock": 5,
+              "register_bits": "01111"
+            }
+          ]
+        ]
+      },
+      {
+        "program": "Z",
+        "input": "plus",
+        "exact_record_zero_probability": 0.4999999999999999,
+        "absolute_sampling_error": 0.0008333333333332416,
+        "sampling_standard_error": 0.014433756729740645,
+        "current_continuity_error": 1.1102230246251565e-16,
+        "energy_mean_error": 0.0,
+        "energy_second_moment_error": 1.5543122344752192e-15,
+        "full_energy_distribution_error": 4.440892098500626e-16,
+        "schrodinger_equation_error": 3.608224830031759e-16,
+        "state_normalization_error": 8.881784197001252e-16,
+        "shots": 1200,
+        "record_zero_frequency": 0.49916666666666665,
+        "mean_jump_count": 5.0,
+        "max_jump_count": 5,
+        "backward_clock_jumps": 0,
+        "record_disagreements": 0,
+        "example_paths": [
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "01000"
+            },
+            {
+              "t": 0.154364706,
+              "clock": 1,
+              "register_bits": "01000"
+            },
+            {
+              "t": 1.742971599,
+              "clock": 2,
+              "register_bits": "01100"
+            },
+            {
+              "t": 2.268265346,
+              "clock": 3,
+              "register_bits": "01100"
+            },
+            {
+              "t": 2.526810647,
+              "clock": 4,
+              "register_bits": "01110"
+            },
+            {
+              "t": 2.880407815,
+              "clock": 5,
+              "register_bits": "01111"
+            }
+          ],
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "01000"
+            },
+            {
+              "t": 0.357841097,
+              "clock": 1,
+              "register_bits": "01000"
+            },
+            {
+              "t": 0.754496757,
+              "clock": 2,
+              "register_bits": "01100"
+            },
+            {
+              "t": 1.827631317,
+              "clock": 3,
+              "register_bits": "01100"
+            },
+            {
+              "t": 1.923114556,
+              "clock": 4,
+              "register_bits": "01110"
+            },
+            {
+              "t": 2.133360367,
+              "clock": 5,
+              "register_bits": "01111"
+            }
+          ]
+        ]
+      },
+      {
+        "program": "Z",
+        "input": "minus",
+        "exact_record_zero_probability": 0.4999999999999999,
+        "absolute_sampling_error": 0.005833333333333246,
+        "sampling_standard_error": 0.014433756729740645,
+        "current_continuity_error": 1.1102230246251565e-16,
+        "energy_mean_error": 0.0,
+        "energy_second_moment_error": 1.5543122344752192e-15,
+        "full_energy_distribution_error": 4.440892098500626e-16,
+        "schrodinger_equation_error": 3.608224830031759e-16,
+        "state_normalization_error": 8.881784197001252e-16,
+        "shots": 1200,
+        "record_zero_frequency": 0.49416666666666664,
+        "mean_jump_count": 5.0,
+        "max_jump_count": 5,
+        "backward_clock_jumps": 0,
+        "record_disagreements": 0,
+        "example_paths": [
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "01000"
+            },
+            {
+              "t": 0.065023571,
+              "clock": 1,
+              "register_bits": "01000"
+            },
+            {
+              "t": 1.017393849,
+              "clock": 2,
+              "register_bits": "01100"
+            },
+            {
+              "t": 1.11990563,
+              "clock": 3,
+              "register_bits": "01100"
+            },
+            {
+              "t": 1.533205087,
+              "clock": 4,
+              "register_bits": "01110"
+            },
+            {
+              "t": 2.528773388,
+              "clock": 5,
+              "register_bits": "01111"
+            }
+          ],
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "00000"
+            },
+            {
+              "t": 0.553867482,
+              "clock": 1,
+              "register_bits": "00000"
+            },
+            {
+              "t": 0.889551565,
+              "clock": 2,
+              "register_bits": "00000"
+            },
+            {
+              "t": 1.683125131,
+              "clock": 3,
+              "register_bits": "00000"
+            },
+            {
+              "t": 1.755178376,
+              "clock": 4,
+              "register_bits": "00000"
+            },
+            {
+              "t": 1.984977656,
+              "clock": 5,
+              "register_bits": "00000"
+            }
+          ]
+        ]
+      },
+      {
+        "program": "Z",
+        "input": "real_generic",
+        "exact_record_zero_probability": 0.7999999999999999,
+        "absolute_sampling_error": 0.0008333333333332416,
+        "sampling_standard_error": 0.011547005383792516,
+        "current_continuity_error": 1.5265566588595902e-16,
+        "energy_mean_error": 0.0,
+        "energy_second_moment_error": 1.1102230246251565e-15,
+        "full_energy_distribution_error": 4.996003610813204e-16,
+        "schrodinger_equation_error": 4.0245584642661925e-16,
+        "state_normalization_error": 8.881784197001252e-16,
+        "shots": 1200,
+        "record_zero_frequency": 0.7991666666666667,
+        "mean_jump_count": 5.0,
+        "max_jump_count": 5,
+        "backward_clock_jumps": 0,
+        "record_disagreements": 0,
+        "example_paths": [
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "00000"
+            },
+            {
+              "t": 1.799912446,
+              "clock": 1,
+              "register_bits": "00000"
+            },
+            {
+              "t": 1.918889363,
+              "clock": 2,
+              "register_bits": "00000"
+            },
+            {
+              "t": 2.000594751,
+              "clock": 3,
+              "register_bits": "00000"
+            },
+            {
+              "t": 2.038032706,
+              "clock": 4,
+              "register_bits": "00000"
+            },
+            {
+              "t": 2.472574863,
+              "clock": 5,
+              "register_bits": "00000"
+            }
+          ],
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "01000"
+            },
+            {
+              "t": 1.293584678,
+              "clock": 1,
+              "register_bits": "01000"
+            },
+            {
+              "t": 1.461489342,
+              "clock": 2,
+              "register_bits": "01100"
+            },
+            {
+              "t": 1.675052894,
+              "clock": 3,
+              "register_bits": "01100"
+            },
+            {
+              "t": 2.271663252,
+              "clock": 4,
+              "register_bits": "01110"
+            },
+            {
+              "t": 2.935215018,
+              "clock": 5,
+              "register_bits": "01111"
+            }
+          ]
+        ]
+      },
+      {
+        "program": "Z",
+        "input": "complex_generic",
+        "exact_record_zero_probability": 0.6718228731580235,
+        "absolute_sampling_error": 0.016822873158023444,
+        "sampling_standard_error": 0.01355473165416545,
+        "current_continuity_error": 1.43982048506075e-16,
+        "energy_mean_error": 2.7755575615628914e-17,
+        "energy_second_moment_error": 1.1102230246251565e-15,
+        "full_energy_distribution_error": 4.996003610813204e-16,
+        "schrodinger_equation_error": 4.163336342344337e-16,
+        "state_normalization_error": 8.881784197001252e-16,
+        "shots": 1200,
+        "record_zero_frequency": 0.655,
+        "mean_jump_count": 5.0,
+        "max_jump_count": 5,
+        "backward_clock_jumps": 0,
+        "record_disagreements": 0,
+        "example_paths": [
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "01000"
+            },
+            {
+              "t": 0.556913555,
+              "clock": 1,
+              "register_bits": "01000"
+            },
+            {
+              "t": 0.972529418,
+              "clock": 2,
+              "register_bits": "01100"
+            },
+            {
+              "t": 1.837264675,
+              "clock": 3,
+              "register_bits": "01100"
+            },
+            {
+              "t": 2.346632806,
+              "clock": 4,
+              "register_bits": "01110"
+            },
+            {
+              "t": 2.378362273,
+              "clock": 5,
+              "register_bits": "01111"
+            }
+          ],
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "00000"
+            },
+            {
+              "t": 0.502988761,
+              "clock": 1,
+              "register_bits": "00000"
+            },
+            {
+              "t": 0.592663861,
+              "clock": 2,
+              "register_bits": "00000"
+            },
+            {
+              "t": 1.03215474,
+              "clock": 3,
+              "register_bits": "00000"
+            },
+            {
+              "t": 1.220281771,
+              "clock": 4,
+              "register_bits": "00000"
+            },
+            {
+              "t": 1.251548361,
+              "clock": 5,
+              "register_bits": "00000"
+            }
+          ]
+        ]
+      },
+      {
+        "program": "X",
+        "input": "zero",
+        "exact_record_zero_probability": 0.5,
+        "absolute_sampling_error": 0.016666666666666607,
+        "sampling_standard_error": 0.014433756729740645,
+        "current_continuity_error": 1.1102230246251565e-16,
+        "energy_mean_error": 0.0,
+        "energy_second_moment_error": 1.5543122344752192e-15,
+        "full_energy_distribution_error": 3.885780586188048e-16,
+        "schrodinger_equation_error": 4.440892098500626e-16,
+        "state_normalization_error": 9.992007221626409e-16,
+        "shots": 1200,
+        "record_zero_frequency": 0.5166666666666666,
+        "mean_jump_count": 5.0,
+        "max_jump_count": 5,
+        "backward_clock_jumps": 0,
+        "record_disagreements": 0,
+        "example_paths": [
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "10000"
+            },
+            {
+              "t": 0.656922418,
+              "clock": 1,
+              "register_bits": "11000"
+            },
+            {
+              "t": 1.567808982,
+              "clock": 2,
+              "register_bits": "11100"
+            },
+            {
+              "t": 1.661306279,
+              "clock": 3,
+              "register_bits": "11100"
+            },
+            {
+              "t": 1.958952061,
+              "clock": 4,
+              "register_bits": "11110"
+            },
+            {
+              "t": 2.314142307,
+              "clock": 5,
+              "register_bits": "11111"
+            }
+          ],
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "10000"
+            },
+            {
+              "t": 0.453594512,
+              "clock": 1,
+              "register_bits": "11000"
+            },
+            {
+              "t": 1.4876665,
+              "clock": 2,
+              "register_bits": "11100"
+            },
+            {
+              "t": 1.685541723,
+              "clock": 3,
+              "register_bits": "10100"
+            },
+            {
+              "t": 2.874386351,
+              "clock": 4,
+              "register_bits": "10110"
+            },
+            {
+              "t": 2.878307095,
+              "clock": 5,
+              "register_bits": "10111"
+            }
+          ]
+        ]
+      },
+      {
+        "program": "X",
+        "input": "one",
+        "exact_record_zero_probability": 0.5,
+        "absolute_sampling_error": 0.0024999999999999467,
+        "sampling_standard_error": 0.014433756729740645,
+        "current_continuity_error": 1.1102230246251565e-16,
+        "energy_mean_error": 0.0,
+        "energy_second_moment_error": 1.5543122344752192e-15,
+        "full_energy_distribution_error": 3.885780586188048e-16,
+        "schrodinger_equation_error": 4.440892098500626e-16,
+        "state_normalization_error": 9.992007221626409e-16,
+        "shots": 1200,
+        "record_zero_frequency": 0.5025,
+        "mean_jump_count": 5.0,
+        "max_jump_count": 5,
+        "backward_clock_jumps": 0,
+        "record_disagreements": 0,
+        "example_paths": [
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "11000"
+            },
+            {
+              "t": 0.844494438,
+              "clock": 1,
+              "register_bits": "11000"
+            },
+            {
+              "t": 1.569955662,
+              "clock": 2,
+              "register_bits": "11100"
+            },
+            {
+              "t": 1.584095389,
+              "clock": 3,
+              "register_bits": "11100"
+            },
+            {
+              "t": 2.310836305,
+              "clock": 4,
+              "register_bits": "11110"
+            },
+            {
+              "t": 2.758991843,
+              "clock": 5,
+              "register_bits": "11111"
+            }
+          ],
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "11000"
+            },
+            {
+              "t": 0.562008868,
+              "clock": 1,
+              "register_bits": "10000"
+            },
+            {
+              "t": 1.024409844,
+              "clock": 2,
+              "register_bits": "10000"
+            },
+            {
+              "t": 1.328993256,
+              "clock": 3,
+              "register_bits": "11000"
+            },
+            {
+              "t": 2.267699599,
+              "clock": 4,
+              "register_bits": "11000"
+            },
+            {
+              "t": 2.313295183,
+              "clock": 5,
+              "register_bits": "11000"
+            }
+          ]
+        ]
+      },
+      {
+        "program": "X",
+        "input": "plus",
+        "exact_record_zero_probability": 0.9999999999999998,
+        "absolute_sampling_error": 2.220446049250313e-16,
+        "sampling_standard_error": 4.301594713252974e-10,
+        "current_continuity_error": 2.220446049250313e-16,
+        "energy_mean_error": 0.0,
+        "energy_second_moment_error": 1.1102230246251565e-15,
+        "full_energy_distribution_error": 3.885780586188048e-16,
+        "schrodinger_equation_error": 5.551115123125783e-16,
+        "state_normalization_error": 1.1102230246251565e-15,
+        "shots": 1200,
+        "record_zero_frequency": 1.0,
+        "mean_jump_count": 5.0,
+        "max_jump_count": 5,
+        "backward_clock_jumps": 0,
+        "record_disagreements": 0,
+        "example_paths": [
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "11000"
+            },
+            {
+              "t": 0.643105068,
+              "clock": 1,
+              "register_bits": "10000"
+            },
+            {
+              "t": 1.452493332,
+              "clock": 2,
+              "register_bits": "10000"
+            },
+            {
+              "t": 1.578329451,
+              "clock": 3,
+              "register_bits": "10000"
+            },
+            {
+              "t": 1.723127505,
+              "clock": 4,
+              "register_bits": "10000"
+            },
+            {
+              "t": 2.711156783,
+              "clock": 5,
+              "register_bits": "10000"
+            }
+          ],
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "10000"
+            },
+            {
+              "t": 1.156746779,
+              "clock": 1,
+              "register_bits": "10000"
+            },
+            {
+              "t": 1.199453962,
+              "clock": 2,
+              "register_bits": "10000"
+            },
+            {
+              "t": 1.543918538,
+              "clock": 3,
+              "register_bits": "11000"
+            },
+            {
+              "t": 1.759673892,
+              "clock": 4,
+              "register_bits": "11000"
+            },
+            {
+              "t": 2.536336571,
+              "clock": 5,
+              "register_bits": "11000"
+            }
+          ]
+        ]
+      },
+      {
+        "program": "X",
+        "input": "minus",
+        "exact_record_zero_probability": 0.0,
+        "absolute_sampling_error": 0.0,
+        "sampling_standard_error": 0.0,
+        "current_continuity_error": 2.220446049250313e-16,
+        "energy_mean_error": 0.0,
+        "energy_second_moment_error": 1.1102230246251565e-15,
+        "full_energy_distribution_error": 3.885780586188048e-16,
+        "schrodinger_equation_error": 5.551115123125783e-16,
+        "state_normalization_error": 1.1102230246251565e-15,
+        "shots": 1200,
+        "record_zero_frequency": 0.0,
+        "mean_jump_count": 5.0,
+        "max_jump_count": 5,
+        "backward_clock_jumps": 0,
+        "record_disagreements": 0,
+        "example_paths": [
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "11000"
+            },
+            {
+              "t": 0.936390009,
+              "clock": 1,
+              "register_bits": "11000"
+            },
+            {
+              "t": 1.284565787,
+              "clock": 2,
+              "register_bits": "11100"
+            },
+            {
+              "t": 2.029040193,
+              "clock": 3,
+              "register_bits": "10100"
+            },
+            {
+              "t": 2.228867519,
+              "clock": 4,
+              "register_bits": "10110"
+            },
+            {
+              "t": 2.387547231,
+              "clock": 5,
+              "register_bits": "10111"
+            }
+          ],
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "11000"
+            },
+            {
+              "t": 0.75018453,
+              "clock": 1,
+              "register_bits": "11000"
+            },
+            {
+              "t": 1.408280713,
+              "clock": 2,
+              "register_bits": "11100"
+            },
+            {
+              "t": 2.205000865,
+              "clock": 3,
+              "register_bits": "10100"
+            },
+            {
+              "t": 2.276160118,
+              "clock": 4,
+              "register_bits": "10110"
+            },
+            {
+              "t": 2.940340822,
+              "clock": 5,
+              "register_bits": "10111"
+            }
+          ]
+        ]
+      },
+      {
+        "program": "X",
+        "input": "real_generic",
+        "exact_record_zero_probability": 0.9,
+        "absolute_sampling_error": 0.0016666666666667052,
+        "sampling_standard_error": 0.008660254037844385,
+        "current_continuity_error": 1.6653345369377348e-16,
+        "energy_mean_error": 0.0,
+        "energy_second_moment_error": 1.1102230246251565e-15,
+        "full_energy_distribution_error": 4.996003610813204e-16,
+        "schrodinger_equation_error": 6.661338147750939e-16,
+        "state_normalization_error": 1.3322676295501878e-15,
+        "shots": 1200,
+        "record_zero_frequency": 0.8983333333333333,
+        "mean_jump_count": 5.22,
+        "max_jump_count": 7,
+        "backward_clock_jumps": 132,
+        "record_disagreements": 0,
+        "example_paths": [
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "11000"
+            },
+            {
+              "t": 1.153460166,
+              "clock": 1,
+              "register_bits": "10000"
+            },
+            {
+              "t": 1.648095031,
+              "clock": 2,
+              "register_bits": "10000"
+            },
+            {
+              "t": 1.719826187,
+              "clock": 3,
+              "register_bits": "11000"
+            },
+            {
+              "t": 2.560687612,
+              "clock": 4,
+              "register_bits": "11000"
+            },
+            {
+              "t": 2.783746926,
+              "clock": 5,
+              "register_bits": "11000"
+            }
+          ],
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "11000"
+            },
+            {
+              "t": 0.652676494,
+              "clock": 1,
+              "register_bits": "10000"
+            },
+            {
+              "t": 0.809761536,
+              "clock": 2,
+              "register_bits": "10000"
+            },
+            {
+              "t": 1.371043492,
+              "clock": 3,
+              "register_bits": "10000"
+            },
+            {
+              "t": 1.730257585,
+              "clock": 4,
+              "register_bits": "10000"
+            },
+            {
+              "t": 2.826660138,
+              "clock": 5,
+              "register_bits": "10000"
+            }
+          ]
+        ]
+      },
+      {
+        "program": "X",
+        "input": "complex_generic",
+        "exact_record_zero_probability": 0.7003379754972139,
+        "absolute_sampling_error": 0.007162024502786135,
+        "sampling_standard_error": 0.013224494179793725,
+        "current_continuity_error": 1.1102230246251565e-16,
+        "energy_mean_error": 6.938893903907228e-17,
+        "energy_second_moment_error": 1.5543122344752192e-15,
+        "full_energy_distribution_error": 4.996003610813204e-16,
+        "schrodinger_equation_error": 6.597425008528065e-16,
+        "state_normalization_error": 1.3322676295501878e-15,
+        "shots": 1200,
+        "record_zero_frequency": 0.7075,
+        "mean_jump_count": 5.0,
+        "max_jump_count": 5,
+        "backward_clock_jumps": 0,
+        "record_disagreements": 0,
+        "example_paths": [
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "11000"
+            },
+            {
+              "t": 0.949753824,
+              "clock": 1,
+              "register_bits": "10000"
+            },
+            {
+              "t": 1.593977274,
+              "clock": 2,
+              "register_bits": "10000"
+            },
+            {
+              "t": 1.804291587,
+              "clock": 3,
+              "register_bits": "10000"
+            },
+            {
+              "t": 2.25009341,
+              "clock": 4,
+              "register_bits": "10000"
+            },
+            {
+              "t": 2.680090117,
+              "clock": 5,
+              "register_bits": "10000"
+            }
+          ],
+          [
+            {
+              "t": 0.0,
+              "clock": 0,
+              "register_bits": "10000"
+            },
+            {
+              "t": 0.690114563,
+              "clock": 1,
+              "register_bits": "10000"
+            },
+            {
+              "t": 1.040767395,
+              "clock": 2,
+              "register_bits": "10000"
+            },
+            {
+              "t": 1.344830048,
+              "clock": 3,
+              "register_bits": "10000"
+            },
+            {
+              "t": 1.947591978,
+              "clock": 4,
+              "register_bits": "10000"
+            },
+            {
+              "t": 2.403001861,
+              "clock": 5,
+              "register_bits": "10000"
+            }
+          ]
+        ]
+      }
+    ],
+    "scope": "exact final-time apparatus; finite clock later recurs"
+  },
+  "energy_interpretation": {
+    "time": 0.83,
+    "conserved_quantum_mean": 0.6999999999999995,
+    "mean_diagonal_configuration_energy": 0.023534977141260932,
+    "off_diagonal_energy_contribution": 0.6764650228587386,
+    "configuration_diagonal_energies": [
+      0.7,
+      -0.7
+    ],
+    "warning": "configuration-diagonal energy is not the conserved total Hamiltonian"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "scope": "Leading unbroken-electroweak two-loop portal/up vertex suborder only",
+  "graphs": [
+    {
+      "external_H_vertex": 2,
+      "Higgs_edges": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "SU2_weight": -2,
+      "one_particle_irreducible": false
+    },
+    {
+      "external_H_vertex": 2,
+      "Higgs_edges": [
+        [
+          1,
+          4
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "SU2_weight": -1,
+      "one_particle_irreducible": true
+    },
+    {
+      "external_H_vertex": 3,
+      "Higgs_edges": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "SU2_weight": 2,
+      "one_particle_irreducible": false
+    },
+    {
+      "external_H_vertex": 3,
+      "Higgs_edges": [
+        [
+          1,
+          4
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "SU2_weight": 1,
+      "one_particle_irreducible": true
+    },
+    {
+      "external_H_vertex": 4,
+      "Higgs_edges": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "SU2_weight": 1,
+      "one_particle_irreducible": false
+    },
+    {
+      "external_H_vertex": 4,
+      "Higgs_edges": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "SU2_weight": -1,
+      "one_particle_irreducible": true
+    }
+  ],
+  "integrals": {
+    "integrand_identity": "-I_A+I_B-I_C=-T*I0",
+    "T": "integral d^d k/(k^2)^2; UV and IR origins kept separate",
+    "dimensional_coefficients": [
+      "1-e",
+      "e",
+      "-(1-2e)"
+    ],
+    "weighted_dimensional_sum": "0 exactly",
+    "arbitrary_scalar_kernel": true,
+    "unpromoted_positive_Higgs_mass_remainder": "h*[kp*(p2+q2)-p2*k2]/[p2*(p2+h)*k2*(k2+h)*q2*(q2+h)]",
+    "massive_remainder_scope": "Three graphs and factorized subtraction only; no physical-angle estimate."
+  },
+  "determinant_and_RG": {
+    "nonzero_candidate_imaginary_trace": "66/175",
+    "mixed_logdet_coefficient": "0",
+    "pure_up_RG_derivative_of_Yd_inverse_YB": [
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "benchmark": {
+    "one_loop_scalar_flavor_invariants_GeV": [
+      0.0,
+      0.0
+    ],
+    "candidate_mixed_inverse_Yd_invariants_GeV": [
+      -1.6856492155060845e-05,
+      7.705812727793551e-07
+    ],
+    "candidate_sum_GeV": -1.608591088228149e-05,
+    "actual_proven_mixed_vertex_logdet_coefficient": 0,
+    "scalar_portal_kernel_without_loop_factor_GeV_minus2": 1.817479179853466e-13,
+    "mass_ratio_samples": [
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      1000.0
+    ],
+    "positive_scalar_kernels": [
+      1.023473499791777e-06,
+      5.168541173948475e-07,
+      1.1111111111111111e-07,
+      5.168541173948475e-09,
+      1.5350582637209607e-12
+    ],
+    "status": "No total angle prediction; nonzero candidate invariant is removed by the explicit suborder cancellation."
+  },
+  "uncomputed": [
+    "electroweak-suppressed two-loop operators and thresholds",
+    "complete three-loop terms",
+    "UV-messenger thresholds",
+    "complete physical angle and higher-dimensional-operator RG"
+  ]
+}

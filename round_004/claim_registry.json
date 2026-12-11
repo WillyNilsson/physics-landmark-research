@@ -1,0 +1,130 @@
+{
+  "round": "004",
+  "date": "2026-12-11",
+  "claims": [
+    {
+      "id": "004-SCP-UV-1",
+      "problem_id": "PC-000002",
+      "status": "exact_algebra_checked",
+      "statement": "All 20 continuous anomaly sums vanish for the stated U(1)_A x U(1)_T field content; SU(2) Witten parity passes.",
+      "note": "strong_cp_uv/GAUGED_TREE_EMBEDDING.md",
+      "verification_script": "strong_cp_uv/verify_gauged_embedding.py",
+      "limits": [
+        "Perturbative anomaly sums and stated parity test only; global gauge-group and gravitational CP classification not supplied."
+      ],
+      "full_landmark_solution": false,
+      "novelty_established": false
+    },
+    {
+      "id": "004-SCP-UV-2",
+      "problem_id": "PC-000002",
+      "status": "tree_construction_checked",
+      "statement": "A renormalizable positive-squares potential has the stated complex global minimum; its only Hessian zero modes are gauge directions.",
+      "note": "strong_cp_uv/GAUGED_TREE_EMBEDDING.md",
+      "verification_script": "strong_cp_uv/verify_gauged_embedding.py",
+      "limits": [
+        "Hierarchy and loop stability not established."
+      ],
+      "full_landmark_solution": false,
+      "novelty_established": false
+    },
+    {
+      "id": "004-SCP-UV-3",
+      "problem_id": "PC-000002",
+      "status": "tree_identity_and_numerical_matching_checked",
+      "statement": "The full colored determinant is real on the specified branch, while the full six-by-six quark matrix matches the earlier weak-CP benchmark.",
+      "note": "strong_cp_uv/GAUGED_TREE_EMBEDDING.md",
+      "verification_script": "strong_cp_uv/verify_gauged_embedding.py",
+      "limits": [
+        "No total radiative angle bound; new kinetic-mixing, messenger, scalar and quality terms remain."
+      ],
+      "full_landmark_solution": false,
+      "novelty_established": false
+    },
+    {
+      "id": "004-SCP-TH-1",
+      "problem_id": "PC-000002",
+      "status": "scoped_analytic_derivation_with_internal_review",
+      "statement": "Three specified two-loop portal/up vertex graphs reduce to the one-loop product canceled in the renormalized log determinant at leading electroweak order.",
+      "note": "strong_cp_thresholds/TWO_LOOP_PORTAL_DERIVATION.md",
+      "verification_script": "strong_cp_thresholds/verify_portal_cancellation.py",
+      "limits": [
+        "IR subtraction uses a common regulator and d-dimensional outer kernel.",
+        "Direct topological matching, electroweak-suppressed operators, higher loops and new UV fields are excluded.",
+        "No independent expert verification or total-angle claim."
+      ],
+      "full_landmark_solution": false,
+      "novelty_established": false
+    },
+    {
+      "id": "004-VAC-1",
+      "problem_id": "PC-000109",
+      "status": "conditional_exact_ensemble_identity",
+      "statement": "Additive leaf and bulk constants factor out of normalized fixed-flux observables for the stated regulator, contour and measure.",
+      "note": "vacuum/GLOBAL_COMPLETION.md",
+      "verification_script": "vacuum/verify_global_completion.py",
+      "limits": [
+        "Mass/coupling changes and curvature operators are not generally additive constants.",
+        "Flux-sector weights, topology changes and Lorentzian boundary prescriptions not determined."
+      ],
+      "full_landmark_solution": false,
+      "novelty_established": false
+    },
+    {
+      "id": "004-VAC-2",
+      "problem_id": "PC-000109",
+      "status": "exact_reduced_action_result",
+      "statement": "The specified modified leading potential has a strict positive-curvature, positive fixed-eta local-radion mass window iff x>4 and d exceeds the stated threshold.",
+      "note": "vacuum/GLOBAL_COMPLETION.md",
+      "verification_script": "vacuum/verify_global_completion.py",
+      "limits": [
+        "The new full coupled spectrum and off-shell quantum functional are uncomputed.",
+        "This changes the action and auxiliary equation of the prior instability theorem."
+      ],
+      "full_landmark_solution": false,
+      "novelty_established": false
+    },
+    {
+      "id": "004-VAC-3",
+      "problem_id": "PC-000109",
+      "status": "Gaussian_threshold_and_power_counting_checked",
+      "statement": "A massive free scalar threshold is recomputed at unchanged flux data; a large-species scaling example satisfies the stated loop and species-cutoff inequalities.",
+      "note": "vacuum/GLOBAL_COMPLETION.md",
+      "verification_script": "vacuum/verify_global_completion.py",
+      "limits": [
+        "Finite Gaussian constant-product determinants only.",
+        "The tiny curvature is selected by input flux ratios; enormous species multiplicity is not phenomenologically justified."
+      ],
+      "full_landmark_solution": false,
+      "novelty_established": false
+    },
+    {
+      "id": "004-MEAS-1",
+      "problem_id": "PC-000308",
+      "status": "adopted_prior_art_with_explicit_application",
+      "statement": "Bell configuration dynamics gives a single equivariant law for arbitrary finite interacting Hamiltonians and a fixed programmed X/Z apparatus.",
+      "note": "measurement/RESEARCH_NOTE.md",
+      "verification_script": "measurement/verify_bell_completion.py",
+      "limits": [
+        "Known Bell-type ontology and equilibrium postulate; no new landmark solution or new prediction.",
+        "Finite regulated nonrelativistic model; clock recurs."
+      ],
+      "full_landmark_solution": false,
+      "novelty_established": false
+    },
+    {
+      "id": "004-MEAS-2",
+      "problem_id": "PC-000308",
+      "status": "explicit_counterexample_checked",
+      "statement": "The specified noninvasive configuration-latch feedback permits signalling; ordinary quantum copying and feedback do not in the same example.",
+      "note": "measurement/RESEARCH_NOTE.md",
+      "verification_script": "measurement/verify_feedback.py",
+      "limits": [
+        "One explicit feedback rule; not a no-go theorem for every classical-quantum model."
+      ],
+      "full_landmark_solution": false,
+      "novelty_established": false
+    }
+  ],
+  "full_landmark_solutions": 0
+}

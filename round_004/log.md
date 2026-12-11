@@ -1,0 +1,12 @@
+# Round004 reconstructed research log
+
+This log records the research decisions, not a verbatim conversation/tool trajectory.
+
+1. Continued the three landmark branches from the published round003 baseline. Prior publication authorization persisted.
+2. Strong CP: attempted a one-factor gauging of the discrete spurion; found its color anomaly and the mismatch between S and S* couplings. Replaced that attempt by two gauge factors, two CP scalars, messengers and an opposite-hypercharge spectator. Derived the full determinant and canonical matching rather than importing an effective texture without its heavy fields.
+3. Enumerated anomaly sums and low-degree quality operators. Constructed a positive-squares scalar potential. Diagonalized the full quark matrix at 90-digit precision. Found nonzero abelian kinetic-mixing beta traces, retaining new quantum obligations.
+4. In parallel, classified the mixed scalar/up Yukawa contribution. Replaced a naive scaleless-integral zero with an integrand factorization and explicit UV/IR, counterterm and log-determinant accounting. Independent internal reviewers reconstructed momentum routing and group contractions.
+5. Measurement: tested a broad occupation ontology instead of a bespoke selecting operator. Adopted and credited established Bell dynamics, implemented one programmed apparatus, and checked a concrete signalling defect in noninvasive hidden-configuration feedback. No new interpretation or landmark claim was made.
+6. Vacuum: tested protected extra sectors and global compensators. Derived a fixed-flux conditional identity, changed the auxiliary equation through an explicit action, and found a leading positive local-radion window with massless gauge species. Recomputed a massive Gaussian threshold and tracked the species cutoff. Kept flux selection, all-mode stability and Lorentzian completion open.
+7. Reviewed the distinction between exact algebra, model assumptions, numerical evidence, prior art and full physical conclusions. Corrected the generalized-CP reflection to include the full second Standard Model family and the messenger chiralities. Clarified patchwise top-form potentials in nonzero flux sectors and the restricted Fourier multiplier prescription.
+8. Curated own derivations, code, source metadata and computational outputs for GitHub. No complete source-paper copies or private user writing guide are included. A separate retrieved CI record records the actual public run when available.

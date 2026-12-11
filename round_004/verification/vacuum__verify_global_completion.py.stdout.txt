@@ -1,0 +1,6 @@
+PASS: 27 reduced-action / threshold checks
+Open e interval: 0.00020283975659229208925 0.00022450288646568313021
+Reference e: 0.00021276595744680851064
+Minimum ordinary-polarization threshold: 333.88286207869083276
+Massive Gaussian thresholds checked: 5
+Wrote global_completion_results.json

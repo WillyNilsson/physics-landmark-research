@@ -1,0 +1,8 @@
+{
+  "status": "all checks passed",
+  "independent_interacting_chain_sizes": 4,
+  "same_H_programmed_cases": 12,
+  "sampled_trajectories": 14400,
+  "backward_clock_jumps": 132,
+  "maximum_sampling_standard_deviations": 1.2411070604155912
+}

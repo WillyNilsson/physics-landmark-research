@@ -1,0 +1,55 @@
+{
+  "access_date": "2026-12-12",
+  "sources": [
+    {
+      "authors": "Sadooghi and Jafari Salim",
+      "title": "Axial anomaly of QED in a strong magnetic field and noncommutative anomaly",
+      "url": "https://arxiv.org/abs/hep-th/0608112",
+      "access": "Primary PDF equationII.2 and abstract read",
+      "used": "Symmetric-gauge Schwinger phase only; no strong-field or lowest-Landau-level approximation used"
+    },
+    {
+      "authors": "Gorbar, Miransky, Shovkovy and Wang",
+      "title": "Radiative corrections to chiral separation effect in QED",
+      "url": "https://arxiv.org/abs/1304.4606",
+      "access": "Primary PDF equations2–4 and abstract read",
+      "used": "Phase and translation-invariant propagator decomposition only; finite-density result is not imported"
+    },
+    {
+      "authors": "Banno, Hisano, Kitahara and Osamura",
+      "title": "Closer look at the matching condition for radiative QCD theta parameter",
+      "url": "https://arxiv.org/html/2311.07817v2",
+      "access": "Primary HTML introduction, section2 equations2.9–2.11, section3 and conclusion read",
+      "used": "Direct background-field matching versus mass phase; anomaly normalization; no missing three-loop formula is imported"
+    },
+    {
+      "authors": "Valenti and Vecchi",
+      "title": "The CKM Phase and theta-bar in Nelson–Barr Models",
+      "url": "https://arxiv.org/html/2105.09122v2",
+      "access": "Primary HTML appendixB.1–B.2 read, including equations58–68",
+      "used": "Prior weak flavor structures and distinct direct matching kernels; no guessed loop coefficient"
+    },
+    {
+      "authors": "Martin",
+      "title": "Fermion self-energies and pole masses at two-loop order in a general renormalizable theory with massless gauge bosons",
+      "url": "https://arxiv.org/abs/hep-ph/0509115",
+      "access": "Primary abstract and stated massless-vector domain rechecked; no-vector formulas inherited from source-audited round008",
+      "used": "Inherited scalar normalization only; massive-vector numerator is the explicit project derivation"
+    },
+    {
+      "authors": "Goodsell and Passehr",
+      "title": "All two-loop scalar self-energies and tadpoles in general renormalisable field theories",
+      "url": "https://doi.org/10.1140/epjc/s10052-020-7657-8",
+      "access": "Primary publication and tadpole discussion read; equations18–20 inherited from round009 source audit",
+      "used": "Inherited bare-to-finite B/U relations and stationary tadpole convention; no scalar formula repurposed as a fermion amplitude"
+    },
+    {
+      "authors": "Alves and Nishi",
+      "title": "Effective description of Nelson-Barr models and the theta parameter",
+      "url": "https://arxiv.org/html/2506.03257v2",
+      "access": "Primary HTML abstract, functional matching sectionIII and VLQ matching sectionVI opening read",
+      "used": "Prior functional matching including higher-dimensional threshold operators; no three-loop kernel imported"
+    }
+  ],
+  "priority_status": "General algebra applied to the declared benchmark and scheme; no historical novelty certification"
+}

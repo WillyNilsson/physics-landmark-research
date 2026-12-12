@@ -1,0 +1,45 @@
+{
+  "access_date": "2026-12-12",
+  "historical_novelty": "Not certified. The negative-kinetic interval construction, exact compressed-spectrum crossings, transport counterexample, state bounds, and Galerkin estimate are derived in CONTINUUM_THEOREMS.md. Established adiabatic frameworks are attributed separately.",
+  "sources": [
+    {
+      "authors": "Gianluca Panati; Herbert Spohn; Stefan Teufel",
+      "id": "panati_spohn_teufel_2003",
+      "title": "Space-Adiabatic Perturbation Theory",
+      "publication": "Advances in Theoretical and Mathematical Physics 7 (2003), 145-204",
+      "url": "https://arxiv.org/abs/math-ph/0201055",
+      "full_text_read_url": "https://arxiv.org/pdf/math-ph/0201055",
+      "sections_read": "Abstract, introduction on phase-space bands and almost invariant subspaces, and section 4.5 on energy cutoffs and loss of uniform adiabatic decoupling at high momentum.",
+      "role": "Primary-source context for why a local band gap alone does not give a uniform high-momentum adiabatic theorem. No theorem from this paper is asserted to apply automatically to the present negative-kinetic Dirichlet operator.",
+      "root_open_required_before_web_citation": true
+    },
+    {
+      "authors": "Gianluca Panati; Herbert Spohn; Stefan Teufel",
+      "id": "panati_spohn_teufel_2007",
+      "title": "The time-dependent Born-Oppenheimer approximation",
+      "publication": "ESAIM: Mathematical Modelling and Numerical Analysis 41 (2007), 297-314",
+      "doi": "10.1051/m2an:2007023",
+      "url": "https://arxiv.org/abs/0712.4369",
+      "full_text_read_url": "https://arxiv.org/pdf/0712.4369",
+      "sections_read": "Introduction and sections 2.1-2.2, including equations (21), (27)-(31), finite-energy first-order bounds, high-momentum limitation, and momentum-dependent corrected projections.",
+      "role": "Established distinction between a formal fast-gap correction and a controlled dynamical approximation. The present boundary-trace obstruction and H1 comparison are proved directly, without transferring this paper's molecular positive-kinetic theorem.",
+      "root_open_required_before_web_citation": true
+    },
+    {
+      "authors": "Herbert Spohn; Stefan Teufel",
+      "id": "spohn_teufel_2001",
+      "title": "Adiabatic Decoupling and Time-Dependent Born-Oppenheimer Theory",
+      "url": "https://arxiv.org/abs/math-ph/0104024",
+      "full_text_read_url": "https://arxiv.org/pdf/math-ph/0104024",
+      "sections_read": "Abstract and introduction through the discussion of the phase-space flow and first hitting time of the boundary of an isolated-band region.",
+      "role": "Primary-source check that a boundary in a classical isolated-band region is not the same as a reflecting Dirichlet wall. No boundary theorem is imported from this discussion.",
+      "root_open_required_before_web_citation": true
+    }
+  ],
+  "internal_baseline": [
+    "round_009/vacuum_dynamics/MODE_AND_QUANTUM_DYNAMICS.md, equations (11)-(12) and finite-channel correction",
+    "round_009/vacuum_dynamics/RAW_BAND_THEOREM.md, finite ordered-block hypotheses and geometry-continuum limitation",
+    "round_009/vacuum_dynamics/KINETIC_THRESHOLD.md, distinction between coefficient averages and kinetic/graph forms",
+    "round_009/NEXT_STEPS.md, section 3"
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "round": "010",
+  "date": "2026-12-12",
+  "full_landmark_solution": false,
+  "external_acceptance": false,
+  "lean_certificate": false,
+  "novelty_certified": false,
+  "continued_problems": [
+    "PC-000002",
+    "PC-000109"
+  ],
+  "attribution": {
+    "direction": "Willy Nilsson",
+    "derivations_code_internal_review": "ChatGPT, GPT-6 Astra Pro"
+  },
+  "starting_head": "55c8db3f1b70432c11dfaa78e8636544b35ed57e",
+  "publication_authorized_by_user": true,
+  "official_commons_full_solution_submission": false,
+  "combined_local_integration_status": "All seven programs passed in the actual combined local run; eight result files and all source/stdout/result hashes are preserved in verification_summary.json.",
+  "remote_CI_status": "Retrieved remote results are recorded separately under ci and in the root README.",
+  "claims": [
+    {
+      "id": "R010-CP-FINITE-KERNEL",
+      "problem": "PC-2",
+      "status": "proved for the stated full direct scalar kernel",
+      "claim": "A weighted finite-matrix odd-kernel bound holds for arbitrary real symmetric insertions with eta<1, without commutation between the deformed scalar matrix and endpoint weights.",
+      "evidence": [
+        "strong_cp_kernel/FINITE_WEIGHTED_KERNEL.md",
+        "strong_cp_kernel/finite_weighted_kernel_results.json",
+        "strong_cp_kernel/REVIEW.md"
+      ],
+      "exclusions": [
+        "Arbitrary higher-loop kernels",
+        "All Feynman-loop orders",
+        "Optimality of the scalar constant",
+        "Full strong angle"
+      ],
+      "formulas": {
+        "derivative_bound": "0<-s K_xy_prime(s)<=0.5*(1/sqrt(x)+1/sqrt(y))^2",
+        "finite_bound": "||S odd_J K(A+E) S|| <= C_xy*r_o/(1-eta)^2",
+        "remainder_bound": "C_xy*r_o*((1-eta)^(-2)-1)"
+      },
+      "verification": "Positive integral proof, endpoint-weighted resolvent expansion, exact rational matrix identities and independent analytic-radial quadrature against sunset derivatives.",
+      "new_this_round": true
+    },
+    {
+      "id": "R010-CP-FINITE-SCALAR-QUALITY",
+      "problem": "PC-2",
+      "status": "proved exact rational uniform bound within the stated matching class and vacuum prescription",
+      "claim": "Finite one-scalar-exchange direct matching at every certified one-loop vacuum is below 4.07e-11 on delta in [0.1,1], including all scalar-potential quality insertions, vacuum displacement and renormalizable fermion mass/vertex transport.",
+      "evidence": [
+        "strong_cp_quality/FINITE_SCALAR_QUALITY_AT_QUANTUM_VACUUM.md",
+        "strong_cp_quality/shifted_scalar_quality_results.json",
+        "strong_cp_quality/moving_frame_audit_results.json"
+      ],
+      "exclusions": [
+        "Higher-dimensional fermionic vertices inside loops",
+        "Derivative operators",
+        "Higher matching orders",
+        "Two-loop vacuum",
+        "Generic ultraviolet renormalizable boundaries",
+        "Total theta or addition to tree-quality as a total-angle certificate"
+      ],
+      "bounds": {
+        "absolute_direct_scalar_theta_upper": 4.07e-11,
+        "absolute_direct_scalar_theta_upper_exact": "407/10000000000000",
+        "computed_upper_decimal": "4.064928835308836e-11",
+        "restricted_delta_0p5_to_1_upper": 1.05e-11,
+        "delta_1_upper": 6.73e-12,
+        "Yukawa_sum_upper": 338.505,
+        "full_relative_scalar_upper": 0.00013947,
+        "weighted_similarity_upper": 0.0013947,
+        "effective_odd_relative_scalar_upper": 3.77820740804991e-11
+      },
+      "hypotheses": {
+        "delta_interval": [
+          0.1,
+          1.0
+        ],
+        "cutoff_GeV": 2.4e+18,
+        "messenger_and_subtraction_scale_GeV": 100000.0,
+        "gauge_xi": 1,
+        "quality_coefficients": "Independent real absolute values <=1 for the declared all-degree derivative-free scalar-potential box",
+        "vacuum": "Certified one-loop minimum satisfying both original coordinate enclosure and newly derived delta-squared weighted enclosure",
+        "renormalizable_boundary": "Frozen selected aligned texture"
+      },
+      "counting": {
+        "extra_exchanged_bosons": 1,
+        "direct_Feynman_loops": 2,
+        "quality_insertions": "All finite powers within the one-scalar functional"
+      },
+      "verification": "Exact fractions for coefficient, source, vacuum, matrix and singular-vector enclosures; rational acceptance gates; separate exact phase-frame and paired-SVD audit.",
+      "supersedes_scope_limit_of": "R009-CP-REFERENCE-SCALAR-THETA; the historical first-order result remains valid and frozen.",
+      "new_this_round": true
+    },
+    {
+      "id": "R010-CP-EW-MASS-PHASE",
+      "problem": "PC-2",
+      "status": "proved topology closure with inherited high-precision crossed numerical value",
+      "claim": "All remaining ordinary-EW p=0 two-loop mass-phase classes vanish at the stated aligned renormalizable xi=1 boundary; the completed class equals the round009 crossed contribution.",
+      "evidence": [
+        "strong_cp_matching/EW_MASS_PHASE_CLOSURE.md",
+        "strong_cp_matching/ew_closure_results.json",
+        "EW_INDEPENDENT_REVIEW.md",
+        "../round_009/strong_cp_finite_gauge/ew_crossed_results.json"
+      ],
+      "exclusions": [
+        "Direct topological matching",
+        "Mixed CTs attaching a new-sector fermion endpoint",
+        "Quality-deformed vertices",
+        "General gauge or nonzero momentum result",
+        "Directed-rounding certificate for inherited integral",
+        "Total physical strong angle"
+      ],
+      "value_string": "-2.01511020238841767020041096575236096564235e-26",
+      "verification": "General projector/resolvent and differentiated arbitrary-isometry identities; complete declared topology inventory; 4850 cubic component checks, 36 one-loop pair products and a nonzero complex-isometry tangent.",
+      "new_this_round": "Closure of the non-crossed/renormalization inventory; numerical crossed integral inherited unchanged."
+    },
+    {
+      "id": "R010-CP-DIRECT-ROUTE",
+      "problem": "PC-2",
+      "status": "exploratory background-field representation and exact finite diagnostics",
+      "claim": "A complete four-dimensional mixed-background numerator for one scalar two-chord graph is computed. A positive exact triangle-corner residue proves divergence of its standalone bare absolute integral; complete subtraction and renormalized matching remain open.",
+      "evidence": [
+        "strong_cp_matching/DIRECT_TWO_BOSON_ROUTE.md",
+        "strong_cp_matching/direct_representation_results.json",
+        "strong_cp_matching/scalar_proper_time_results.json",
+        "strong_cp_matching/SCALAR_PROPER_TIME_AND_FOREST.md"
+      ],
+      "exclusions": [
+        "Complete integrated and renormalized direct coefficient",
+        "Convergent bound on all proper-time regions",
+        "Complete mixed and vector graph inventory",
+        "Full physical strong angle"
+      ],
+      "direct_matching_completed": false,
+      "new_this_round": true,
+      "bare_graph_obstruction": {
+        "U_over_rho": 488,
+        "residue_lower": "11907/189006855440 * exp(-91-7*m_G^2), before common charge/color/graph/(4pi)^6 factors",
+        "scope": "Unintegrated triangle-boundary residue, extended to an open cone by continuity. No physical summed divergence or integrated dimensional pole is inferred.",
+        "fixture": "Rational two-up/three-down ordinary-EW isometry and mass fixture; not a computation of the corner at the 100 TeV benchmark."
+      }
+    },
+    {
+      "id": "R010-CC-CONTINUUM",
+      "problem": "PC-109",
+      "status": "proved for finitely many channels on a fixed positive interval",
+      "claim": "An explicit unitary dilation gauge gives a self-adjoint Dirichlet continuous-volume Hamiltonian on H^2 intersect H_0^1, with conserved form/graph bounds.",
+      "evidence": [
+        "vacuum_continuum/CONTINUUM_THEOREMS.md",
+        "vacuum_continuum/continuum_results.json",
+        "vacuum_continuum/REVIEW.md"
+      ],
+      "exclusions": [
+        "Removal of fast-channel cutoff",
+        "Limit of lower endpoint to zero",
+        "Unbounded volume interval",
+        "Full-field ultraviolet renormalization",
+        "Selection of a physical state or curvature"
+      ],
+      "operator": "H=alpha*(partial_v+D_r/(2v))^2+m*J_r/v-alpha*W_r*E_top/(4v^2)+B*I",
+      "hypotheses": [
+        "0<a<b<infinity",
+        "Finite even channel count r>=2",
+        "alpha>0",
+        "Dirichlet boundary conditions"
+      ],
+      "new_this_round": true
+    },
+    {
+      "id": "R010-CC-CROSSINGS",
+      "problem": "PC-109",
+      "status": "proved exact compressed-spectrum crossing theorem",
+      "claim": "In the two-channel Dirichlet model with b<5a, every descending excited branch crosses the highest ground-compression eigenvalue at a unique mass m_j=Theta(j^2).",
+      "evidence": [
+        "vacuum_continuum/CONTINUUM_THEOREMS.md",
+        "vacuum_continuum/continuum_results.json"
+      ],
+      "exclusions": [
+        "Complete dynamical population transfer at a compressed crossing",
+        "Unrestricted full-field statement",
+        "Observed cosmological resonance"
+      ],
+      "consequence": "The compressed excited resolvent is singular at an actual ground-compression eigenvalue at unbounded masses despite the growing local fast gap.",
+      "new_this_round": true
+    },
+    {
+      "id": "R010-CC-HIGH-MOMENTUM",
+      "problem": "PC-109",
+      "status": "proved dynamical obstruction in the stated continuum model",
+      "claim": "Unrestricted operator-norm ground-channel decoupling does not tend to zero with mass: p=m^2 compact carriers retain finite excitation at times s/(2 alpha p), with residual O(1/m).",
+      "evidence": [
+        "vacuum_continuum/CONTINUUM_THEOREMS.md",
+        "vacuum_continuum/continuum_results.json"
+      ],
+      "exclusions": [
+        "Counterexample to every uniformly regular state class",
+        "Uniformly bounded kinetic-energy family",
+        "Full gravity no-go theorem"
+      ],
+      "fixture": {
+        "limiting_excitation_probability": 0.01145968442265683,
+        "p_256_probability": 0.011464448070404353
+      },
+      "limits": "Fixed positive volume interval and finite channel number; carrier derivative norm and negative kinetic energy diverge.",
+      "new_this_round": true
+    },
+    {
+      "id": "R010-CC-REGULAR-STATE",
+      "problem": "PC-109",
+      "status": "proved grid-independent state comparison",
+      "claim": "Normalized Dirichlet H1 ground-channel packets obey exact source and Duhamel bounds, including an O(alpha) finite-time state error at fixed mass.",
+      "evidence": [
+        "vacuum_continuum/CONTINUUM_THEOREMS.md",
+        "vacuum_continuum/continuum_results.json"
+      ],
+      "exclusions": [
+        "Heavy-mass decay at fixed alpha",
+        "Unrestricted initial states",
+        "Simultaneous cutoff removal",
+        "Selection of observed curvature"
+      ],
+      "formulas": {
+        "source_bound": "||QHPf||<=alpha*||f_prime||/(sqrt(2)*a)",
+        "finite_time_bound": "alpha/(sqrt(2)*a)*(abs(t)*||f_prime||+t^2/2*(m/(2*a^2)+alpha/(4*a^3)))"
+      },
+      "new_this_round": true
+    },
+    {
+      "id": "R010-CC-GALERKIN",
+      "problem": "PC-109",
+      "status": "proved geometry-cutoff convergence",
+      "claim": "The sine-Galerkin approximation has an explicit O(M^-1) finite-time error for H^2 intersect H_0^1 initial data, and strong convergence uniform on compact time intervals for all L2 data.",
+      "evidence": [
+        "vacuum_continuum/CONTINUUM_THEOREMS.md",
+        "vacuum_continuum/continuum_results.json"
+      ],
+      "exclusions": [
+        "An O(M^-1) rate for arbitrary H2 vectors without Dirichlet trace",
+        "Uniform mass/channel/lower-wall limit",
+        "Renormalized full field theory"
+      ],
+      "new_this_round": true
+    },
+    {
+      "id": "R010-CC-BOUNDARY",
+      "problem": "PC-109",
+      "status": "proved boundary-domain obstruction",
+      "claim": "The naive local inverse-gap derivative dressing generally violates Dirichlet endpoint traces; an initially derivative-compatible sin^3 packet does not retain that compatibility.",
+      "evidence": [
+        "vacuum_continuum/CONTINUUM_THEOREMS.md",
+        "vacuum_continuum/continuum_results.json"
+      ],
+      "exclusions": [
+        "Impossibility of every boundary-compatible dressing",
+        "A completed regular-state large-mass estimate"
+      ],
+      "new_this_round": true
+    }
+  ],
+  "combination_rule": "Do not add incomplete or differently prescribed quantities into total theta. Do not equate constant-shift invariance, finite-channel theorems or selected initial states with a cosmological-constant solution.",
+  "provenance_limit": "Partial research logs and computational stdout; complete redacted chat/tool trajectory unavailable."
+}

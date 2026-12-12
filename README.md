@@ -14,6 +14,16 @@ distinct from external expert review.
 
 ## Read the work
 
+- [Round 010 report](round_010/REPORT.md): a finite weighted full-kernel theorem;
+  a certified scalar direct-matching bound below 4.07e-11 at the displaced
+  one-loop vacuum, including renormalizable fermion transport; closure of the
+  ordinary-EW p=0 two-loop mass-phase class; a complete one-graph background
+  numerator and explicit bare subdivergence; and finite-channel continuous-
+  volume domain, dynamics and geometry-convergence theorems.
+- [Round 010 claim registry](round_010/claim_registry.json),
+  [coordinating review](round_010/REVIEW.md),
+  [independent EW review](round_010/EW_INDEPENDENT_REVIEW.md), and
+  [integration audit](round_010/INTEGRATION_AUDIT.md).
 - [Round 009 report](round_009/REPORT.md): an exact finite-new-vector and
   unequal-Goldstone mixed mass-phase cancellation; a uniform local vacuum
   with all scalar-potential quality terms inside the one-loop determinant;
@@ -87,9 +97,9 @@ distinct from external expert review.
 
 | Landmark | Checked results | What remains unresolved |
 | --- | --- | --- |
-| Cosmological constant, PC-109 | Explicit volume-time model; finite static and time-derivative thresholds; exact oscillator dynamics; graph/form-domain tests and repaired initial packets; all-time unsubtracted finite-model excitation bound | Physical state and boundary selection; observed curvature; renormalized continuum coupled dynamics and energy-form control; inhomogeneous gravity and ultraviolet completion |
+| Cosmological constant, PC-109 | Finite-channel self-adjoint continuous-volume model on a positive Dirichlet interval; propagated domains and geometry-Galerkin convergence; exact compressed crossings and high-momentum obstruction; regular-state bounds; prior finite thresholds | State-restricted heavy-mass dynamics and boundary-compatible dressing; fast-channel and zero-volume limits; full-field renormalization; physical state selection, inhomogeneous gravity and observed curvature |
 | Quantum measurement, PC-308 | Prior finite apparatus results; established Bell law applied to arbitrary finite interacting Hamiltonians and a programmed X/Z apparatus; explicit noninvasive-feedback signalling counterexample | An original empirically discriminating or regulator-independent physical completion; the broad finite law is adopted prior art |
-| Strong CP, PC-2 | Rational local vacuum including scalar quality inside the one-loop determinant; finite-new-gauge two-loop mass-phase zero; fixed-reference linear scalar-quality direct bound; audited first-order zero; prior scalar matching and gauge embedding | Complete higher-order weak and direct topological matching; quality-deformed vacuum/vertex amplitudes and fermionic quality loops; higher-loop vacuum; running, common-scale fit, phenomenology and cosmology |
+| Strong CP, PC-2 | Finite scalar-quality direct bound below 4.07e-11 at certified one-loop vacua, including renormalizable fermion transport; finite noncommuting weighted-kernel theorem; closed ordinary-EW p=0 mass-phase inventory; prior gauge embedding and scoped zeros | Next direct topological matching order and forest subtractions; mixed new-sector counterterms; fermionic-quality loops; higher-loop vacuum; renormalizable-boundary origin, running, common-scale fit, phenomenology and cosmology |
 
 The original positive vacuum-energy minimum is a result for an **assumed
 potential**. The motivating exactly projectable action does not have the
@@ -176,6 +186,19 @@ supplemented by an all-time excitation theorem for the unsubtracted finite
 model. Its regulator-dependent gap does not supply a continuum state-selection
 principle. Neither landmark is fully solved.
 
+Round 010 completes finite scalar insertions and vacuum/mass-basis transport
+within the one-scalar-exchange direct functional. Its exact ceiling is
+4.07e-11 uniformly on delta in [0.1,1]. It is not a total-angle certificate.
+The ordinary-EW mass-phase topology inventory is closed at the aligned
+reference boundary, p=0 and xi=1; its unchanged crossed value is inherited
+from round009. Mixed new-sector CT endpoints and direct matching remain
+separate. A complete bare scalar proper-time numerator exposes a logarithmic
+vertex corner on the stated rational flavor fixture, so its absolute integral needs subtraction or a
+proved larger-sum cancellation. The gravity geometry cutoff is removed at
+fixed channel number and a positive Dirichlet interval. Its explicit
+high-momentum family disproves unrestricted mass decoupling; the surviving
+regular-state estimate is O(alpha) at fixed mass. Neither landmark is solved.
+
 ## Reproduce
 
     python -m pip install -r requirements.txt
@@ -188,12 +211,17 @@ principle. Neither landmark is fully solved.
     python round_007/run_all.py
     python round_008/run_all.py
     python round_009/run_all.py
+    python round_010/run_all.py
 
 The runner downloads nothing. The original published glass figure data are
 included with pinned provenance and individual hashes. Source papers are linked,
 not redistributed. The first seven rounds contain fifty-three calculation programs. Round 008 adds
 ten programs, for sixty-three in total. Round 009 adds fourteen programs, for seventy-seven in total. All fourteen new programs passed locally; their actual records are in the
 [round-009 verification summary](round_009/verification_summary.json).
+Round 010 adds seven programs, for eighty-four in total. All seven passed in
+the combined local run, producing eight captured result files; exact source,
+stdout and result hashes are in the
+[round-010 verification summary](round_010/verification_summary.json).
 [GitHub Actions](https://github.com/WillyNilsson/physics-landmark-research/actions)
 records fresh combined runs and preserves their actual outputs. The
 [baseline CI record](round_002/BASELINE_CI.json) also contains the independently

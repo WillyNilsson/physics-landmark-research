@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-12",
+  "join_url": "https://openrsi.foundation/openrsi-physics/join.txt",
+  "fresh_access": "Unavailable via current web opens; no successful fresh full-file retrieval claimed.",
+  "previous_same_day_record": "../round_009/source_access_20261212.json",
+  "previous_join_sha256": "1cf3bd31fa5dcf54c102d6d8d1200cd4cb8a0ba976638c9c93fdf8b60a860c65",
+  "previous_join_bytes": 20945,
+  "continued_scope": "PC-2 and PC-109 original landmark statements; no full-solution issue or official verdict",
+  "coordinator_primary_reads": [
+    "https://arxiv.org/html/2311.07817v2",
+    "https://arxiv.org/abs/math-ph/0201055",
+    "https://arxiv.org/pdf/0712.4369"
+  ]
+}

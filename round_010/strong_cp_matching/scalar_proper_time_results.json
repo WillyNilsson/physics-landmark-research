@@ -1,0 +1,142 @@
+{
+  "Symanzik_U_at_fixture": "672",
+  "Symanzik_U_symbolic": "a*b*t1 + a*b*t2 + a*b*t3 + a*b*t4 + a*t1*t2 + a*t1*t3 + a*t2*t4 + a*t3*t4 + b*t1*t3 + b*t1*t4 + b*t2*t3 + b*t2*t4 + t1*t2*t3 + t1*t2*t4 + t1*t3*t4 + t2*t3*t4",
+  "all_checks_passed": true,
+  "chirality_mass_category_coefficients": 42,
+  "closed_phase_and_covariant_endpoints_change_the_result": true,
+  "common_unreported_prefactor": "exp(-5 m_h^2-7 m_G^2)/[(4pi)^6 U^2], plus charge/color and graph factors",
+  "exact_vertex_corner": {
+    "U_over_rho_limit": "488",
+    "boson_exponential_common_factor": "exp(-7 m_G^2)",
+    "conclusion": "Standalone bare h-G1 crossed CP kernel has no finite absolute integral. Local Yukawa vertex forest subtraction or demonstrated cancellation in a complete graph sum is necessary; no divergent physical matching coefficient is claimed.",
+    "definition": "lim(rho^3 * CP_odd_Gaussian_numerator/U^2), before common (4pi)^-6, charge and graph factors",
+    "exact_series_order_sufficient": true,
+    "no_rho_minus2_numerator": true,
+    "nonzero_logarithmic_vertex_corner": true,
+    "positive_residue_certificate": {
+      "lower_coefficient_after_factoring_lowest_exponential": "11907/189006855440",
+      "lowest_exponent": "91",
+      "proof": "The absolute remaining tail bounded using e>2 is smaller than half the leading positive coefficient."
+    },
+    "radial_log_residue_CP_odd_exponential_coefficients": {
+      "111": "-107163/378013710880",
+      "112": "11907/94503427720",
+      "127": "-107163/378013710880",
+      "163": "-194481/590646423250",
+      "183": "1750329/2362585693000",
+      "208": "-194481/590646423250",
+      "223": "1750329/2362585693000",
+      "379": "480249/2362585693000",
+      "399": "-4322241/9450342772000",
+      "496": "480249/2362585693000",
+      "511": "-4322241/9450342772000",
+      "91": "11907/94503427720"
+    },
+    "scaling": {
+      "a": "5 rho",
+      "b": "7",
+      "t1": "rho",
+      "t2": "2 rho",
+      "t3": "3",
+      "t4": "4"
+    }
+  },
+  "flavor_paths_with_CP_odd_components": 24,
+  "forest_subtracted_absolute_majorant_completed": false,
+  "full_CP_odd_gaussian_exponential_coefficients": {
+    "169": "-2769579/170943500",
+    "193": "-2769579/170943500",
+    "194": "44625249/1269866000",
+    "217": "29132433/2222265500",
+    "218": "44625249/1269866000",
+    "241": "125522541/2222265500",
+    "242": "-24736671/1269866000",
+    "266": "-156581667/1269866000",
+    "337": "-82929393/2222265500",
+    "362": "98764191/1269866000",
+    "409": "-179319501/2222265500",
+    "433": "-17225433/555566375",
+    "434": "230609187/1269866000",
+    "458": "13072671/317466500",
+    "481": "158703219/2222265500",
+    "506": "-170943453/1269866000",
+    "529": "-17225433/555566375",
+    "553": "158703219/2222265500",
+    "554": "13072671/317466500",
+    "578": "-170943453/1269866000"
+  },
+  "leading_global_UV_massless_numerator_fixture_zero": true,
+  "matching_coefficient_completed": false,
+  "nonzero_Gaussian_term_contributions": 4144,
+  "proper_times": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "7"
+  ],
+  "proper_triangle_corners": [
+    [
+      "t1",
+      "t2",
+      "a"
+    ],
+    [
+      "t2",
+      "t3",
+      "b"
+    ],
+    [
+      "t3",
+      "t4",
+      "a"
+    ],
+    [
+      "t4",
+      "t1",
+      "b"
+    ]
+  ],
+  "reduced_graph_Laplacian": [
+    [
+      "29/20",
+      "-1",
+      "-1/5"
+    ],
+    [
+      "-1",
+      "23/14",
+      "-1/2"
+    ],
+    [
+      "-1/5",
+      "-1/2",
+      "31/30"
+    ]
+  ],
+  "spin_only_CP_odd_gaussian_exponential_coefficients": {
+    "169": "-119794302/3888964625",
+    "193": "-121971582/3888964625",
+    "194": "256489092/3888964625",
+    "217": "96508638/3888964625",
+    "218": "267511572/3888964625",
+    "241": "418110876/3888964625",
+    "242": "-139628448/3888964625",
+    "266": "-902746296/3888964625",
+    "337": "-935712/13456625",
+    "362": "541087128/3888964625",
+    "409": "-605086686/3888964625",
+    "433": "-226282302/3888964625",
+    "434": "1370339856/3888964625",
+    "458": "284652792/3888964625",
+    "481": "528697854/3888964625",
+    "506": "-75899268/299151125",
+    "529": "-234991422/3888964625",
+    "553": "535229694/3888964625",
+    "554": "328742712/3888964625",
+    "578": "-1019757924/3888964625"
+  },
+  "status": "complete fg numerator and exact proper-time Gaussian fixture; no integrated bound",
+  "triangle_corner_U_leading_coefficient": "a*b*t3 + a*b*t4 + a*t3*t4 + b*t1*t3 + b*t1*t4 + b*t2*t3 + b*t2*t4 + t1*t3*t4 + t2*t3*t4"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-12",
+  "primary_sources": [
+    {
+      "url": "https://arxiv.org/html/2311.07817v2",
+      "title": "Closer look at the matching condition for radiative QCD theta parameter",
+      "used_sections": ["3.5", "3.28", "Appendix A"],
+      "role": "Complete direct scalar matching kernel, scalar-independent subtraction and loop normalization",
+      "access": "Opened and relevant equations read"
+    }
+  ],
+  "project_dependencies": [
+    "../../round_009/strong_cp_quantum_quality/optional_quality_theta/REFERENCE_SCALAR_THETA.md",
+    "../../round_008/strong_cp_matching/compute_gaugeless_mass_phase.py"
+  ],
+  "new_derivations": [
+    "Finite weighted noncommuting scalar-kernel bound and explicit remainder",
+    "Improved mass-dependent positive-integral bound"
+  ],
+  "novelty_certified": false
+}

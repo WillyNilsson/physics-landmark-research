@@ -1,0 +1,28 @@
+singlet_scalars baseline certified on enlarged box
+new_vectors_transverse baseline certified on enlarged box
+new_longitudinal_ghost baseline certified on enlarged box
+down_active baseline certified on enlarged box
+exotic_E baseline certified on enlarged box
+H_radial baseline certified on enlarged box
+H_charged baseline certified on enlarged box
+H_neutral_goldstone baseline certified on enlarged box
+W_transverse baseline certified on enlarged box
+Z_transverse baseline certified on enlarged box
+W_longitudinal_ghost baseline certified on enlarged box
+Z_longitudinal_ghost baseline certified on enlarged box
+up_literal_Yu baseline certified on enlarged box
+leptons_0 baseline certified on enlarged box
+leptons_1 baseline certified on enlarged box
+leptons_2 baseline certified on enlarged box
+bottom_0 baseline certified on enlarged box
+broad_0p1_to_1 4.064928835308836e-11 shift 3.428725947105579e-11 explicit 7.270313587551927e-12
+restricted_0p5_to_1 1.04779261983332e-11 shift 9.088733532653753e-12 explicit 1.4540637604606723e-12
+endpoint_1 6.723199968513932e-12 shift 5.93891779036379e-12 explicit 7.270325320745873e-13
+{
+  "uniform_Yukawa_mass_ratio_plus_two_sum": 338.50427638134073,
+  "finite_direct_scalar_theta_bounds": {
+    "broad_0p1_to_1": 4.064928835308836e-11,
+    "restricted_0p5_to_1": 1.04779261983332e-11,
+    "endpoint_1": 6.723199968513932e-12
+  }
+}

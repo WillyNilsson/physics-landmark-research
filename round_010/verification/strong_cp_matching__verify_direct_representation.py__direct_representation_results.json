@@ -1,0 +1,70 @@
+{
+  "Wick_pairings": {
+    "Euclidean_minus_logdet_coefficients": {
+      "adjacent": "1/2",
+      "crossed": "1/4"
+    },
+    "Gaussian_pairings": 3,
+    "added_boson_propagators": 2,
+    "cyclic_multiplicities": {
+      "AABB": 2,
+      "ABAB": 1
+    },
+    "fermion_loop_count": 1,
+    "total_Feynman_loops": 3
+  },
+  "actual_scalar_numerator_diagnostic": {
+    "CP_conjugation_flips_sign": true,
+    "CP_odd_flavor_coefficient_exact": "10732260391172587282/20093641291947048370219873618875",
+    "boson_squared_momenta": {
+      "G1": "10",
+      "h": "20"
+    },
+    "example_boson_masses": {
+      "G1": "6",
+      "h": "13"
+    },
+    "fermion_masses": [
+      "2",
+      "3",
+      "5",
+      "7",
+      "11"
+    ],
+    "fermion_rephasing_invariant": true,
+    "fermion_squared_momenta": [
+      "5",
+      "25",
+      "53",
+      "37"
+    ],
+    "interpretation": "A nonzero component of an actual three-loop numerator. It neither proves nor bounds the summed direct matching coefficient.",
+    "missing": [
+      "other chirality and slash numerators",
+      "orbital background terms and all placements",
+      "remaining topologies and counterterms",
+      "regulated momentum integrals and anomaly normalization"
+    ],
+    "ordinary_scalar_endpoints": [
+      "h",
+      "G1",
+      "h",
+      "G1"
+    ],
+    "physical_amplitude_or_theta": false,
+    "spin_insertions": "Both sigma.G insertions on first fermion segment; mass-numerator part only",
+    "vev": "20",
+    "with_example_boson_denominators_exact": "5366130195586293641/87347058696093819265345790621249625"
+  },
+  "all_checks_passed": true,
+  "background_placements": {
+    "different_segment_distributions": 6,
+    "noncommuting_bivariate_product_identity_exact": true,
+    "ordered_two_distinct_source_insertions": 20,
+    "same_segment_distributions": 4,
+    "scope": "Dyson/placement algebra; no physical gamma5, renormalization or momentum integral has been evaluated.",
+    "single_source_quadratic_distributions": 10
+  },
+  "direct_matching_completed": false,
+  "status": "explicit but unevaluated two-boson direct representation"
+}

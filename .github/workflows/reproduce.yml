@@ -12,6 +12,7 @@ on:
       - "round_007/**"
       - "round_008/**"
       - "round_009/**"
+      - "round_010/**"
       - "requirements.txt"
       - ".github/workflows/reproduce.yml"
   pull_request:
@@ -25,6 +26,7 @@ on:
       - "round_007/**"
       - "round_008/**"
       - "round_009/**"
+      - "round_010/**"
       - "requirements.txt"
       - ".github/workflows/reproduce.yml"
   workflow_dispatch:
@@ -64,6 +66,8 @@ jobs:
         run: python round_008/run_all.py
       - name: Reproduce round 009
         run: python round_009/run_all.py
+      - name: Reproduce round 010
+        run: python round_010/run_all.py
       - name: Preserve actual calculation outputs
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -89,3 +93,5 @@ jobs:
             round_008/verification/
             round_009/verification_summary.json
             round_009/verification/
+            round_010/verification_summary.json
+            round_010/verification/

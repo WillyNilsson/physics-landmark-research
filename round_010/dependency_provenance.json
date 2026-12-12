@@ -1,0 +1,107 @@
+{
+  "base_commit": "55c8db3f1b70432c11dfaa78e8636544b35ed57e",
+  "base_tree": "9048016136709c657d2c51c2ee6e57d518f004d6",
+  "scope": "Historical dependency tree pinned by the base commit and verified unchanged tracked paths. Selected helper hashes and available previous manifests provide additional provenance, not a complete transitive import graph.",
+  "previous_rounds_unchanged_from_base": true,
+  "historical_manifests": [
+    {
+      "manifest": "round_003/artifact_manifest.json",
+      "sha256": "0f1443deb3dd016ea4b81c525c21f0216cbe548a3a082ae80da972fb4be1e1f5",
+      "entries_checked": 48,
+      "preexisting_manifest_mismatches": []
+    },
+    {
+      "manifest": "round_004/artifact_manifest.json",
+      "sha256": "06922de50044128e0f1c1ec96b416f9853783388a6b6e62578f31ba66010cd30",
+      "entries_checked": 41,
+      "preexisting_manifest_mismatches": [
+        {
+          "path": "REPORT.md",
+          "manifest_sha256": "7d6448d8c3174d97dcd9aed8c0c02b5c1a352638a2ec93c8d6ada0b742503614",
+          "current_and_base_sha256": "a43fc64588cb7c2c6723f845561ffb652d954b9a006ca063ea6a2518b8444a70",
+          "already_present_at_starting_commit": true
+        },
+        {
+          "path": "claim_registry.json",
+          "manifest_sha256": "0b7e4318a051f7988c9d54cd98f9b8565183aa9c9bec7b41f37602b63e0a3508",
+          "current_and_base_sha256": "13074a64910cd3bbe45b672bdb3b8c97346bd9337e16fbf5570dab8eec42f02d",
+          "already_present_at_starting_commit": true
+        },
+        {
+          "path": "vacuum/GLOBAL_COMPLETION.md",
+          "manifest_sha256": "508fb226854a9f8a5d968aa0c3743da2902452f3791799a16e7132e9e69afdbd",
+          "current_and_base_sha256": "0b7706c5356e860f97b9c1a642073939023fcbfcda25c7fae619d00755e6249a",
+          "already_present_at_starting_commit": true
+        }
+      ]
+    },
+    {
+      "manifest": "round_005/artifact_manifest.json",
+      "sha256": "23f6ee251c28b19e6ee895d111be702a7d29ab5e8b26d481c90fdf1153027439",
+      "entries_checked": 48,
+      "preexisting_manifest_mismatches": [
+        {
+          "path": "strong_cp_electroweak/MASSIVE_KERNEL.md",
+          "manifest_sha256": "70d865f142930734a3eb44a9eb0374ddc20db65763278cdacd8d87532c7218b5",
+          "current_and_base_sha256": "3dc12befb196864126e1dc8a94662956a739a61f60b7c1e8f9b335dfa540fdef",
+          "already_present_at_starting_commit": true
+        }
+      ]
+    },
+    {
+      "manifest": "round_006/artifact_manifest.json",
+      "sha256": "aa56da7befc8dbb864dc72b91c9e6752c48d70b8060b1f978fafa88690483971",
+      "entries_checked": 72,
+      "preexisting_manifest_mismatches": []
+    },
+    {
+      "manifest": "round_007/artifact_manifest.json",
+      "sha256": "e17f913dac4da024a503918ad7fbf0a6a8759620f04baab33b35fe967f17d598",
+      "entries_checked": 66,
+      "preexisting_manifest_mismatches": []
+    },
+    {
+      "manifest": "round_008/artifact_manifest.json",
+      "sha256": "e74390a224c482f4d2a53347b646c65859073ebe12e8556168cdc0ee03c1fe57",
+      "entries_checked": 80,
+      "preexisting_manifest_mismatches": []
+    },
+    {
+      "manifest": "round_009/artifact_manifest.json",
+      "sha256": "6c0f8413b458216e82138c1cc43150844d9c0bb1e7006c7517b9b3b8019921ab",
+      "entries_checked": 97,
+      "preexisting_manifest_mismatches": []
+    }
+  ],
+  "selected_dependencies": [
+    {
+      "path": "round_008/strong_cp_matching/compute_gaugeless_mass_phase.py",
+      "sha256": "1c008c6fbf1a5d88124f0c650a1570f0335d8dcd07d8c5b45956d6a7811b1434"
+    },
+    {
+      "path": "round_009/strong_cp_finite_gauge/explore_ew_crossed.py",
+      "sha256": "0d88a50a7154f834890154a66eb1de5f0885773959b6ffbee8c88a3c22db899d"
+    },
+    {
+      "path": "round_009/strong_cp_finite_gauge/ew_crossed_results.json",
+      "sha256": "4f3d35a159254dcc8b3b49e7916f7691cde742bfa8da154c6bfa6acf4a0f34cf"
+    },
+    {
+      "path": "round_009/strong_cp_quantum_quality/verify_quality_in_loop.py",
+      "sha256": "bb06e494dc5ddcf60e92636e089935be587115884e4f98f3e2ce49c1f949c839"
+    },
+    {
+      "path": "round_009/strong_cp_quantum_quality/quality_in_loop_results.json",
+      "sha256": "ef065e201529af9357b3e0e42f3bcafdc99691f15e75558dd16cd5772394c900"
+    },
+    {
+      "path": "round_009/strong_cp_quantum_quality/optional_quality_theta/verify_reference_scalar_theta.py",
+      "sha256": "f52eb363c24c5f630a7dee995327b802926f642652175e7250cb94647ade06e6"
+    }
+  ],
+  "note": "Three round004 documentation/registry entries and one round005 entry differ from their old manifests already at the starting commit. The original manifests and subsequent corrections remain frozen. No round010 historical drift is present.",
+  "preexisting_correction_commits": {
+    "round004_documentation": "357a049fa345e2fd96cacd054db2fa900e805b6a",
+    "round005_massive_kernel_note": "f565a577ee52e827703049d843872acf8145d0e2"
+  }
+}

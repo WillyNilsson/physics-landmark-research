@@ -1,0 +1,16 @@
+{
+  "status": "Exact moving-frame and relative-singular-vector algebra passed",
+  "arbitrary_unit_modulus_eta_phases": true,
+  "vectorial_rephasing_has_no_axial_mass_phase": true,
+  "mass_determinant": "m1*m2*d*h^2*x",
+  "all_seven_nonzero_neutral_Yukawa_vertices_transport_exactly": true,
+  "eta_plane_rotations_are_constant_linear_fluctuation_frames": true,
+  "two_sided_positive_diagonal_deformation": true,
+  "both_relative_singular_vector_equations": true,
+  "CP_odd_dilation_square_identity": true,
+  "rational_nontrivial_unitary_fixture": true,
+  "scope": "Algebraic audit of the uniform theorem, not a random-sampling proof of the enclosures or an audit of higher-dimensional fermionic vertices.",
+  "source_sha256": {
+    "round_010/strong_cp_quality/audit_moving_frame.py": "33df08a2b64771fc38d8b4542203cd0d0195698b7e01bb9972008458eab1ea2f"
+  }
+}

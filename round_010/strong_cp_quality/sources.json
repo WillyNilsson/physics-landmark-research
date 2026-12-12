@@ -1,0 +1,27 @@
+{
+  "access_date": "2026-12-12",
+  "primary_sources": [
+    {
+      "title": "Closer look at the matching condition for radiative QCD theta parameter",
+      "authors": ["Tatsuya Banno", "Junji Hisano", "Teppei Kitahara", "Naohiro Osamura"],
+      "arxiv": "2311.07817v2",
+      "version_date": "2024-02-28",
+      "url": "https://arxiv.org/html/2311.07817v2",
+      "equations_checked": ["3.28", "3.5"],
+      "use": "Full direct scalar-exchange kernel, its ordered-flavor symmetrization and scalar-independent mass-counterterm subtraction.",
+      "access": "Reopened HTML and located both equations with the web retrieval tool."
+    }
+  ],
+  "internal_premises": [
+    "round_009/strong_cp_quantum_quality/SCALAR_QUALITY_INSIDE_ONE_LOOP.md",
+    "round_009/strong_cp_quantum_quality/verify_quality_in_loop.py",
+    "round_009/strong_cp_quantum_quality/quality_in_loop_results.json",
+    "round_009/strong_cp_quantum_quality/optional_quality_theta/REFERENCE_SCALAR_THETA.md",
+    "round_009/strong_cp_quantum_quality/optional_quality_theta/verify_reference_scalar_theta.py",
+    "round_008/strong_cp_quantum_vacuum/verify_quantum_basin.py",
+    "round_007/strong_cp_vacuum_quality/verify_potential_quality.py",
+    "round_010/strong_cp_kernel/FINITE_WEIGHTED_KERNEL.md"
+  ],
+  "source_hashes": "The executable certificate records SHA-256 hashes of its direct source inputs.",
+  "novelty_scope": "A completed scoped application and quantitative certificate. No exhaustive historical novelty or full landmark-solution claim."
+}

@@ -1,0 +1,10 @@
+{
+  "status": "Valid but insufficient exploratory majorant, preserved for comparison",
+  "exact_upper": "6938070236733183127605019/195312500000000000000000000000000",
+  "upper": 3.55229196120739e-08,
+  "method": "Use delta^2|shift|<=the unweighted global enclosure; old kernel bound; full Frobenius odd norm.",
+  "interpretation": "The larger upper bound does not establish a large amplitude. The coherent source enclosure and stronger kernel reduce the certified upper bound.",
+  "source_sha256": {
+    "round_010/strong_cp_quality/verify_shifted_scalar_quality.py": "ff8bc74f37623c069fc7119bd159df5c07a84a00890cdd792e7101da1f6df1ed"
+  }
+}

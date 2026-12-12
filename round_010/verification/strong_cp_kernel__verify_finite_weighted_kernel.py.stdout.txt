@@ -1,0 +1,246 @@
+{
+  "status": "All finite weighted-kernel audits passed",
+  "all_checks_passed": true,
+  "exact_algebra": {
+    "rational_resolvent_identity": true,
+    "weighted_middle_factor_identities": 9,
+    "deformed_matrix_does_not_commute_with_endpoint_weight": true,
+    "weighted_relative_Frobenius_squared": "114421/14288400",
+    "eta_certified_upper": "1/10",
+    "odd_relative_weighted_norm_exact": "1/126",
+    "positive_integral_change_of_variables": true,
+    "mass_dependent_split_optimum_identity": true
+  },
+  "finite_numerical_checks": [
+    {
+      "precision": 55,
+      "fermion_squared_masses": [
+        "1",
+        "3"
+      ],
+      "insertion_scale": 1,
+      "finite_weighted_odd_entry": "-0.003308018182094013352425853038598511795",
+      "first_derivative_weighted_entry": "-0.0033284417620899505631258808423390087191",
+      "finite_bound": "0.012189074425399690683674460583662787795",
+      "remainder": "0.000020423579995937210700027803740496924074",
+      "remainder_bound": "0.002315924140825941229898147510895929681"
+    },
+    {
+      "precision": 55,
+      "fermion_squared_masses": [
+        "1",
+        "3"
+      ],
+      "insertion_scale": 3,
+      "finite_weighted_odd_entry": "-0.0098204396151143642599053345004620012319",
+      "first_derivative_weighted_entry": "-0.0099853252862698516893776425270170261572",
+      "finite_bound": "0.060447858885145404819038651465919539471",
+      "remainder": "0.00016488567115548742947230802655502492533",
+      "remainder_bound": "0.03082840803142415645770971224761896513"
+    },
+    {
+      "precision": 55,
+      "fermion_squared_masses": [
+        "1",
+        "3"
+      ],
+      "insertion_scale": 7,
+      "finite_weighted_odd_entry": "-0.022586155802782607356903856380362550165",
+      "first_derivative_weighted_entry": "-0.023299092334629653941881165896373061033",
+      "finite_bound": "0.76791168880018051307149101677075563106",
+      "remainder": "0.00071293653184704658497730951601051086823",
+      "remainder_bound": "0.69879963680816426689505682526138762426"
+    },
+    {
+      "precision": 55,
+      "fermion_squared_masses": [
+        ".001",
+        "2"
+      ],
+      "insertion_scale": 1,
+      "finite_weighted_odd_entry": "-2.5925921468339202108563148225886493544",
+      "first_derivative_weighted_entry": "-2.6111412219406447875062955152184663889",
+      "finite_bound": "5.1206219848618253670790881509632839737",
+      "remainder": "0.018549075106724576649980692629817034491",
+      "remainder_bound": "0.972918177123746819745026748683023955"
+    },
+    {
+      "precision": 55,
+      "fermion_squared_masses": [
+        ".001",
+        "2"
+      ],
+      "insertion_scale": 3,
+      "finite_weighted_odd_entry": "-7.6843018449885035594707802912433820996",
+      "first_derivative_weighted_entry": "-7.8334236658219343625188865456553991668",
+      "finite_bound": "25.394104945335174779596294299675061339",
+      "remainder": "0.14912182083343080304810625441201706717",
+      "remainder_bound": "12.950993522120939137594110092834281283"
+    },
+    {
+      "precision": 55,
+      "fermion_squared_masses": [
+        ".001",
+        "2"
+      ],
+      "insertion_scale": 7,
+      "finite_weighted_odd_entry": "-17.638493308455258089867334638835295226",
+      "first_derivative_weighted_entry": "-18.277988553584513512544068606529264722",
+      "finite_bound": "322.59918504629499812598255351068689034",
+      "remainder": "0.63949524512925542267673396769396949599",
+      "remainder_bound": "293.56525839212844829464412369472507021"
+    },
+    {
+      "precision": 85,
+      "fermion_squared_masses": [
+        "1",
+        "3"
+      ],
+      "insertion_scale": 1,
+      "finite_weighted_odd_entry": "-0.003308018182094013352425853038598511795",
+      "first_derivative_weighted_entry": "-0.0033284417620899505631258808423390087191",
+      "finite_bound": "0.012189074425399690683674460583662787795",
+      "remainder": "0.000020423579995937210700027803740496924074",
+      "remainder_bound": "0.002315924140825941229898147510895929681",
+      "independent_positive_quadrature": {
+        "precisions": [
+          45,
+          65
+        ],
+        "values": [
+          "-0.003308018182094013352425853038598511795",
+          "-0.003308018182094013352425853038598511794991662460511408959"
+        ],
+        "relative_error_at_65_digits": "1.67264869e-66",
+        "role": "Elementary radial integral plus high-precision t quadrature; no directed interval certificate"
+      }
+    },
+    {
+      "precision": 85,
+      "fermion_squared_masses": [
+        "1",
+        "3"
+      ],
+      "insertion_scale": 3,
+      "finite_weighted_odd_entry": "-0.0098204396151143642599053345004620012319",
+      "first_derivative_weighted_entry": "-0.0099853252862698516893776425270170261572",
+      "finite_bound": "0.060447858885145404819038651465919539471",
+      "remainder": "0.00016488567115548742947230802655502492533",
+      "remainder_bound": "0.03082840803142415645770971224761896513",
+      "independent_positive_quadrature": {
+        "precisions": [
+          45,
+          65
+        ],
+        "values": [
+          "-0.0098204396151143642599053345004620012319",
+          "-0.00982043961511436425990533450046200123187098773485367109"
+        ],
+        "relative_error_at_65_digits": "7.514635512e-67",
+        "role": "Elementary radial integral plus high-precision t quadrature; no directed interval certificate"
+      }
+    },
+    {
+      "precision": 85,
+      "fermion_squared_masses": [
+        "1",
+        "3"
+      ],
+      "insertion_scale": 7,
+      "finite_weighted_odd_entry": "-0.022586155802782607356903856380362550165",
+      "first_derivative_weighted_entry": "-0.023299092334629653941881165896373061033",
+      "finite_bound": "0.76791168880018051307149101677075563106",
+      "remainder": "0.00071293653184704658497730951601051086823",
+      "remainder_bound": "0.69879963680816426689505682526138762426",
+      "independent_positive_quadrature": {
+        "precisions": [
+          45,
+          65
+        ],
+        "values": [
+          "-0.022586155802782607356903856380362550165",
+          "-0.0225861558027826073569038563803625501652311113295196458"
+        ],
+        "relative_error_at_65_digits": "2.876053796e-66",
+        "role": "Elementary radial integral plus high-precision t quadrature; no directed interval certificate"
+      }
+    },
+    {
+      "precision": 85,
+      "fermion_squared_masses": [
+        ".001",
+        "2"
+      ],
+      "insertion_scale": 1,
+      "finite_weighted_odd_entry": "-2.5925921468339202108563148225886493544",
+      "first_derivative_weighted_entry": "-2.6111412219406447875062955152184663889",
+      "finite_bound": "5.1206219848618253670790881509632839737",
+      "remainder": "0.018549075106724576649980692629817034491",
+      "remainder_bound": "0.972918177123746819745026748683023955",
+      "independent_positive_quadrature": {
+        "precisions": [
+          45,
+          65
+        ],
+        "values": [
+          "-2.5925921468339202108563148225886493544",
+          "-2.592592146833920210856314822588649354427050324269453204"
+        ],
+        "relative_error_at_65_digits": "3.058627261e-66",
+        "role": "Elementary radial integral plus high-precision t quadrature; no directed interval certificate"
+      }
+    },
+    {
+      "precision": 85,
+      "fermion_squared_masses": [
+        ".001",
+        "2"
+      ],
+      "insertion_scale": 3,
+      "finite_weighted_odd_entry": "-7.6843018449885035594707802912433820996",
+      "first_derivative_weighted_entry": "-7.8334236658219343625188865456553991668",
+      "finite_bound": "25.394104945335174779596294299675061339",
+      "remainder": "0.14912182083343080304810625441201706717",
+      "remainder_bound": "12.950993522120939137594110092834281283",
+      "independent_positive_quadrature": {
+        "precisions": [
+          45,
+          65
+        ],
+        "values": [
+          "-7.6843018449885035594707802912433820996",
+          "-7.684301844988503559470780291243382099580370703449938248"
+        ],
+        "relative_error_at_65_digits": "2.53548813e-67",
+        "role": "Elementary radial integral plus high-precision t quadrature; no directed interval certificate"
+      }
+    },
+    {
+      "precision": 85,
+      "fermion_squared_masses": [
+        ".001",
+        "2"
+      ],
+      "insertion_scale": 7,
+      "finite_weighted_odd_entry": "-17.638493308455258089867334638835295226",
+      "first_derivative_weighted_entry": "-18.277988553584513512544068606529264722",
+      "finite_bound": "322.59918504629499812598255351068689034",
+      "remainder": "0.63949524512925542267673396769396949599",
+      "remainder_bound": "293.56525839212844829464412369472507021",
+      "independent_positive_quadrature": {
+        "precisions": [
+          45,
+          65
+        ],
+        "values": [
+          "-17.638493308455258089867334638835295226",
+          "-17.63849330845525808986733463883529522644244191550787443"
+        ],
+        "relative_error_at_65_digits": "4.314480964e-66",
+        "role": "Elementary radial integral plus high-precision t quadrature; no directed interval certificate"
+      }
+    }
+  ],
+  "proved_inequality": "norm(S odd_J(K(A+E)) S) <= r_odd (1/sqrt(x)+1/sqrt(y))^2/[2(1-eta)^2]",
+  "scope": "Finite-dimensional scalar direct-matching lemma. Vacuum hypotheses and fermion/Yukawa enclosures must be supplied separately. No full strong-CP solution or novelty certification."
+}

@@ -227,6 +227,17 @@ published local run exactly. The tested commit includes a Markdown unit-escape
 and corresponding manifest correction; all scientific code/results were
 unchanged by that documentation fix.
 
+All sixty-three calculations passed together in
+[run 48983550568](https://github.com/WillyNilsson/physics-landmark-research/actions/runs/48983550568),
+testing commit `21ecac847ce944de8f0b258450d38bc795b42e7b`.
+The [round-008 CI record](ci/round_008_github_actions.json) contains all eight
+runner summaries from the actual completed job log, the verified run head,
+all job-step outcomes and the uploaded artifact metadata. All ten new script
+hashes, all ten stdout hashes and all ten generated-result hashes match the
+published local run exactly. The ten new programs include the independent
+arbitrary-parameter symbolic cancellation check and the 2,268-component
+physical Weyl-to-kernel mapping audit.
+
 ## Evidence and publication status
 
 Analytic proofs, exact algebra, finite numerical tests and interval certificates

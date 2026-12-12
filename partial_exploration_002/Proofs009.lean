@@ -104,7 +104,7 @@ theorem square_sum (n : ℕ) :
   induction n with
   | zero => norm_num
   | succ n ih =>
-    rw [Nat.succ_eq_add_one, Finset.sum_range_succ]
+    rw [Finset.sum_range_succ]
     push_cast
     nlinarith only [ih]
 

@@ -1,0 +1,19 @@
+{
+  "reciprocal_squared_length_counts": {
+    "1": 6,
+    "2": 12,
+    "3": 8,
+    "4": 6,
+    "5": 24,
+    "6": 24,
+    "8": 12
+  },
+  "shell_weight_upper": "5867/125",
+  "uniform_radius": "1/10000000",
+  "scaled_remainder_margin_upper": "2681497/320000000",
+  "scaled_quadratic_margin": "1/96",
+  "envelope_D_lower": "1825/16",
+  "envelope_effective_depth_upper": "5511/7300",
+  "ratio_upper_squared": "78502725751/80000000000",
+  "fixed_low_frequency_variance": "1/96"
+}

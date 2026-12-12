@@ -14,6 +14,10 @@ distinct from external expert review.
 
 ## Read the work
 
+- [Direct-functional counterterm lead](research_notes/DIRECT_COUNTERTERM_LEAD.md):
+  an exploratory follow-up after the frozen round010 release, using a direct
+  zero on a broader parameter family to organize the subtraction calculation.
+  It adds no computed next-order matching coefficient.
 - [Round 010 report](round_010/REPORT.md): a finite weighted full-kernel theorem;
   a certified scalar direct-matching bound below 4.07e-11 at the displaced
   one-loop vacuum, including renormalizable fermion transport; closure of the

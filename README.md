@@ -195,6 +195,17 @@ Nine stdout hashes also match; the spectrum program emits wall-clock timing
 lines, so its raw stdout is not expected to be byte-stable across hosts.
 All scientific result files match exactly.
 
+All fifty-three calculations passed together in
+[run 48912919887](https://github.com/WillyNilsson/physics-landmark-research/actions/runs/48912919887),
+testing commit `9ed34d6d0a4f8fc8467c9058325f2ec9e9ab5337`.
+The [round-007 CI record](ci/round_007_github_actions.json) contains all seven
+runner summaries from the actual completed job log, the verified run head,
+all job-step outcomes and the uploaded artifact metadata. All nine new script
+hashes, all nine stdout hashes and all nine generated-result hashes match the
+published local run exactly. The tested commit includes a Markdown unit-escape
+and corresponding manifest correction; all scientific code/results were
+unchanged by that documentation fix.
+
 ## Evidence and publication status
 
 Analytic proofs, exact algebra, finite numerical tests and interval certificates

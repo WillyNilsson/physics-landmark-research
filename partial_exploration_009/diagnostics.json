@@ -1,0 +1,15 @@
+{
+  "exact_1d_overlap_cases": 2800,
+  "exact_3d_overlap_cases": 2555,
+  "exact_square_cases": 2000,
+  "exact_local_cancellation_vectors": 500,
+  "complex_moment_cases": 1200,
+  "max_local_identity_error": 7.105427357601002e-15,
+  "min_gradient_current_residual_eigenvalue": -2.7200464103316335e-15,
+  "min_covariance_minus_defect_eigenvalue": 0.00007511225268117852,
+  "fejer_reconstruction_cases": 240,
+  "max_fejer_error": 2.220446049250313e-16,
+  "max_kinetic_tensor_error": 3.552713678800501e-15,
+  "min_block_contraction_margin": 0,
+  "max_density_reconstruction_error": 1.7783073324607987e-15
+}

@@ -1,0 +1,79 @@
+{
+  "amplitudes": [
+    0.2,
+    0.25,
+    0.3
+  ],
+  "potential_min": 0.25,
+  "potential_max": 1.75,
+  "semiclassical_trace": 0.007967507579565745,
+  "predicted_deficit_coefficient": 0.00010513180059872998,
+  "rows": [
+    {
+      "N": 1,
+      "h": 1.0,
+      "K": 17,
+      "coarse_trace": 0.00785322572253295,
+      "medium_trace": 0.007853204624977602,
+      "fine_trace": 0.007853170357454482,
+      "ratio": 0.985649562178704,
+      "deficit_over_h2": 0.00011433722211126249,
+      "relative_to_predicted_coefficient": 1.0875607709570962
+    },
+    {
+      "N": 2,
+      "h": 0.5,
+      "K": 19,
+      "coarse_trace": 0.007940922631818156,
+      "medium_trace": 0.007940589938733053,
+      "fine_trace": 0.007940682396652791,
+      "ratio": 0.9966331776098021,
+      "deficit_over_h2": 0.0001073007316518132,
+      "relative_to_predicted_coefficient": 1.0206305897999566
+    },
+    {
+      "N": 4,
+      "h": 0.25,
+      "K": 23,
+      "coarse_trace": 0.007960906491919297,
+      "medium_trace": 0.007960903734897776,
+      "fine_trace": 0.007960903584685378,
+      "ratio": 0.9991711341577756,
+      "deficit_over_h2": 0.00010566391808586317,
+      "relative_to_predicted_coefficient": 1.005061432260294
+    },
+    {
+      "N": 8,
+      "h": 0.125,
+      "K": 32,
+      "coarse_trace": 0.007965861984098335,
+      "medium_trace": 0.007965865279556261,
+      "fine_trace": 0.007965863188494588,
+      "ratio": 0.9997936128639057,
+      "deficit_over_h2": 0.00010524102855402617,
+      "relative_to_predicted_coefficient": 1.0010389620901967
+    },
+    {
+      "N": 16,
+      "h": 0.0625,
+      "K": 50,
+      "coarse_trace": 0.007967096945773982,
+      "medium_trace": 0.007967097149656061,
+      "fine_trace": 0.007967096752091682,
+      "ratio": 0.9999484371404784,
+      "deficit_over_h2": 0.00010517183336000713,
+      "relative_to_predicted_coefficient": 1.0003807864133323
+    },
+    {
+      "N": 32,
+      "h": 0.03125,
+      "K": 85,
+      "coarse_trace": 0.007967404871612476,
+      "medium_trace": 0.007967404892984713,
+      "fine_trace": null,
+      "ratio": 0.9999871118313969,
+      "deficit_over_h2": 0.00010515105897646038,
+      "relative_to_predicted_coefficient": 1.0001831831816892
+    }
+  ]
+}

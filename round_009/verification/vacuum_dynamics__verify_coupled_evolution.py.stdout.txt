@@ -1,0 +1,337 @@
+{
+  "check_count": 42,
+  "checks": [
+    {
+      "name": "coupled_H_hermitian_5.0",
+      "passed": true
+    },
+    {
+      "name": "unitary_links_5.0",
+      "passed": true
+    },
+    {
+      "name": "coupled_norm_5.0",
+      "passed": true
+    },
+    {
+      "name": "all_time_gap_bound_5.0",
+      "passed": true
+    },
+    {
+      "name": "finite_time_BO_bound_5.0",
+      "passed": true
+    },
+    {
+      "name": "coupled_energy_conservation_5.0",
+      "passed": true
+    },
+    {
+      "name": "trace_distance_bounded_by_vector_error_5.0",
+      "passed": true
+    },
+    {
+      "name": "coupled_H_hermitian_20.0",
+      "passed": true
+    },
+    {
+      "name": "unitary_links_20.0",
+      "passed": true
+    },
+    {
+      "name": "coupled_norm_20.0",
+      "passed": true
+    },
+    {
+      "name": "all_time_gap_bound_20.0",
+      "passed": true
+    },
+    {
+      "name": "finite_time_BO_bound_20.0",
+      "passed": true
+    },
+    {
+      "name": "coupled_energy_conservation_20.0",
+      "passed": true
+    },
+    {
+      "name": "trace_distance_bounded_by_vector_error_20.0",
+      "passed": true
+    },
+    {
+      "name": "coupled_H_hermitian_80.0",
+      "passed": true
+    },
+    {
+      "name": "unitary_links_80.0",
+      "passed": true
+    },
+    {
+      "name": "coupled_norm_80.0",
+      "passed": true
+    },
+    {
+      "name": "all_time_gap_bound_80.0",
+      "passed": true
+    },
+    {
+      "name": "finite_time_BO_bound_80.0",
+      "passed": true
+    },
+    {
+      "name": "coupled_energy_conservation_80.0",
+      "passed": true
+    },
+    {
+      "name": "trace_distance_bounded_by_vector_error_80.0",
+      "passed": true
+    },
+    {
+      "name": "coupled_H_hermitian_400.0",
+      "passed": true
+    },
+    {
+      "name": "unitary_links_400.0",
+      "passed": true
+    },
+    {
+      "name": "coupled_norm_400.0",
+      "passed": true
+    },
+    {
+      "name": "all_time_gap_bound_400.0",
+      "passed": true
+    },
+    {
+      "name": "finite_time_BO_bound_400.0",
+      "passed": true
+    },
+    {
+      "name": "coupled_energy_conservation_400.0",
+      "passed": true
+    },
+    {
+      "name": "trace_distance_bounded_by_vector_error_400.0",
+      "passed": true
+    },
+    {
+      "name": "heavy_mass_reduces_excitation_in_samples",
+      "passed": true
+    },
+    {
+      "name": "Born_Huang_improves_high_mass_comparison",
+      "passed": true
+    },
+    {
+      "name": "constant_shift_with_entanglement",
+      "passed": true
+    },
+    {
+      "name": "unsubtracted_coupled_norm_5.0",
+      "passed": true
+    },
+    {
+      "name": "unsubtracted_coupled_energy_5.0",
+      "passed": true
+    },
+    {
+      "name": "unsubtracted_coupled_norm_20.0",
+      "passed": true
+    },
+    {
+      "name": "unsubtracted_coupled_energy_20.0",
+      "passed": true
+    },
+    {
+      "name": "unsubtracted_coupled_norm_80.0",
+      "passed": true
+    },
+    {
+      "name": "unsubtracted_coupled_energy_80.0",
+      "passed": true
+    },
+    {
+      "name": "unsubtracted_coupled_norm_400.0",
+      "passed": true
+    },
+    {
+      "name": "unsubtracted_coupled_energy_400.0",
+      "passed": true
+    },
+    {
+      "name": "unsubtracted_constant_shift_with_entanglement",
+      "passed": true
+    },
+    {
+      "name": "fast_cutoff_convergence",
+      "passed": true
+    },
+    {
+      "name": "geometry_grid_comparison",
+      "passed": true
+    }
+  ],
+  "constant_shift_phase_residual": 1.6164483898612667e-15,
+  "coupled_evolutions": [
+    {
+      "G_norm_upper_exact": "112239/3136",
+      "K_gap_lower_exact": "10/9",
+      "T": 0.08,
+      "all_time_probability_upper": 1.0,
+      "all_time_probability_upper_exact": "1",
+      "energy_error": 1.3877787807814457e-16,
+      "even_fast_levels": 10,
+      "excited_fast_probability": 6.183160757733397e-06,
+      "finite_time_state_error_upper": 2.0,
+      "full_state_error_vs_continuum_Born_Huang_H": 0.002486602136304224,
+      "full_state_error_vs_exact_compressed_H": 0.002486602512745076,
+      "full_state_error_vs_static_only_H": 0.0024883909357164046,
+      "geometry_grid": 40,
+      "geometry_purity": 0.9999877308601886,
+      "mass": 5.0,
+      "norm_error": 2.220446049250313e-16,
+      "pure_state_trace_distance_vs_Born_Huang_H": 0.002486600194202812,
+      "pure_state_trace_distance_vs_compressed_H": 0.0024866004399466688,
+      "pure_state_trace_distance_vs_static_only_H": 0.002486680052980693
+    },
+    {
+      "G_norm_upper_exact": "112239/3136",
+      "K_gap_lower_exact": "10/9",
+      "T": 0.08,
+      "all_time_probability_upper": 1.0,
+      "all_time_probability_upper_exact": "1",
+      "energy_error": 1.6653345369377348e-16,
+      "even_fast_levels": 10,
+      "excited_fast_probability": 2.4767653152846236e-06,
+      "finite_time_state_error_upper": 2.0,
+      "full_state_error_vs_continuum_Born_Huang_H": 0.0015737765038478478,
+      "full_state_error_vs_exact_compressed_H": 0.0015737799227611054,
+      "full_state_error_vs_static_only_H": 0.001576663723147741,
+      "geometry_grid": 40,
+      "geometry_purity": 0.9999952151598235,
+      "mass": 20.0,
+      "norm_error": 1.5543122344752192e-15,
+      "pure_state_trace_distance_vs_Born_Huang_H": 0.0015737758014430089,
+      "pure_state_trace_distance_vs_compressed_H": 0.001573778154652203,
+      "pure_state_trace_distance_vs_static_only_H": 0.0015738973983350695
+    },
+    {
+      "G_norm_upper_exact": "112239/3136",
+      "K_gap_lower_exact": "10/9",
+      "T": 0.08,
+      "all_time_probability_upper": 0.6484858519954911,
+      "all_time_probability_upper_exact": "1020405042801/1573519360000",
+      "energy_error": 1.3877787807814457e-16,
+      "even_fast_levels": 10,
+      "excited_fast_probability": 1.0708791453595268e-07,
+      "finite_time_state_error_upper": 2.0,
+      "full_state_error_vs_continuum_Born_Huang_H": 0.00032724533779542736,
+      "full_state_error_vs_exact_compressed_H": 0.0003272441541306122,
+      "full_state_error_vs_static_only_H": 0.0003404650797620816,
+      "geometry_grid": 40,
+      "geometry_purity": 0.9999998154438984,
+      "mass": 80.0,
+      "norm_error": 3.1086244689504383e-15,
+      "pure_state_trace_distance_vs_Born_Huang_H": 0.00032724466424698405,
+      "pure_state_trace_distance_vs_compressed_H": 0.00032724372448461966,
+      "pure_state_trace_distance_vs_static_only_H": 0.00032783704772735433
+    },
+    {
+      "G_norm_upper_exact": "112239/3136",
+      "K_gap_lower_exact": "10/9",
+      "T": 0.08,
+      "all_time_probability_upper": 0.025939434079819648,
+      "all_time_probability_upper_exact": "1020405042801/39337984000000",
+      "energy_error": 8.104628079763643e-15,
+      "even_fast_levels": 10,
+      "excited_fast_probability": 3.3552232103772894e-09,
+      "finite_time_state_error_upper": 0.6222027332727574,
+      "full_state_error_vs_continuum_Born_Huang_H": 5.795726250398132e-05,
+      "full_state_error_vs_exact_compressed_H": 5.792485550581423e-05,
+      "full_state_error_vs_static_only_H": 0.000110048435506441,
+      "geometry_grid": 40,
+      "geometry_purity": 0.9999999933302695,
+      "mass": 400.0,
+      "norm_error": 3.419486915845482e-14,
+      "pure_state_trace_distance_vs_Born_Huang_H": 5.7946878019269904e-05,
+      "pure_state_trace_distance_vs_compressed_H": 5.79244687724467e-05,
+      "pure_state_trace_distance_vs_static_only_H": 6.122572530282265e-05
+    }
+  ],
+  "model": "v in [.4,1.8], Dirichlet geometry grid; finite even oscillator levels, exact matrix links for instantaneous-basis dilation; highest-level Galerkin correction retained; instantaneous mode ground energy is explicitly subtracted to isolate dynamics; no complete-field renormalization is inferred.",
+  "not_claimed": [
+    "Zero-volume self-adjoint extension selected",
+    "Continuum-field ultraviolet completion",
+    "Dynamic small-curvature state selection",
+    "Independent acceptance of PC109"
+  ],
+  "regulator_comparisons": [
+    {
+      "even_fast_levels": 6,
+      "excited_probability": 1.0708791475799728e-07,
+      "expectation_v_over_1_plus_v": 0.5123211267036581,
+      "geometry_grid": 40
+    },
+    {
+      "even_fast_levels": 10,
+      "excited_probability": 1.0708791464697498e-07,
+      "expectation_v_over_1_plus_v": 0.512321126703658,
+      "geometry_grid": 40
+    },
+    {
+      "even_fast_levels": 14,
+      "excited_probability": 1.0708792497204911e-07,
+      "expectation_v_over_1_plus_v": 0.5123211267036528,
+      "geometry_grid": 40
+    },
+    {
+      "even_fast_levels": 10,
+      "excited_probability": 1.0869782829381336e-07,
+      "expectation_v_over_1_plus_v": 0.5123210020027488,
+      "geometry_grid": 80
+    }
+  ],
+  "status": "passed",
+  "theorem": {
+    "all_time_excitation_probability": "||Q exp(-iHt)psi0||^2 <= min(1,4g^2/(m^2 d^2))",
+    "assumptions": "H=mK+G self-adjoint finite matrix; KP=0, K>=d Q, ||G||<=g; initial state normalized in P.",
+    "projected_evolution_error": "||exp(-iHt)psi0-exp(-iPGPt)psi0|| <= min(2,2g(1+|t|g)/(m d))",
+    "proof": "Conserve ||Hpsi(t)||=||Gpsi0||<=g. Then m||Kpsi(t)||<=2g, so ||Qpsi(t)||<=2g/(md). Integrate the projected equation by Duhamel and add its Q component.",
+    "regulator_limit": "g grows as alpha/h^2 and the boundary/gap controls change as v_min tends to zero. This finite theorem is not a uniform continuum adiabatic theorem."
+  },
+  "unsubtracted_constant_shift_phase_residual": 4.61004319269789e-14,
+  "unsubtracted_coupled_evolutions": [
+    {
+      "T": 0.08,
+      "excited_fast_probability": 6.1753128447472605e-06,
+      "full_state_error_vs_unsubtracted_compressed_H": 0.0024850240061918645,
+      "mass": 5.0,
+      "pure_state_trace_distance_vs_unsubtracted_compressed_H": 0.002485021932328731,
+      "volume_expectation": 1.0559049321430858
+    },
+    {
+      "T": 0.08,
+      "excited_fast_probability": 2.4375531157971864e-06,
+      "full_state_error_vs_unsubtracted_compressed_H": 0.0015612724903675817,
+      "mass": 20.0,
+      "pure_state_trace_distance_vs_unsubtracted_compressed_H": 0.0015612707328486997,
+      "volume_expectation": 1.0554665332607285
+    },
+    {
+      "T": 0.08,
+      "excited_fast_probability": 1.532221336475459e-07,
+      "full_state_error_vs_unsubtracted_compressed_H": 0.0003914373164155432,
+      "mass": 80.0,
+      "pure_state_trace_distance_vs_unsubtracted_compressed_H": 0.0003914368555498979,
+      "volume_expectation": 1.053713170476785
+    },
+    {
+      "T": 0.08,
+      "excited_fast_probability": 1.892753986876272e-08,
+      "full_state_error_vs_unsubtracted_compressed_H": 0.0001375785777033013,
+      "mass": 400.0,
+      "pure_state_trace_distance_vs_unsubtracted_compressed_H": 0.0001375779180378236,
+      "volume_expectation": 1.0446017085445112
+    }
+  ],
+  "unsubtracted_model": "The same finite differential approximation, retaining m/(2v) in the full and compressed Hamiltonians. Exact evolution and constant-shift identity are tested; the KP=0 all-time bound is not asserted for this model."
+}

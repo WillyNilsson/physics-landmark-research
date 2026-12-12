@@ -1,0 +1,33 @@
+{
+  "status": "Exact crossed UV and evanescent fixture passed",
+  "nonzero_fixture_CP_quartet": "176/4107",
+  "arbitrary_fermion_mass_symbols": [
+    "u1",
+    "u2",
+    "d1",
+    "d2",
+    "d3"
+  ],
+  "dimension_kept_symbolic": true,
+  "independent_B_coefficients_checked": 160,
+  "sectors": {
+    "SS": {
+      "every_independent_B_coefficient_zero": true,
+      "constant_dot_pole_coefficient_zero": true
+    },
+    "SV": {
+      "every_independent_B_coefficient_zero": true,
+      "constant_dot_pole_coefficient_zero": true
+    },
+    "VS": {
+      "every_independent_B_coefficient_zero": true,
+      "constant_dot_pole_coefficient_zero": true
+    },
+    "VV": {
+      "every_independent_B_coefficient_zero": true,
+      "constant_dot_pole_coefficient_zero": true
+    }
+  },
+  "all_checks_passed": true,
+  "scope": "Exact dense two-up/three-down rational complex isometry with arbitrary positive masses and arbitrary D. This independently tests the general projector/Hermiticity pole argument; it is not itself a proof for every isometry or a complete gauge amplitude."
+}

@@ -1,0 +1,54 @@
+{
+  "status": "Analytic full sunset-kernel derivative agrees with positive Schwinger representation",
+  "runs": [
+    {
+      "dps": 55,
+      "masses_squared": [
+        "1",
+        "4",
+        "2"
+      ],
+      "master_derivative": "0.12272704680915396831303434802806509041118441634392",
+      "positive_parameter_integral": "0.12272704680915396831303434802806509041118441634392",
+      "relative_difference": "1.0384618e-56",
+      "integral_over_analytic_upper": "0.0981816374473231747"
+    },
+    {
+      "dps": 55,
+      "masses_squared": [
+        ".0001",
+        "2",
+        "3"
+      ],
+      "master_derivative": "945.53426096784236015203223296436067257120826816444",
+      "positive_parameter_integral": "945.53426096784236015203223296436067257120826816444",
+      "relative_difference": "4.4167568e-56",
+      "integral_over_analytic_upper": "0.141823047992776715"
+    },
+    {
+      "dps": 80,
+      "masses_squared": [
+        "1",
+        "4",
+        "2"
+      ],
+      "master_derivative": "0.122727046809153968313034348028065090411184416343921003920866472191718640105",
+      "positive_parameter_integral": "0.122727046809153968313034348028065090411184416343921003920866472191718640105",
+      "relative_difference": "0.0",
+      "integral_over_analytic_upper": "0.0981816374473231747"
+    },
+    {
+      "dps": 80,
+      "masses_squared": [
+        ".0001",
+        "2",
+        "3"
+      ],
+      "master_derivative": "945.534260967842360152032232964360672571208268164438148157472210948308331494",
+      "positive_parameter_integral": "945.534260967842360152032232964360672571208268164438148157472210948308331494",
+      "relative_difference": "0.0",
+      "integral_over_analytic_upper": "0.141823047992776715"
+    }
+  ],
+  "role": "Consistency check only; the continuum inequality is proved by positive-domain integration bounds, not these points"
+}

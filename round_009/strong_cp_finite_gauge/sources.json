@@ -1,0 +1,57 @@
+{
+  "retrieved_date": "2026-12-12",
+  "sources": [
+    {
+      "title": "Fermion self-energies and pole masses at two-loop order in a general renormalizable theory with massless gauge bosons",
+      "authors": "Stephen P. Martin",
+      "year": 2005,
+      "url": "https://arxiv.org/abs/hep-ph/0509115",
+      "sections_used": ["Section IV.1, no-vector scalar self-energies", "Abstract, explicit massless-vector limitation"],
+      "scope": "Only arbitrary-mass scalar functions, inherited from the source-audited round008 implementation. Massive-vector identities in this branch are derived directly. No massive-vector extension of Martin's vector functions is assumed."
+    },
+    {
+      "title": "All two-loop scalar self-energies and tadpoles in general renormalisable field theories",
+      "authors": "Mark D. Goodsell; Sebastian Passehr",
+      "year": 2020,
+      "doi": "10.1140/epjc/s10052-020-7657-8",
+      "url": "https://link.springer.com/article/10.1140/epjc/s10052-020-7657-8",
+      "sections_used": ["Section 3.2, equations35-43", "Section2, equations18-20: bare/finite master relations and B_epsilon terms"],
+      "scope": "Canonical vector/Goldstone mass matrices, stationary Hessian null directions, singular-value decomposition, and explicit bare-to-finite U/B subtractions used in the crossed UV audit. Scalar self-energy formulas are not presented as a fermion matching calculation."
+    },
+    {
+      "title": "Generic calculation of two-body partial decay widths at the full one-loop level",
+      "authors": "Mark D. Goodsell; Stefan Liebler; Florian Staub",
+      "year": 2017,
+      "doi": "10.1140/epjc/s10052-017-5259-x",
+      "url": "https://link.springer.com/article/10.1140/epjc/s10052-017-5259-x",
+      "sections_used": ["AppendixD, equationsD.18-D.25"],
+      "scope": "Gauge-covariant Yukawa/Goldstone relation. The sign and normalization in this branch are independently checked against coordinate derivatives of the actual benchmark."
+    },
+    {
+      "title": "The CKM Phase and theta-bar in Nelson-Barr Models",
+      "authors": "Alessandro Valenti; Luca Vecchi",
+      "year": 2021,
+      "url": "https://arxiv.org/html/2105.09122v2",
+      "sections_used": ["Section2.2", "AppendixB.2, equations61-68"],
+      "scope": "Surviving ordinary weak/direct-topological classes and their uncomputed loop functions. No order-one estimate or conjectured kernel bound is substituted for a calculation."
+    }
+  ],
+  "local_inputs": [
+    "../../round_007/strong_cp_gauge_matching/NEUTRAL_GAUGE_EMBEDDING.md",
+    "../../round_007/strong_cp_irreducible/verify_weak_flavor_reduction.py",
+    "../../round_006/strong_cp_spectrum/compute_spectrum.py",
+    "../../round_008/strong_cp_quantum_vacuum/MIXED_NESTED_ZERO.md",
+    "../../round_008/strong_cp_matching/compute_gaugeless_mass_phase.py",
+    "../../round_008/strong_cp_matching/compute_singlet_mass_phase.py"
+  ],
+  "original_derivations": [
+    "Finite mixed-X/eta Goldstone quadratic projector-polynomial identity",
+    "Massive new-vector Jv decomposition and pointwise resolvent zero",
+    "Explicit noncommuting chiral-block reduction for charged scalar and W insertion",
+    "Mixed finite-new multiplet topology/counterterm mass-phase closure under stated hypotheses",
+    "D-dimensional four-component ordinary-electroweak crossed mass numerator and arbitrary-mass kernel reduction",
+    "Projector/Hermiticity proof of crossed CP-odd pole and finite B_epsilon cancellation, with exact nonzero-CP fixture",
+    "Finite Feynman-gauge crossed mass-phase value for the declared benchmark"
+  ],
+  "priority_status": "No historical priority or external acceptance claimed; internal algebraic and numerical verification only"
+}

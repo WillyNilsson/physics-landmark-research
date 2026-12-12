@@ -1,0 +1,363 @@
+{
+  "status": "Finite crossed SM-boson mass-phase contribution in Feynman gauge; direct theta excluded",
+  "physical_crossed_mass_phase": "-2.01511020238841767020041096575236096564235e-26",
+  "direct_full_spinor_vs_reduced_polynomial_errors": {
+    "SS": "4.04814217669039040393630449977033206306041e-90",
+    "SV": "9.81818693059545310619154390997255128595043e-91",
+    "VS": "3.92727477223818124247661756398902051438017e-90",
+    "VV": "1.47272803958931796592873158649588269289256e-90"
+  },
+  "scalar_only_gaugeless_source_normalization": {
+    "raw_parts": {
+      "SS": "6.21659143580855995300752838888135670728322e-27"
+    },
+    "absolute_sums": {
+      "SS": "7.40528106935537679468022867147167350373343e-15"
+    },
+    "kernel_count": 2165
+  },
+  "dimensional_Clifford_polynomials": {
+    "('SS', (0, 0, 0))": {
+      "chirality": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "polynomial_1_p2_q2_pdotq": [
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "('SS', (1, 1, 0))": {
+      "chirality": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "polynomial_1_p2_q2_pdotq": [
+        "0",
+        "-1",
+        "0",
+        "-1"
+      ]
+    },
+    "('SS', (1, 0, 1))": {
+      "chirality": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "polynomial_1_p2_q2_pdotq": [
+        "0",
+        "0",
+        "0",
+        "-1"
+      ]
+    },
+    "('SS', (0, 1, 1))": {
+      "chirality": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "polynomial_1_p2_q2_pdotq": [
+        "0",
+        "0",
+        "-1",
+        "-1"
+      ]
+    },
+    "('SV', (0, 0, 0))": {
+      "chirality": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "polynomial_1_p2_q2_pdotq": [
+        "dim",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "('SV', (1, 1, 0))": {
+      "chirality": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "polynomial_1_p2_q2_pdotq": [
+        "0",
+        "dim - 2",
+        "0",
+        "dim - 2"
+      ]
+    },
+    "('SV', (1, 0, 1))": {
+      "chirality": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "polynomial_1_p2_q2_pdotq": [
+        "0",
+        "0",
+        "0",
+        "dim - 2"
+      ]
+    },
+    "('SV', (0, 1, 1))": {
+      "chirality": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "polynomial_1_p2_q2_pdotq": [
+        "0",
+        "0",
+        "-dim",
+        "-dim"
+      ]
+    },
+    "('VS', (0, 0, 0))": {
+      "chirality": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "polynomial_1_p2_q2_pdotq": [
+        "dim",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "('VS', (1, 1, 0))": {
+      "chirality": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "polynomial_1_p2_q2_pdotq": [
+        "0",
+        "-dim",
+        "0",
+        "-dim"
+      ]
+    },
+    "('VS', (1, 0, 1))": {
+      "chirality": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "polynomial_1_p2_q2_pdotq": [
+        "0",
+        "0",
+        "0",
+        "dim - 2"
+      ]
+    },
+    "('VS', (0, 1, 1))": {
+      "chirality": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "polynomial_1_p2_q2_pdotq": [
+        "0",
+        "0",
+        "dim - 2",
+        "dim - 2"
+      ]
+    },
+    "('VV', (0, 0, 0))": {
+      "chirality": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "polynomial_1_p2_q2_pdotq": [
+        "-dim**2 + 2*dim",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "('VV', (1, 1, 0))": {
+      "chirality": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "polynomial_1_p2_q2_pdotq": [
+        "0",
+        "-dim**2 + 4*dim - 4",
+        "0",
+        "-dim**2 + 4*dim - 4"
+      ]
+    },
+    "('VV', (1, 0, 1))": {
+      "chirality": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "polynomial_1_p2_q2_pdotq": [
+        "0",
+        "0",
+        "0",
+        "dim**2 - 6*dim + 4"
+      ]
+    },
+    "('VV', (0, 1, 1))": {
+      "chirality": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "polynomial_1_p2_q2_pdotq": [
+        "0",
+        "0",
+        "-dim**2 + 4*dim - 4",
+        "-dim**2 + 4*dim - 4"
+      ]
+    }
+  },
+  "UV_and_evanescent_groups_by_power_of_D_minus_4": {
+    "0": {
+      "independent_groups": 125,
+      "maximum_CP_residual": "1.03844553145108459923965849912009055737794e-89"
+    },
+    "1": {
+      "independent_groups": 96,
+      "maximum_CP_residual": "1.03844553145108459923965849912009055737794e-89"
+    },
+    "2": {
+      "independent_groups": 20,
+      "maximum_CP_residual": "2.59611382862771149809914624780022639344484e-90"
+    }
+  },
+  "precision_scan": {
+    "65": {
+      "raw_numerator_sectors": {
+        "raw_parts": {
+          "SS": "-2.15264887093556709840974963506832595144448e-26",
+          "SV": "-2.32447829174709475928478103625480764453934e-28",
+          "VS": "-1.37538668547149428209338669315964985802152e-27",
+          "VV": "-2.32447829174709475928478103625480764453934e-28"
+        },
+        "absolute_sums": {
+          "SS": "7.11558143320564899660140455502782021496753e-15",
+          "SV": "0.00000000000329337655590393507924321780358339211479494",
+          "VS": "0.00000000000976127745314176557851806056723298075925",
+          "VV": "1.5802750441581749073867948061165510613154e-14"
+        },
+        "kernel_count": 2470
+      },
+      "crossed_mass_phase": "-2.01511020238841767020041096575236096564232e-26"
+    },
+    "85": {
+      "raw_numerator_sectors": {
+        "raw_parts": {
+          "SS": "-2.15264887093556709840974963506832595144448e-26",
+          "SV": "-2.32447829174709475928478103625480764453934e-28",
+          "VS": "-1.37538668547149428209338669315964985802129e-27",
+          "VV": "-2.32447829174709475928478103625480764453934e-28"
+        },
+        "absolute_sums": {
+          "SS": "7.11558143320564899660140455502782021496753e-15",
+          "SV": "0.00000000000329337655590393507924321780358339211479494",
+          "VS": "0.00000000000976127745314176557851806056723298075925",
+          "VV": "1.5802750441581749073867948061165510613154e-14"
+        },
+        "kernel_count": 2499
+      },
+      "crossed_mass_phase": "-2.01511020238841767020041096575236096564235e-26"
+    },
+    "110": {
+      "raw_numerator_sectors": {
+        "raw_parts": {
+          "SS": "-2.15264887093556709840974963506832595144448e-26",
+          "SV": "-2.32447829174709475928478103625480764453934e-28",
+          "VS": "-1.37538668547149428209338669315964985802129e-27",
+          "VV": "-2.32447829174709475928478103625480764453934e-28"
+        },
+        "absolute_sums": {
+          "SS": "7.11558143320564899660140455502782021496753e-15",
+          "SV": "0.00000000000329337655590393507924321780358339211479494",
+          "VS": "0.00000000000976127745314176557851806056723298075925",
+          "VV": "1.5802750441581749073867948061165510613154e-14"
+        },
+        "kernel_count": 2465
+      },
+      "crossed_mass_phase": "-2.01511020238841767020041096575236096564235e-26"
+    }
+  },
+  "symmetry_checks": {
+    "conjugate": "2.01511020238841767020041096575236096564235e-26",
+    "rephased": "-2.01511020238841767020041096575236096564235e-26",
+    "real": "0.0",
+    "unitary": "-1.28810902712416647115457987028589669031648e-91",
+    "degenerate_up": "7.37190664010964556956120623401960251015367e-91"
+  },
+  "subtraction_scale_GeV": {
+    "1000": "-2.01511020238841767020041096575236096564235e-26",
+    "100000": "-2.01511020238841767020041096575236096564235e-26",
+    "1000000": "-2.01511020238841767020041096575236096564235e-26"
+  },
+  "cubic_connector_flavor_audit": {
+    "maximum_CP_conjugation_difference_by_cubic": {
+      "G0,G0,h": "0.0",
+      "G0,G1,W1": "1.39255453782104039354788828250066624609156e-91",
+      "G0,G2,W2": "1.39255453782104039354788828250066624609156e-91",
+      "G0,Z,h": "0.0",
+      "G1,G1,h": "2.2860733343240634090693545111854740607723e-90",
+      "G1,G2,Z": "1.3761729277914495451466094181720356987606e-91",
+      "G1,G2,photon": "3.4411260317611485524244726810977316749458e-92",
+      "G1,W1,Z": "1.1782002109905846889136320214679778540054e-89",
+      "G1,W1,photon": "7.85560836906346792221756295795772822377948e-90",
+      "G1,W2,h": "1.39255453782104039354788828250066624609156e-91",
+      "G2,G2,h": "7.91066980425253429054085431813892735505153e-90",
+      "G2,W1,h": "1.39255453782104039354788828250066624609156e-91",
+      "G2,W2,Z": "7.85657086519395682733245599274532741820091e-90",
+      "G2,W2,photon": "3.93325290336047199494648404726844963631067e-90",
+      "W1,W1,h": "1.17824459267222080547587743771331826042842e-89",
+      "W1,W2,Z": "2.57968084930294767170340748499781404388872e-88",
+      "W1,W2,photon": "5.15930465206088483945318543896015750038802e-88",
+      "W2,W2,h": "1.17824459267222080547587743771331826042842e-89",
+      "Z,Z,h": "0.0",
+      "h,h,h": "0.0"
+    },
+    "component_checks": 15714,
+    "cubic_species_derived_from_generators_and_potential": true,
+    "scope": "Coupling-only CP-difference audit before Lorentz kernels; zero suffices for no CP effect. A nonzero value is not an amplitude."
+  },
+  "vector_propagator_relative_sign_by_sector": {
+    "SS": 1,
+    "SV": -1,
+    "VS": -1,
+    "VV": 1
+  },
+  "scope": "Zero external momentum, xi_W=xi_Z=xi_photon=1, tree EW masses and literal benchmark fermion inputs. This value is the crossed one-open-fermion-line topology contribution after the explicitly checked CP-odd pole cancellations. It is not a direct topological matching coefficient or a total physical theta. Other mass-phase topology closure is discussed separately and is not inferred from this number.",
+  "exact_vs_numerical": "The D-dimensional Clifford trace is exact. General UV reality is proved by projector/Hermiticity algebra in the note, supplemented by an exact nonzero-CP isometry fixture and actual-benchmark high-precision group checks. Integral evaluation and precision/symmetry tests are numerical.",
+  "all_checks_passed": true
+}

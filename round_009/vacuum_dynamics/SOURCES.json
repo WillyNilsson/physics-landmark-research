@@ -1,0 +1,86 @@
+{
+  "access_date": "2026-12-12",
+  "novelty": "Historical novelty is not certified. Established framework results are credited; specialized mode, state-tail, form-domain and finite-regulator calculations are derived in the accompanying notes.",
+  "sources": [
+    {
+      "authors": "Ali Kaya; Emine Seyma Kutluk",
+      "full_text_read_url": "https://arxiv.org/pdf/1509.00489",
+      "id": "kaya_kutluk_2015",
+      "role": "Established determinant and canonical-field framework. Our finite two-derivative topology coefficient is derived explicitly and is not identified with their complete in-in effective action.",
+      "root_open_required_before_web_citation": true,
+      "sections_read": "Introduction; equations (4)-(16), canonical rescaling, measure cancellation, in-in boundary data and time-dependent mode equation.",
+      "title": "Adiabatic regularization of functional determinants in cosmology and radiative corrections during inflation",
+      "url": "https://arxiv.org/abs/1509.00489"
+    },
+    {
+      "authors": "Luca D'Alessio; Anatoli Polkovnikov",
+      "full_text_read_url": "https://arxiv.org/pdf/1309.6354",
+      "id": "dalessio_polkovnikov_2014",
+      "role": "Established gap-weighted adiabatic response. Our C coefficient is half the induced mass in their Lagrangian convention.",
+      "root_open_required_before_web_citation": true,
+      "sections_read": "Section 3.2 and section 4, equations (20), (26), (27): Lagrangian mass correction and zero-temperature virtual-excitation expression.",
+      "title": "Emergent Newtonian dynamics and the geometric origin of mass",
+      "url": "https://arxiv.org/abs/1309.6354"
+    },
+    {
+      "authors": "Joseph Samuel",
+      "full_text_read_url": "https://arxiv.org/pdf/2208.03001",
+      "id": "samuel_2022",
+      "role": "Established Berry and geometric scalar terms. The reversed gravitational kinetic sign and scalar-oscillator metric are derived directly here. No full-field geometric-potential renormalization is taken from this source.",
+      "root_open_required_before_web_citation": true,
+      "sections_read": "Sections 2, 3 and 6; moving basis and projected Hamiltonian, equations (9)-(10), (32)-(37).",
+      "title": "Born-Oppenheimer and the Geometry of Ray Space: an application to cold atoms",
+      "url": "https://arxiv.org/abs/2208.03001"
+    },
+    {
+      "authors": "M. Bawin; S. A. Coon",
+      "full_text_read_url": "https://arxiv.org/pdf/quant-ph/0302199",
+      "id": "bawin_coon_2003",
+      "role": "Established self-adjoint extension phase and boundary scale for the attractive supercritical inverse-square problem. Applied only to our exactly massless Fourier sector.",
+      "root_open_required_before_web_citation": true,
+      "sections_read": "Abstract and inverse-square boundary and bound-state discussion, equations (13)-(18).",
+      "title": "The singular inverse square potential, limit cycles and self-adjoint extensions",
+      "url": "https://arxiv.org/abs/quant-ph/0302199"
+    },
+    {
+      "authors": "Bartosz Fornal; Mark B. Wise",
+      "full_text_read_url": "https://arxiv.org/pdf/1106.0890",
+      "id": "fornal_wise_2011",
+      "role": "Established static torus Casimir baseline. Not cited as deriving the new finite kinetic coefficient.",
+      "root_open_required_before_web_citation": true,
+      "sections_read": "Abstract refreshed this round. Equations (11)-(14) and appendix were read in round008; see round_008/vacuum_quantum/SOURCES.json.",
+      "title": "Standard model with compactified spatial dimensions",
+      "url": "https://arxiv.org/abs/1106.0890"
+    },
+    {
+      "authors": "Alan Daughton; Jorma Louko; Rafael D. Sorkin",
+      "full_text_read_url": "https://arxiv.org/html/gr-qc/9305016v1",
+      "id": "daughton_louko_sorkin_1993",
+      "role": "Prior volume-time unitary minisuperspace framework, with different spatial-curvature assumptions. No novelty or automatic domain transfer claimed.",
+      "root_open_required_before_web_citation": true,
+      "sections_read": "Abstract refreshed this round. Action, Hamiltonian, scalar product, equations (3)-(7) and self-adjoint extension discussion were read in round008.",
+      "title": "Initial conditions and unitarity in unimodular quantum cosmology",
+      "url": "https://arxiv.org/abs/gr-qc/9305016"
+    },
+    {
+      "authors": "Wilfried Buchmuller; Norbert Dragon",
+      "full_text_read_url": "https://arxiv.org/pdf/2203.15714",
+      "id": "buchmuller_dragon_2022",
+      "role": "Established distinction of gravitational prescriptions and state dependence of small curvature. No full four-dimensional prescription is constructed here.",
+      "root_open_required_before_web_citation": true,
+      "sections_read": "Abstract refreshed this round. Sections 4-5, prescribed volume-form versus three-form boundary-state distinction, were read in round008.",
+      "title": "The cosmological constant as a boundary term",
+      "url": "https://arxiv.org/abs/2203.15714"
+    },
+    {
+      "authors": "Chandler Davis; W. M. Kahan",
+      "doi": "10.1137/0707001",
+      "id": "davis_kahan_1970",
+      "role": "Established spectral-gap and invariant-subspace angle framework. RAW_BAND_THEOREM.md proves the required finite ordered-block special case directly, including the equal-rank projection identity.",
+      "root_open_required_before_web_citation": true,
+      "sections_read": "Primary publisher abstract and bibliographic record only. Full text access not claimed.",
+      "title": "The Rotation of Eigenvectors by a Perturbation. III",
+      "url": "https://epubs.siam.org/doi/abs/10.1137/0707001"
+    }
+  ]
+}

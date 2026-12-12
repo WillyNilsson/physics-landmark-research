@@ -14,6 +14,15 @@ distinct from external expert review.
 
 ## Read the work
 
+- [Round 009 report](round_009/REPORT.md): an exact finite-new-vector and
+  unequal-Goldstone mixed mass-phase cancellation; a uniform local vacuum
+  with all scalar-potential quality terms inside the one-loop determinant;
+  a certified fixed-reference linear scalar-quality direct-matching bound;
+  a finite ordinary-electroweak crossed mass-phase calculation;
+  dynamical matter, state-tail and domain results; and an all-time bound
+  for the unsubtracted finite geometry–matter model.
+- [Round 009 claim registry](round_009/claim_registry.json) and
+  [internal cross-review](round_009/REVIEW.md).
 - [Round 008 report](round_008/REPORT.md): a rationally certified stable vacuum
   for the complete renormalizable one-loop potential plus all classical
   potential-quality operators in the stated box; an explicit finite gaugeless
@@ -78,9 +87,9 @@ distinct from external expert review.
 
 | Landmark | Checked results | What remains unresolved |
 | --- | --- | --- |
-| Cosmological constant, PC-109 | Explicit self-adjoint volume-time minisuperspace; constant-shift identity and sharp curvature/volume-state inequality; finite Casimir-threshold response; general state-tail-dependent decoupling theorem; prior conditional results and corrections | Physical state and boundary selection; observed curvature; full time-dependent matter response and matter-geometry entanglement; inhomogeneous gravity and ultraviolet completion |
+| Cosmological constant, PC-109 | Explicit volume-time model; finite static and time-derivative thresholds; exact oscillator dynamics; graph/form-domain tests and repaired initial packets; all-time unsubtracted finite-model excitation bound | Physical state and boundary selection; observed curvature; renormalized continuum coupled dynamics and energy-form control; inhomogeneous gravity and ultraviolet completion |
 | Quantum measurement, PC-308 | Prior finite apparatus results; established Bell law applied to arbitrary finite interacting Hamiltonians and a programmed X/Z apparatus; explicit noninvasive-feedback signalling counterexample | An original empirically discriminating or regulator-independent physical completion; the broad finite law is adopted prior art |
-| Strong CP, PC-2 | Rational finite-radius stable vacuum for the renormalizable one-loop plus classical-quality potential; explicit gaugeless four-Higgs two-loop mass phase and exact mixed-scalar nested zero; positive-integral radiative-potential certificate; prior gauge embedding, scoped zeros and kinetic mixing | Complete scalar/gauge and direct topological matching; quality insertions inside loops; higher-loop vacuum; allowed renormalized boundary conditions under running; pole spectrum, phenomenology and cosmology |
+| Strong CP, PC-2 | Rational local vacuum including scalar quality inside the one-loop determinant; finite-new-gauge two-loop mass-phase zero; fixed-reference linear scalar-quality direct bound; audited first-order zero; prior scalar matching and gauge embedding | Complete higher-order weak and direct topological matching; quality-deformed vacuum/vertex amplitudes and fermionic quality loops; higher-loop vacuum; running, common-scale fit, phenomenology and cosmology |
 
 The original positive vacuum-energy minimum is a result for an **assumed
 potential**. The motivating exactly projectable action does not have the
@@ -154,6 +163,19 @@ explicit self-adjoint minisuperspace prescription and shows how a finite
 particle threshold survives constant-shift cancellation. Its mean heavy-mass
 suppression is controlled by the state's small-volume probability tail.
 
+Round 009 extends the vacuum certificate to all scalar-potential quality
+insertions inside the one-loop scalar determinant. Its tree-quality envelope
+remains below 1.125219e-11. A separate direct-matching inequality bounds the
+linear explicit scalar-quality insertion at the fixed aligned reference by
+4.35e-11; it excludes vacuum and fermion-vertex deformation. The finite-new-gauge
+mixed two-loop mass-phase zero retains actual unequal Goldstones and massive
+vectors. The first-order direct zero is explicitly an audit of round005, and
+an exact nonzero interleaved flavor word rules out a stronger universal-kernel
+shortcut. In gravity, actual matter dynamics and a state-domain repair are
+supplemented by an all-time excitation theorem for the unsubtracted finite
+model. Its regulator-dependent gap does not supply a continuum state-selection
+principle. Neither landmark is fully solved.
+
 ## Reproduce
 
     python -m pip install -r requirements.txt
@@ -165,12 +187,13 @@ suppression is controlled by the state's small-volume probability tail.
     python round_006/run_all.py
     python round_007/run_all.py
     python round_008/run_all.py
+    python round_009/run_all.py
 
 The runner downloads nothing. The original published glass figure data are
 included with pinned provenance and individual hashes. Source papers are linked,
 not redistributed. The first seven rounds contain fifty-three calculation programs. Round 008 adds
-ten programs, for sixty-three in total. The latest local results are in the
-[round-008 verification summary](round_008/verification_summary.json).
+ten programs, for sixty-three in total. Round 009 adds fourteen programs, for seventy-seven in total. All fourteen new programs passed locally; their actual records are in the
+[round-009 verification summary](round_009/verification_summary.json).
 [GitHub Actions](https://github.com/WillyNilsson/physics-landmark-research/actions)
 records fresh combined runs and preserves their actual outputs. The
 [baseline CI record](round_002/BASELINE_CI.json) also contains the independently

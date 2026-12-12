@@ -1,0 +1,460 @@
+{
+  "check_count": 73,
+  "checks": [
+    {
+      "name": "even_parity_band_geometry_condition",
+      "passed": true
+    },
+    {
+      "name": "exact_delta_5_over_36",
+      "passed": true
+    },
+    {
+      "name": "exact_G_bound_112239_over_3136",
+      "passed": true
+    },
+    {
+      "name": "exact_cross_coupling_squared_1681_over_6272",
+      "passed": true
+    },
+    {
+      "name": "rational_square_root_upper",
+      "passed": true
+    },
+    {
+      "name": "antisymmetric_dilation_generator",
+      "passed": true
+    },
+    {
+      "name": "ground_dilation_norm",
+      "passed": true
+    },
+    {
+      "name": "unitary_matrix_links",
+      "passed": true
+    },
+    {
+      "name": "negative_geometric_remainder",
+      "passed": true
+    },
+    {
+      "name": "norm_G_under_exact_bound",
+      "passed": true
+    },
+    {
+      "name": "cross_coupling_under_exact_bound",
+      "passed": true
+    },
+    {
+      "name": "ground_link_integral_bound",
+      "passed": true
+    },
+    {
+      "name": "strict_raw_band_gap_280",
+      "passed": true
+    },
+    {
+      "name": "gap_matches_band_endpoints_280",
+      "passed": true
+    },
+    {
+      "name": "ground_compression_upper_280",
+      "passed": true
+    },
+    {
+      "name": "excited_compression_lower_280",
+      "passed": true
+    },
+    {
+      "name": "minmax_low_spectrum_280",
+      "passed": true
+    },
+    {
+      "name": "minmax_high_spectrum_280",
+      "passed": true
+    },
+    {
+      "name": "low_spectral_projection_rank_280",
+      "passed": true
+    },
+    {
+      "name": "equal_rank_principal_angle_identity_280",
+      "passed": true
+    },
+    {
+      "name": "exact_low_subspace_Sylvester_equation_280",
+      "passed": true
+    },
+    {
+      "name": "Sylvester_actual_gap_bound_280",
+      "passed": true
+    },
+    {
+      "name": "Sylvester_exact_rational_gap_bound_280",
+      "passed": true
+    },
+    {
+      "name": "operator_transition_bound_280_2/25",
+      "passed": true
+    },
+    {
+      "name": "raw_projected_state_bound_280_2/25",
+      "passed": true
+    },
+    {
+      "name": "raw_evolution_normalized_280_2/25",
+      "passed": true
+    },
+    {
+      "name": "operator_transition_bound_280_7/10",
+      "passed": true
+    },
+    {
+      "name": "raw_projected_state_bound_280_7/10",
+      "passed": true
+    },
+    {
+      "name": "raw_evolution_normalized_280_7/10",
+      "passed": true
+    },
+    {
+      "name": "operator_transition_bound_280_2",
+      "passed": true
+    },
+    {
+      "name": "raw_projected_state_bound_280_2",
+      "passed": true
+    },
+    {
+      "name": "raw_evolution_normalized_280_2",
+      "passed": true
+    },
+    {
+      "name": "strict_raw_band_gap_400",
+      "passed": true
+    },
+    {
+      "name": "gap_matches_band_endpoints_400",
+      "passed": true
+    },
+    {
+      "name": "ground_compression_upper_400",
+      "passed": true
+    },
+    {
+      "name": "excited_compression_lower_400",
+      "passed": true
+    },
+    {
+      "name": "minmax_low_spectrum_400",
+      "passed": true
+    },
+    {
+      "name": "minmax_high_spectrum_400",
+      "passed": true
+    },
+    {
+      "name": "low_spectral_projection_rank_400",
+      "passed": true
+    },
+    {
+      "name": "equal_rank_principal_angle_identity_400",
+      "passed": true
+    },
+    {
+      "name": "exact_low_subspace_Sylvester_equation_400",
+      "passed": true
+    },
+    {
+      "name": "Sylvester_actual_gap_bound_400",
+      "passed": true
+    },
+    {
+      "name": "Sylvester_exact_rational_gap_bound_400",
+      "passed": true
+    },
+    {
+      "name": "operator_transition_bound_400_2/25",
+      "passed": true
+    },
+    {
+      "name": "raw_projected_state_bound_400_2/25",
+      "passed": true
+    },
+    {
+      "name": "raw_evolution_normalized_400_2/25",
+      "passed": true
+    },
+    {
+      "name": "independent_raw_evolution_matches_prior_verifier",
+      "passed": true
+    },
+    {
+      "name": "operator_transition_bound_400_7/10",
+      "passed": true
+    },
+    {
+      "name": "raw_projected_state_bound_400_7/10",
+      "passed": true
+    },
+    {
+      "name": "raw_evolution_normalized_400_7/10",
+      "passed": true
+    },
+    {
+      "name": "operator_transition_bound_400_2",
+      "passed": true
+    },
+    {
+      "name": "raw_projected_state_bound_400_2",
+      "passed": true
+    },
+    {
+      "name": "raw_evolution_normalized_400_2",
+      "passed": true
+    },
+    {
+      "name": "strict_raw_band_gap_800",
+      "passed": true
+    },
+    {
+      "name": "gap_matches_band_endpoints_800",
+      "passed": true
+    },
+    {
+      "name": "ground_compression_upper_800",
+      "passed": true
+    },
+    {
+      "name": "excited_compression_lower_800",
+      "passed": true
+    },
+    {
+      "name": "minmax_low_spectrum_800",
+      "passed": true
+    },
+    {
+      "name": "minmax_high_spectrum_800",
+      "passed": true
+    },
+    {
+      "name": "low_spectral_projection_rank_800",
+      "passed": true
+    },
+    {
+      "name": "equal_rank_principal_angle_identity_800",
+      "passed": true
+    },
+    {
+      "name": "exact_low_subspace_Sylvester_equation_800",
+      "passed": true
+    },
+    {
+      "name": "Sylvester_actual_gap_bound_800",
+      "passed": true
+    },
+    {
+      "name": "Sylvester_exact_rational_gap_bound_800",
+      "passed": true
+    },
+    {
+      "name": "operator_transition_bound_800_2/25",
+      "passed": true
+    },
+    {
+      "name": "raw_projected_state_bound_800_2/25",
+      "passed": true
+    },
+    {
+      "name": "raw_evolution_normalized_800_2/25",
+      "passed": true
+    },
+    {
+      "name": "operator_transition_bound_800_7/10",
+      "passed": true
+    },
+    {
+      "name": "raw_projected_state_bound_800_7/10",
+      "passed": true
+    },
+    {
+      "name": "raw_evolution_normalized_800_7/10",
+      "passed": true
+    },
+    {
+      "name": "operator_transition_bound_800_2",
+      "passed": true
+    },
+    {
+      "name": "raw_projected_state_bound_800_2",
+      "passed": true
+    },
+    {
+      "name": "raw_evolution_normalized_800_2",
+      "passed": true
+    }
+  ],
+  "not_claimed": [
+    "Complete scalar-field ultraviolet renormalization",
+    "Uniform continuum adiabatic theorem",
+    "Physical initial-state or boundary-scale selection",
+    "PC109 solved"
+  ],
+  "numerics": "Exact rational formulas certify the analytic bounds for the ideal matrices defined by unitary links. Floating-point diagonalizations, exponentials and spectral-projector comparisons are numerical regressions, not directed-rounding certificates.",
+  "raw_band_results": [
+    {
+      "Sylvester_residual": 6.2472833482353636e-12,
+      "all_time_probability_upper": 0.11167323234437175,
+      "all_time_probability_upper_exact": "854001792/7647327601",
+      "excited_band_lower_exact": "9965849/28224",
+      "gap_lower": 3.098391439909297,
+      "gap_lower_exact": "87449/28224",
+      "ground_band_upper_exact": "350",
+      "low_subspace_rank": 40,
+      "mass": 280,
+      "observed_compression_gap": 64.24063430154177,
+      "principal_angle_sine": 0.000368816737857082,
+      "projection_distance": 0.00036881673785768186,
+      "times": [
+        {
+          "T": 0.08,
+          "T_exact": "2/25",
+          "operator_transition_probability": 3.8470802614364207e-07,
+          "packet_excited_probability": 2.3135507340145543e-08,
+          "packet_state_error_vs_raw_compression": 0.0001521046600327466,
+          "state_error_upper": 0.3480157469260743,
+          "state_error_upper_exact": "185752130450062684825616481/533746337890625000000000000"
+        },
+        {
+          "T": 0.7,
+          "T_exact": "7/10",
+          "operator_transition_probability": 3.582532137693458e-07,
+          "packet_excited_probability": 5.897590116934969e-08,
+          "packet_state_error_vs_raw_compression": 0.0002444892630544363,
+          "state_error_upper": 0.4552780369469544,
+          "state_error_upper_exact": "194402387953975668779315367/426997070312500000000000000"
+        },
+        {
+          "T": 2.0,
+          "T_exact": "2",
+          "operator_transition_probability": 4.0183214002355045e-07,
+          "packet_excited_probability": 7.056263423911605e-08,
+          "packet_state_error_vs_raw_compression": 0.00027796736960728125,
+          "state_error_upper": 0.6801828386036386,
+          "state_error_upper_exact": "14521803968029684825616481/21349853515625000000000000"
+        }
+      ]
+    },
+    {
+      "Sylvester_residual": 9.08873017952795e-12,
+      "all_time_probability_upper": 0.0027442613191266544,
+      "all_time_probability_upper_exact": "854001792/311195506801",
+      "excited_band_lower_exact": "14669849/28224",
+      "gap_lower": 19.765058106575964,
+      "gap_lower_exact": "557849/28224",
+      "ground_band_upper_exact": "500",
+      "low_subspace_rank": 40,
+      "mass": 400,
+      "observed_compression_gap": 98.13943593258836,
+      "principal_angle_sine": 0.00025817091299737584,
+      "projection_distance": 0.00025817091299760244,
+      "times": [
+        {
+          "T": 0.08,
+          "T_exact": "2/25",
+          "operator_transition_probability": 1.75462273223819e-07,
+          "packet_excited_probability": 1.892751614277031e-08,
+          "packet_state_error_vs_raw_compression": 0.0001375785777031075,
+          "state_error_upper": 0.054555317035502926,
+          "state_error_upper_exact": "185752130450062684825616481/3404840087890625000000000000"
+        },
+        {
+          "T": 0.7,
+          "T_exact": "7/10",
+          "operator_transition_probability": 1.9316224689214728e-07,
+          "packet_excited_probability": 4.069766486050994e-08,
+          "packet_state_error_vs_raw_compression": 0.00020273473620742915,
+          "state_error_upper": 0.07136986720953917,
+          "state_error_upper_exact": "194402387953975668779315367/2723872070312500000000000000"
+        },
+        {
+          "T": 2.0,
+          "T_exact": "2",
+          "operator_transition_probability": 2.0461333024082384e-07,
+          "packet_excited_probability": 3.5676819106329264e-08,
+          "packet_state_error_vs_raw_compression": 0.000196893024898461,
+          "state_error_upper": 0.10662618209058292,
+          "state_error_upper_exact": "14521803968029684825616481/136193603515625000000000000"
+        }
+      ]
+    },
+    {
+      "Sylvester_residual": 2.380922150598624e-11,
+      "all_time_probability_upper": 0.00018897047542077903,
+      "all_time_probability_upper_exact": "854001792/4519233970801",
+      "excited_band_lower_exact": "30349849/28224",
+      "gap_lower": 75.32061366213152,
+      "gap_lower_exact": "2125849/28224",
+      "ground_band_upper_exact": "1000",
+      "low_subspace_rank": 40,
+      "mass": 800,
+      "observed_compression_gap": 207.08175694713316,
+      "principal_angle_sine": 0.0001290851120089523,
+      "projection_distance": 0.0001290851120094845,
+      "times": [
+        {
+          "T": 0.08,
+          "T_exact": "2/25",
+          "operator_transition_probability": 4.635057375454527e-08,
+          "packet_excited_probability": 1.2643713327661378e-08,
+          "packet_state_error_vs_raw_compression": 0.00011244650365686035,
+          "state_error_upper": 0.014315988131301081,
+          "state_error_upper_exact": "185752130450062684825616481/12975152587890625000000000000"
+        },
+        {
+          "T": 0.7,
+          "T_exact": "7/10",
+          "operator_transition_probability": 4.954009003936614e-08,
+          "packet_excited_probability": 7.89584353737424e-09,
+          "packet_state_error_vs_raw_compression": 8.935336819033966e-05,
+          "state_error_upper": 0.018728333504860514,
+          "state_error_upper_exact": "194402387953975668779315367/10380122070312500000000000000"
+        },
+        {
+          "T": 2.0,
+          "T_exact": "2",
+          "operator_transition_probability": 4.5668908479766926e-08,
+          "packet_excited_probability": 9.736544914891443e-09,
+          "packet_state_error_vs_raw_compression": 0.00010225488566749843,
+          "state_error_upper": 0.02798002541716255,
+          "state_error_upper_exact": "14521803968029684825616481/519006103515625000000000000"
+        }
+      ]
+    }
+  ],
+  "regulator": {
+    "G_norm_upper_exact": "112239/3136",
+    "alpha_exact": "1/100",
+    "cross_coupling_observed_norm": 0.369917506778267,
+    "cross_coupling_squared_upper_exact": "1681/6272",
+    "cross_coupling_upper_rational": "129425794771/250000000000",
+    "delta_exact": "5/36",
+    "even_fast_levels": 10,
+    "geometry_points": 40,
+    "geometry_spacing_exact": "7/205",
+    "mass_threshold_for_positive_certified_gap_exact": "1010151/3920",
+    "raw_matter_H": "m(N+1/2)/v; no ground-energy subtraction",
+    "volume_max_exact": "9/5",
+    "volume_min_exact": "2/5"
+  },
+  "scope": "Actual unsubtracted finite even-parity homogeneous-scalar/volume model. The geometric band condition v_max<5v_min and sufficiently large m are essential for this sufficient bound. The gap estimate fails as h->0 at fixed mass; no continuum or boundary-state-selection theorem is inferred.",
+  "status": "passed",
+  "theorem": {
+    "all_time_transition_probability": "||Q exp(-itH)P||^2 <= min(1,4k^2/(c-a)^2)",
+    "assumptions": "Finite Hermitian block H=[A B*;B C], spectra A<=a<c<=C, ||B||<=k, initial normalized vector in P.",
+    "raw_coupling_bound": "k^2 <= alpha^2/(2 h^2 v_min^2).",
+    "raw_mode_gap": "d=m(5/(2 v_max)-1/(2 v_min))-g > 0.",
+    "spectral_projection": "Minmax gives rank(P) eigenvalues <=a and the rest >=c. Sylvester integral implies ||Q Pi_low||<=k/(c-a). Equal ranks imply ||P-Pi_low||=||Q Pi_low||.",
+    "state_error": "||exp(-itH)psi0-exp(-itA)psi0|| <= min(2,2k(1+|t|k)/(c-a))"
+  }
+}

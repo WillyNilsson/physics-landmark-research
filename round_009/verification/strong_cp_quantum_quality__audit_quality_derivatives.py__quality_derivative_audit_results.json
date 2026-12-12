@@ -1,0 +1,16 @@
+{
+  "status": "Every finite operator and derivative envelope agrees with independent physical-field symbolic differentiation",
+  "potential_operators": 78,
+  "full_Hessian_polynomials_checked": 11232,
+  "nonzero_full_Hessian_polynomials": 1346,
+  "third_derivative_polynomials_checked": 9422,
+  "fourth_derivative_polynomials_checked": 65954,
+  "tail_closed_form_identities": [
+    2,
+    3,
+    4
+  ],
+  "delta_scaling_nonnegative_for_every_finite_Hessian_entry": true,
+  "all_aggregate_envelopes_agree_exactly": true,
+  "verifier_sha256": "bb06e494dc5ddcf60e92636e089935be587115884e4f98f3e2ce49c1f949c839"
+}

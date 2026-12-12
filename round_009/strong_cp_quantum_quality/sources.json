@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Two-loop effective potential for generalized gauge fixing",
+    "authors": "Stephen P. Martin and Hiren H. Patel",
+    "identifier": "arXiv:1808.07615v1",
+    "url": "https://arxiv.org/html/1808.07615v1",
+    "accessed": "2026-12-12",
+    "use": "Background-field R_xi Gaussian determinant, scalar subtraction function and gauge-sector multiplicities; not an external proof of the present EFT certificate."
+  },
+  {
+    "title": "A matrix convexity approach to some celebrated quantum inequalities",
+    "authors": "Edward G. Effros",
+    "identifier": "doi:10.1073/pnas.0807965106",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2633548/",
+    "accessed": "2026-12-12",
+    "use": "Primary-source context for operator convexity of x log x. The particular relative trace inequality and its application are proved in the repository."
+  }
+]

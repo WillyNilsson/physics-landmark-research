@@ -1,0 +1,78 @@
+{
+  "status": "passed",
+  "polynomial_words_checked": 56,
+  "all_words_through_H_degree_four_zero": true,
+  "nonzero_H_degree_five_words": [
+    {
+      "p": 1,
+      "q": 0,
+      "r": 4,
+      "trace": "B**2*r*t*w**2*(x - y)"
+    },
+    {
+      "p": 1,
+      "q": 1,
+      "r": 3,
+      "trace": "A*B*r*t*w**2*(x - y)"
+    },
+    {
+      "p": 1,
+      "q": 2,
+      "r": 2,
+      "trace": "B**2*r*t*w**2*(x - y)"
+    },
+    {
+      "p": 2,
+      "q": 0,
+      "r": 3,
+      "trace": "r*t*w**2*(A - B)*(A + B)*(x - y)"
+    },
+    {
+      "p": 2,
+      "q": 2,
+      "r": 1,
+      "trace": "-B**2*r*t*w**2*(x - y)"
+    },
+    {
+      "p": 3,
+      "q": 0,
+      "r": 2,
+      "trace": "-r*t*w**2*(A - B)*(A + B)*(x - y)"
+    },
+    {
+      "p": 3,
+      "q": 1,
+      "r": 1,
+      "trace": "-A*B*r*t*w**2*(x - y)"
+    },
+    {
+      "p": 4,
+      "q": 0,
+      "r": 1,
+      "trace": "-B**2*r*t*w**2*(x - y)"
+    }
+  ],
+  "physical_trace_formula": "B**2*F**2*f**2*m1*m2*u**2*(m1 - m2)*(m1 + m2)",
+  "exact_integer_counterexample": {
+    "parameters": {
+      "m1": 2,
+      "m2": 3,
+      "d": 5,
+      "u": 7,
+      "f": 11,
+      "F": 13,
+      "A": 17,
+      "B": 19
+    },
+    "det_M": "5070",
+    "literal_trace": "-10851670830",
+    "factorized_trace": "-10851670830"
+  },
+  "scope": "Obstruction to an arbitrary-interleaved-kernel trace zero for the aligned texture; the special inverse-mass/resolvent traces remain zero.",
+  "not_claimed": [
+    "A complete direct-theta graph has this kernel",
+    "The complete next-order angle is nonzero",
+    "H polynomial degree is a Feynman-loop count",
+    "A bound on nonanalytic full matching functions"
+  ]
+}

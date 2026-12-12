@@ -1,0 +1,52 @@
+{
+  "status": "Certified first-order explicit scalar-potential insertion in the full direct-theta kernel at the fixed aligned reference background",
+  "uniform_delta_interval": [
+    0.1,
+    1.0
+  ],
+  "relative_CP_odd_effective_scalar_bound": 1.0281776063872517e-11,
+  "Yukawa_mass_ratio_sum_upper": 332.50103190787326,
+  "first_order_direct_theta_bound": 4.334229014213664e-11,
+  "certified_decimal_upper": "4.35e-11",
+  "exact_rational_certificate": {
+    "relative_bound": "1028177606387251715737083/100000000000000000000000000000000000",
+    "Yukawa_sum": "33250103190787328255169181919526490183/100000000000000000000000000000000000",
+    "theta_upper": "4334229014213664338513157/100000000000000000000000000000000000",
+    "comparison_upper": "87/2000000000000",
+    "all_acceptance_comparisons_exact": true
+  },
+  "matrix_congruence": {
+    "congruence_identity_error": 2.5193933399223023e-29,
+    "transformed_Frobenius_upper": 1.0281776063872517e-11
+  },
+  "fermion_spectral_enclosures": {
+    "left": {
+      "residual": 4.794845694544699e-32,
+      "gap": 1.9471676569357352e-13,
+      "orthogonality_error": 1.81443819e-72,
+      "eigenvector_Frobenius_error": 2.2025018495832584e-18
+    },
+    "right": {
+      "residual": 1.1000000881980254e-64,
+      "gap": 1.9471676569357352e-13,
+      "orthogonality_error": 1.25678028e-72,
+      "eigenvector_Frobenius_error": 5.0528262704144304e-51
+    },
+    "down_dimension": 5,
+    "exotic_contribution": 2,
+    "vertex_count": 7
+  },
+  "identities": {
+    "X_eta_inverse_mass_trace_identity": true,
+    "H_eta_Schur_trace_identity": true,
+    "full_kernel_Schwinger_numerator_identity": true,
+    "direct_kernel_derivative_bound": "abs(s*dK/ds)<=2*(1/x+1/y)"
+  },
+  "kernel": "Banno et al.2311.07817v2 Eq3.28: K=I_(2;2)+barI_(3;1)+barI_(1;3)",
+  "scope": "First order in the scalar-potential quality Hessian with aligned reference scalar matrix, fermion masses and Yukawa vertices held fixed. Includes all scalar-potential quality degrees and independent coefficient signs. Does not include quality-induced vacuum or vertex/mass deformation, higher orders in the insertion, fermionic quality operators, or total theta.",
+  "sources_sha256": {
+    "round_009/strong_cp_quantum_quality/optional_quality_theta/verify_reference_scalar_theta.py": "f52eb363c24c5f630a7dee995327b802926f642652175e7250cb94647ade06e6",
+    "round_009/strong_cp_quantum_quality/verify_quality_in_loop.py": "bb06e494dc5ddcf60e92636e089935be587115884e4f98f3e2ce49c1f949c839",
+    "round_008/strong_cp_quantum_vacuum/verify_quantum_basin.py": "aa74fdb34b36464a14e30dad7f5b47854f3723d4c1157a4d9a7745f4ac91560c"
+  }
+}

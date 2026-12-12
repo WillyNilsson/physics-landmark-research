@@ -1,0 +1,383 @@
+{
+  "round": "009",
+  "date": "2026-12-12",
+  "full_landmark_solution": false,
+  "external_acceptance": false,
+  "lean_certificate": false,
+  "novelty_certified": false,
+  "continued_problems": [
+    "PC-000002",
+    "PC-000109"
+  ],
+  "attribution": {
+    "direction": "Willy Nilsson",
+    "derivations_code_internal_review": "ChatGPT, GPT-6 Astra Pro"
+  },
+  "starting_head": "ad71765496d7227135a3bec6b7d42e5831ef8493",
+  "publication_authorized_by_user": true,
+  "official_commons_full_solution_submission": false,
+  "combined_local_integration_status": "All 14 included programs passed; actual records and hashes are in verification_summary.json.",
+  "remote_CI_status": "See the repository README and ci/ directory for retrieved remote outcomes; this research snapshot records local verification only.",
+  "claims": [
+    {
+      "id": "R009-CP-NEW-MULTIPLET",
+      "problem": "PC-2",
+      "status": "proved for the declared mixed two-loop mass-phase class",
+      "claim": "At the aligned renormalizable boundary, the p=0 mass phase with one finite new neutral vector or eaten Goldstone and one charged weak/Higgs exchange vanishes, with all internal fermion masses retained.",
+      "evidence": [
+        "strong_cp_finite_gauge/FINITE_NEW_GAUGE_ZERO.md",
+        "strong_cp_finite_gauge/finite_gauge_identity_results.json",
+        "strong_cp_finite_gauge/finite_gauge_results.json",
+        "strong_cp_quantum_quality/REVIEW.md"
+      ],
+      "verification": "Arbitrary-parameter projector and resolvent identities; explicit noncommuting chiral contraction; graph-placement, product and counterterm arguments; independent finite-mode Ward check and high-precision scalar integrations.",
+      "exclusions": [
+        "Direct higher-order gluonic matching",
+        "Quality-deformed masses and vertices",
+        "Leading hypercharge/new kinetic mixing",
+        "Nonzero tree Higgs-singlet portals",
+        "Complete ordinary-electroweak amplitude",
+        "Total physical strong angle"
+      ],
+      "result": 0,
+      "hypotheses": [
+        "Selected aligned neutral-SM renormalizable texture",
+        "Zero leading hypercharge/new mixing",
+        "Zero tree Higgs-singlet portals",
+        "Specified tadpole and CP-preserving subtraction conventions"
+      ],
+      "new_this_round": true
+    },
+    {
+      "id": "R009-CP-QUALITY-LOOP",
+      "problem": "PC-2",
+      "status": "proved uniformly within the stated one-loop effective potential",
+      "claim": "Every allowed derivative-free scalar-potential quality operator is included inside the twelve-real-scalar one-loop determinant, and a unique stable nearby local minimum exists throughout the independent coefficient box and coherent delta interval.",
+      "evidence": [
+        "strong_cp_quantum_quality/SCALAR_QUALITY_INSIDE_ONE_LOOP.md",
+        "strong_cp_quantum_quality/quality_in_loop_results.json",
+        "strong_cp_quantum_quality/quality_derivative_audit_results.json"
+      ],
+      "verification": "Exact rational contraction and self-mapping gates, spectral/logarithm enclosures, positive matrix trace inequalities, all-degree derivative tails, and independent full canonical symbolic differentiation.",
+      "exclusions": [
+        "Fermionic quality operators inside fermionic loops",
+        "Derivative operators",
+        "Two-loop effective potential",
+        "Global vacuum",
+        "Pole-mass spectrum",
+        "Ultraviolet or renormalization-group completion",
+        "Total radiative theta"
+      ],
+      "bounds": {
+        "contraction_upper": 0.373453,
+        "self_mapping_upper": 0.525315,
+        "higgs_displacement_upper": 1.485853e-05,
+        "tree_quality_angle_upper": 1.125219e-11
+      },
+      "hypotheses": {
+        "delta_interval": [
+          0.1,
+          1.0
+        ],
+        "independent_real_quality_coefficient_absolute_upper": 1,
+        "cutoff_GeV": 2.4e+18,
+        "subtraction_scale_GeV": 100000,
+        "background_gauge_xi": 1,
+        "Higgs_coordinate_radius": 3e-05,
+        "singlet_coordinate_radii": 1e-07,
+        "finite_conditions": "Fixed at quality-zero reference"
+      },
+      "quality_powers_inside_scalar_one_loop_determinant": "all",
+      "new_this_round": true
+    },
+    {
+      "id": "R009-CP-REFERENCE-SCALAR-THETA",
+      "problem": "PC-2",
+      "status": "proved exact rational bound for an optional fixed-reference contribution",
+      "claim": "The first explicit scalar-potential quality Hessian insertion in the full direct-theta scalar kernel is bounded by 4.35e-11, uniformly over all declared potential-quality degrees and signs and delta in [0.1,1].",
+      "evidence": [
+        "strong_cp_quantum_quality/optional_quality_theta/REFERENCE_SCALAR_THETA.md",
+        "strong_cp_quantum_quality/optional_quality_theta/reference_scalar_theta_results.json",
+        "strong_cp_quantum_quality/optional_quality_theta/direct_kernel_audit_results.json"
+      ],
+      "verification": "Positive full-kernel derivative representation, matrix-order inequality, exact congruence and fermion spectral-vector enclosures, endpoint-consistent delta rescaling, rational acceptance gates, and independent sunset derivative regression.",
+      "exclusions": [
+        "Quality-induced vacuum displacement",
+        "Fermion-mass or Yukawa-vertex deformation",
+        "Higher powers of the scalar insertion",
+        "Fermionic quality operators",
+        "Higher radiative orders",
+        "Total quality-induced theta",
+        "Addition to tree quality as a total-angle certificate"
+      ],
+      "bounds": {
+        "absolute_direct_theta_upper": 4.35e-11,
+        "absolute_direct_theta_upper_exact": "87/2000000000000",
+        "effective_relative_CP_odd_insertion_upper": 1.02818e-11,
+        "Yukawa_mass_ratio_sum_upper": 332.502
+      },
+      "insertion_order": 1,
+      "reference_data": "Aligned scalar matrix, fermion masses and Yukawa vertices held fixed",
+      "full_Banno_direct_kernel_used": true,
+      "optional_extension": true,
+      "new_this_round": true
+    },
+    {
+      "id": "R009-CP-DIRECT-TRANSFER",
+      "problem": "PC-2",
+      "status": "transferred and audited prior result",
+      "claim": "The first-radiative-order direct strong-angle zero already established in round005 holds for the actual finite modes of the changed neutral-SM embedding at the quality-zero aligned reference.",
+      "evidence": [
+        "../round_005/strong_cp_uv_loops/ONE_LOOP_CLOSURE.md",
+        "strong_cp_topological/FIRST_RADIATIVE_ORDER.md",
+        "strong_cp_topological/first_radiative_order_results.json",
+        "strong_cp_finite_gauge/TOPOLOGICAL_PEER_REVIEW.md"
+      ],
+      "verification": "Exact CP-pair factors, charged real-field rotation identity, complete colored determinant, canonical scalar parity, and 90-digit actual scalar/vector endpoint audit.",
+      "exclusions": [
+        "A newly closed perturbative order",
+        "Quality-deformed scalar mixing or fermion vertices",
+        "Two-extra-boson direct gluonic matching",
+        "Full physical strong angle"
+      ],
+      "result": 0,
+      "new_this_round": false,
+      "current_round_role": "Transfer and expanded finite-mode audit",
+      "counting": {
+        "extra_exchanged_bosons": 1,
+        "direct_Feynman_loops": 2,
+        "radiative_order_after_anomaly_normalization": 1
+      }
+    },
+    {
+      "id": "R009-CP-HIGHER-WORD",
+      "problem": "PC-2",
+      "status": "proved algebraic counterexample",
+      "claim": "The special inverse-mass trace cancellation does not extend to every interleaved neutral-current flavor word; an explicit positive-mass texture has nonzero Tr(E H Q H^2 Q H^2).",
+      "evidence": [
+        "strong_cp_topological/HIGHER_ORDER_OBSTRUCTION.md",
+        "strong_cp_topological/higher_order_obstruction_results.json"
+      ],
+      "verification": "Exact arbitrary-parameter matrix multiplication, finite low-degree word enumeration, reversal identity and literal nonsingular integer fixture.",
+      "exclusions": [
+        "An actual nonzero direct-matching amplitude",
+        "A loop order inferred from matrix-power degree",
+        "A bound on nonanalytic physical kernels",
+        "Refutation of every possible higher-order cancellation"
+      ],
+      "exact_identity": "Tr(E H Q H^2 Q H^2)=B^2 m1 m2 f^2 u^2 F^2 (m1^2-m2^2)",
+      "new_this_round": true
+    },
+    {
+      "id": "R009-CP-EW-CROSSED",
+      "problem": "PC-2",
+      "status": "numerically evaluated crossed-topology contribution at fixed gauge",
+      "claim": "The declared one-open-fermion-line ordinary-electroweak crossed mass-phase topology has value approximately -2.01511020238841767e-26 at p=0 in Feynman gauge, after the recorded CP-odd pole cancellations.",
+      "evidence": [
+        "strong_cp_finite_gauge/EW_CROSSED_MASS_PHASE.md",
+        "strong_cp_finite_gauge/EW_PEER_REVIEW.md",
+        "strong_cp_finite_gauge/ew_crossed_results.json",
+        "strong_cp_finite_gauge/verify_ew_crossed.py",
+        "strong_cp_finite_gauge/explore_ew_crossed.py"
+      ],
+      "verification": "Exact D-dimensional Clifford polynomials; general arbitrary-isometry projector proof of CP-odd pole, finite B_epsilon and evanescent cancellation; independent internal review and full-spinor comparison; benchmark group checks; 65/85/110-digit integration; conjugation, rephasing, real, unitary, degeneracy and scale tests.",
+      "exclusions": [
+        "Complete mass-phase topology sum",
+        "Direct topological matching coefficient",
+        "General gauge-parameter result",
+        "Quality-deformed amplitude",
+        "Total physical theta",
+        "Directed-rounding interval certificate"
+      ],
+      "value_string": "-2.01511020238841767020041096575236096564235e-26",
+      "gauge": "xi_W=xi_Z=xi_photon=1",
+      "external_momentum": 0,
+      "new_this_round": true
+    },
+    {
+      "id": "R009-CP-EW-UV-FIXTURE",
+      "problem": "PC-2",
+      "status": "proved exact finite fixture",
+      "claim": "A dense two-up/three-down rational complex isometry with nonzero CP quartet has vanishing independent crossed ultraviolet and evanescent coefficients for arbitrary symbolic masses and symbolic dimension.",
+      "evidence": [
+        "strong_cp_finite_gauge/verify_crossed_uv_fixture.py",
+        "strong_cp_finite_gauge/crossed_uv_fixture_results.json"
+      ],
+      "verification": "Exact rational and polynomial cancellation of 160 independent bubble coefficients and constant dot-pole coefficients across SS, SV, VS and VV sectors.",
+      "exclusions": [
+        "A universal isometry theorem from this fixture alone",
+        "Complete counterterm and gauge-amplitude coverage",
+        "A physical nonzero strong-angle prediction"
+      ],
+      "fixture_CP_quartet_exact": "176/4107",
+      "independent_B_coefficients": 160,
+      "new_this_round": true
+    },
+    {
+      "id": "R009-CC-MODE",
+      "problem": "PC-109",
+      "status": "proved in the declared one-mode prescribed-history model",
+      "claim": "A homogeneous scalar on the specified de Sitter trajectory has exact instantaneous particle number and a stable all-time bound n<=c^2/(m^2-c^2), where c=3H/2 and m>|c|.",
+      "evidence": [
+        "vacuum_dynamics/MODE_AND_QUANTUM_DYNAMICS.md",
+        "vacuum_dynamics/mode_dynamics_results.json"
+      ],
+      "verification": "Exact symplectic-generator square, squeezed-vacuum solution, independent Fock matrix and quadrature ODE checks.",
+      "exclusions": [
+        "Observer-independent de Sitter particle spectrum",
+        "Complete field vacuum",
+        "Dynamically selected background",
+        "Full quantum gravity"
+      ],
+      "exact_particle_number": "c^2 sin^2(sqrt(m^2-c^2)*tau)/(m^2-c^2)",
+      "new_this_round": true
+    },
+    {
+      "id": "R009-CC-KINETIC-TAIL",
+      "problem": "PC-109",
+      "status": "proved coefficient formula and expectation asymptotic",
+      "claim": "The first finite torus kinetic coefficient is a positive Bessel winding sum. For fixed p(v)~c v^s with s>0, its mean has an explicit gamma/Epstein coefficient times m^(-1-3s); fixed positive volume retains exponential decoupling.",
+      "evidence": [
+        "vacuum_dynamics/KINETIC_THRESHOLD.md",
+        "vacuum_dynamics/kinetic_threshold_results.json"
+      ],
+      "verification": "Two mode-coefficient derivations, positive Schwinger/Poisson representation, Tonelli and dominated-convergence proof, exact Mellin identities, analytic lattice tails and independent quadratures.",
+      "exclusions": [
+        "All derivative orders",
+        "Quantum velocity or kinetic-operator average",
+        "Mass-dependent dynamically selected density",
+        "Full in-in stress tensor",
+        "Unrestricted trans-Planckian prediction"
+      ],
+      "static_ratio_for_s_greater_than_one_third": "(3s-1)(3s^2+16s+9)/(72 m^2)",
+      "Gaussian_ratio_exact": "265/(72 m^2)",
+      "new_this_round": true
+    },
+    {
+      "id": "R009-CC-DOMAINS",
+      "problem": "PC-109",
+      "status": "proved one-mode domain and form distinctions",
+      "claim": "The linear vacuum-bundle packet is an allowed Hilbert-space vector with finite local inverse-gap correction norm, but divergent Hamiltonian source norm and fast-excitation form. Packets v^p exp(-b v^2/2) with p>3/2 lie in the minimal differential graph closure; the quadratic packet has all stated initial norms finite.",
+      "evidence": [
+        "vacuum_dynamics/MODE_AND_QUANTUM_DYNAMICS.md",
+        "vacuum_dynamics/mode_dynamics_results.json"
+      ],
+      "verification": "Exact two- and four-quanta differential couplings, symbolic Gaussian norms, and explicit graph-core cutoff proof.",
+      "exclusions": [
+        "Hilbert-space inadmissibility of the linear packet",
+        "A full coupled resolvent bound from a local fast inverse gap",
+        "A globally invariant adiabatic vacuum bundle",
+        "Full massive self-adjoint extension classification"
+      ],
+      "formulas": {
+        "linear_inverse_gap_norm_squared": "35 alpha^2 b/(256 m^2)",
+        "quadratic_source_norm_squared": "9 alpha^2 b^2/8",
+        "quadratic_inverse_gap_norm_squared": "33 alpha^2 b/(256 m^2)",
+        "quadratic_fast_excitation_form": "43 alpha^2 b^(3/2)/(96 sqrt(pi) m)"
+      },
+      "new_this_round": true
+    },
+    {
+      "id": "R009-CC-KINETIC-FORM",
+      "problem": "PC-109",
+      "status": "proved diagnostic positive-form behavior",
+      "claim": "The diagnostic form int DeltaC_m(v)|psi_prime(v)|^2 dv diverges logarithmically for the old linear packet. It is finite and scales as m^-7 for the quadratic packet, whose coefficient expectation scales as m^-13.",
+      "evidence": [
+        "vacuum_dynamics/KINETIC_THRESHOLD.md",
+        "vacuum_dynamics/kinetic_threshold_results.json"
+      ],
+      "verification": "Exact small-volume coefficient DeltaC~1/(16mv) and the general positive-kernel tail theorem applied to derivative density.",
+      "exclusions": [
+        "An already derived full quantum effective Hamiltonian",
+        "Transfer of the coefficient-average m^-2 ratio to quantum kinetic forms",
+        "A complete Born-Oppenheimer expansion"
+      ],
+      "quadratic_leading_coefficient": "9275 b^(5/2) Z_9/(2 pi^(3/2))",
+      "new_this_round": true
+    },
+    {
+      "id": "R009-CC-CALIBRATED-BOUND",
+      "problem": "PC-109",
+      "status": "proved finite-matrix theorem with explicit calibration",
+      "claim": "For finite Hermitian H=mK+G, KP=0, K>=dQ and ||G||<=g, every normalized initial P vector obeys all-time excitation probability <=min(1,4g^2/(m^2 d^2)).",
+      "evidence": [
+        "vacuum_dynamics/MODE_AND_QUANTUM_DYNAMICS.md",
+        "vacuum_dynamics/coupled_evolution_results.json"
+      ],
+      "verification": "Conservation of ||H psi||, spectral gap inequality and Duhamel; finite link-Hamiltonian norm and entanglement tests.",
+      "exclusions": [
+        "Physical removal of a nonconstant full-field energy by a local counterterm",
+        "Uniform continuum estimate",
+        "State selection",
+        "Observed curvature prediction"
+      ],
+      "state_error_bound": "min(2,2g(1+|t|g)/(m d))",
+      "application": "Explicit mode ground-energy calibration; raw theorem recorded separately",
+      "new_this_round": true
+    },
+    {
+      "id": "R009-CC-RAW-BAND",
+      "problem": "PC-109",
+      "status": "proved all-time bound for the unsubtracted finite model",
+      "claim": "The raw even-parity scalar/volume Hamiltonian retains m(N+1/2)/v and obeys ||Q exp(-itH)P||^2<=min(1,4k^2/d^2) whenever its explicitly bounded ground and excited bands are ordered.",
+      "evidence": [
+        "vacuum_dynamics/RAW_BAND_THEOREM.md",
+        "vacuum_dynamics/raw_band_results.json"
+      ],
+      "verification": "Minmax spectral rank, ordered Sylvester integral, equal-rank projection identity, Duhamel, exact rational link bounds and independent dense evolution.",
+      "exclusions": [
+        "Uniform geometry-continuum limit",
+        "An unrestricted volume interval",
+        "Complete field ultraviolet renormalization",
+        "A cosmological state or boundary-scale selection rule",
+        "PC109 solution"
+      ],
+      "hypotheses": {
+        "gap": "d=m(5/(2 v_max)-1/(2 v_min))-g>0",
+        "coupling": "k=||QGP||",
+        "G": "G<=0 and ||G||<=g",
+        "sector": "Even oscillator parity"
+      },
+      "primary_regulator": {
+        "volume_interval": [
+          0.4,
+          1.8
+        ],
+        "geometry_points": 40,
+        "even_fast_levels": 10,
+        "alpha": 0.01,
+        "g_exact": "112239/3136",
+        "k_squared_upper_exact": "1681/6272",
+        "delta_exact": "5/36"
+      },
+      "mass_400_bound": {
+        "gap_lower_exact": "557849/28224",
+        "all_time_probability_upper_exact": "854001792/311195506801",
+        "all_time_probability_upper": 0.0027442613191266544
+      },
+      "new_this_round": true,
+      "assumption_not_required": "Mode ground-energy subtraction"
+    },
+    {
+      "id": "R009-CC-SHIFT",
+      "problem": "PC-109",
+      "status": "exact identity for any specified common self-adjoint domain",
+      "claim": "Adding B times the identity changes coupled evolution only by a common phase at fixed initial vector and B-independent domain, including entangled evolution.",
+      "evidence": [
+        "vacuum_dynamics/MODE_AND_QUANTUM_DYNAMICS.md",
+        "vacuum_dynamics/coupled_evolution_results.json"
+      ],
+      "verification": "Spectral calculus and independent calibrated/unsubtracted matrix evolutions with scalar shifts.",
+      "exclusions": [
+        "B-dependent boundary prescription",
+        "Changed initial state",
+        "Nonconstant threshold potential",
+        "Selection of observed curvature"
+      ],
+      "new_this_round": true,
+      "inherited_framework": "The general scalar-shift identity is established mathematics; this round supplies the dynamical coupled application."
+    }
+  ],
+  "combination_rule": "No total physical theta is inferred by adding results with different backgrounds, insertion orders, schemes or incomplete topology coverage. No selected curvature is inferred from constant-shift invariance or finite-regulator decoupling.",
+  "provenance_limit": "Partial research logs only; complete redacted conversation and tool trajectory unavailable."
+}

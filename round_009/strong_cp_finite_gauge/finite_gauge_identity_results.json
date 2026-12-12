@@ -1,0 +1,53 @@
+{
+  "status": "Exact finite-new-multiplet nested mass-phase identities",
+  "texture": {
+    "arbitrary_nonzero_mass_parameters": true,
+    "Goldstone_X_square_polynomial_coefficients_H2_H_I": [
+      "-1/F^2",
+      "(c+F^2)/F^2",
+      "-2 d^2"
+    ],
+    "Goldstone_cross_polynomial_coefficients_H2_H_I": [
+      "1/F^2",
+      "-(c+2 F^2)/F^2",
+      "2 d^2"
+    ],
+    "arbitrary_eaten_direction_projector_polynomial": true,
+    "Ward_charge_mismatch_exact": true,
+    "new_vector_J_decomposition_exact": true,
+    "PE_PHE_EP_JvE_EJv_all_zero": true,
+    "new_one_loop_correction_has_zero_Q_rows": true,
+    "neutral_Z_nested_conditions_exact": true
+  },
+  "chiral_blocks": {
+    "noncommuting_inner_charged_scalar_blocks_exact": true,
+    "noncommuting_inner_charged_W_blocks_exact": true,
+    "outer_vector_transverse_Clifford_factor_in_4d": 4,
+    "outer_vector_longitudinal_Clifford_factor": "k^2",
+    "dimensional_continuation_note": "The transverse scalar factor is D in D dimensions; it multiplies an identically zero flavor trace. No evanescent gamma structure is discarded.",
+    "mass_phase_flavor_traces": [
+      "Tr[Jv R E R]",
+      "Tr[Jv R H E R]",
+      "Tr[JC R E R]",
+      "Tr[H JC R E R]"
+    ]
+  },
+  "topology": {
+    "two_chord_endpoint_words": {
+      "down:NCCN": true,
+      "down:CNNC": false,
+      "down:NCNC": false,
+      "down:CNCN": false,
+      "up:NCCN": false,
+      "up:CNNC": true,
+      "up:NCNC": false,
+      "up:CNCN": false
+    },
+    "crossed_new_neutral_charged_words_absent": true,
+    "remaining_reverse_nesting": "External up inverse mass removes the external up Yukawa; summing up flavors produces real V^dagger V=Z. Pure-left outer W has no p=0 chirality-flip block.",
+    "bosonic_connectors": "No tree new-vector/Higgs or mixed new-vector/W vertex when leading Y/new kinetic mixing and H-singlet portals vanish."
+  },
+  "scope": "Aligned neutral-SM embedding; zero external momentum; zero leading Y/new kinetic mixing and H-singlet portals. Exact heavy masses, finite vector masses and arbitrary covariant-gauge scalar kernels. This is not a direct topological matching or full strong-angle calculation.",
+  "verification_kind": "Symbolic arbitrary-parameter matrix identities and noncommuting chiral algebra; finite graph-word enumeration",
+  "all_checks_passed": true
+}

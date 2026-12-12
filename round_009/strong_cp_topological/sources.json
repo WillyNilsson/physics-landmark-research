@@ -1,0 +1,20 @@
+{
+  "access_date": "2026-12-12",
+  "sources": [
+    {
+      "title": "Closer look at the matching condition for radiative QCD theta parameter",
+      "authors": "Banno, Hisano, Kitahara and Osamura",
+      "url": "https://arxiv.org/html/2311.07817v2",
+      "used": "Full direct scalar-pair factor in equation3.28, threshold contributions beyond zero-momentum mass phases, and diagrammatic counting",
+      "access": "Primary HTML, sections2–4 and conclusion read"
+    },
+    {
+      "title": "The CKM Phase and theta-bar in Nelson-Barr Models",
+      "authors": "Valenti and Vecchi",
+      "url": "https://arxiv.org/html/2105.09122v2",
+      "used": "AppendixB direct weak-flavor structures and remaining higher-order matching obligations",
+      "access": "Primary HTML appendix read"
+    }
+  ],
+  "priority_status": "Benchmark-specific application of established CP selection principles; no literature priority certification"
+}

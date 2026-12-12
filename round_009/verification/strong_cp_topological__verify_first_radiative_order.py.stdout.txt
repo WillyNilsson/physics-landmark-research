@@ -1,0 +1,339 @@
+{
+  "status": "Direct one-extra-boson-exchange CP tensors vanish pointwise in the aligned renormalizable model",
+  "exact": {
+    "all_pointwise_pair_imaginary_parts": {
+      "neutral_even": "0",
+      "neutral_odd": "0",
+      "charged_real": "0",
+      "charged_imaginary": "0",
+      "charged_vector_LL": "0",
+      "neutral_vector_LR": "0"
+    },
+    "arbitrary_real_charged_field_rotation": true,
+    "full_colored_tadpole_determinant_identity": true,
+    "determinant_expression": "MF**2*ld*le*m1*m2*m3*(xi**2 + xr**2)"
+  },
+  "finite_gauge_cases": [
+    {
+      "delta": "0.1",
+      "xi": "1",
+      "kinetic_mixing_stress": false,
+      "scalar_modes": [
+        {
+          "block": "charged_real",
+          "mass_GeV": "79.95",
+          "pair_CP_residual": "1.09019280113759808311447363506052366668679e-99",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "charged_imaginary",
+          "mass_GeV": "79.95",
+          "pair_CP_residual": "1.09019280113759808311447363506052366668679e-99",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_even",
+          "mass_GeV": "125.0",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_even",
+          "mass_GeV": "14142.1356237309504880168872420969807856967",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_even",
+          "mass_GeV": "44319.716721960167806334215575116534065856",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_even",
+          "mass_GeV": "44334.5380803927027846525786525588279835713",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_even",
+          "mass_GeV": "141511.342920372140156883157793857004250373",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_odd",
+          "mass_GeV": "91.3932213022388220054728920908919222958641",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_odd",
+          "mass_GeV": "634.875953871807865439410356317497822652134",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_odd",
+          "mass_GeV": "31349.2525174189016062976423825531853984818",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_odd",
+          "mass_GeV": "31732.0316406160577172865367339715686367287",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_odd",
+          "mass_GeV": "63776.9163974696164766078628361408306315631",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        }
+      ],
+      "neutral_vectors": [
+        {
+          "mass_GeV": "0.0",
+          "pair_CP_residual": "0.0"
+        },
+        {
+          "mass_GeV": "91.3932213022388220054728920908919222958641",
+          "pair_CP_residual": "0.0"
+        },
+        {
+          "mass_GeV": "634.875953871807865439410356317497822652134",
+          "pair_CP_residual": "0.0"
+        },
+        {
+          "mass_GeV": "63776.9163974696164766078628361408306315631",
+          "pair_CP_residual": "0.0"
+        }
+      ],
+      "scalar_pair_entries": 1200,
+      "vector_pair_entries": 1800,
+      "maximum_scalar_pair_CP_residual": "1.09019280113759808311447363506052366668679e-99",
+      "maximum_vector_pair_CP_residual": "0.0",
+      "scalar_potential_CP_prime_exact": true,
+      "physical_up_input": "Literal round007 matrix diagonalized again; nominal eigenvalues not substituted"
+    },
+    {
+      "delta": "1",
+      "xi": "0.3",
+      "kinetic_mixing_stress": false,
+      "scalar_modes": [
+        {
+          "block": "charged_real",
+          "mass_GeV": "43.7904184725380307708847341349241306095219",
+          "pair_CP_residual": "1.09019280113759808311447363506052366668679e-99",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "charged_imaginary",
+          "mass_GeV": "43.7904184725380307708847341349241306095219",
+          "pair_CP_residual": "1.09019280113759808311447363506052366668679e-99",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_even",
+          "mass_GeV": "125.0",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_even",
+          "mass_GeV": "14142.1356237309504880168872420969807856967",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_even",
+          "mass_GeV": "44319.716721960167806334215575116534065856",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_even",
+          "mass_GeV": "44334.5380803927027846525786525588279835713",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_even",
+          "mass_GeV": "141511.342920372140156883157793857004250373",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_odd",
+          "mass_GeV": "50.0581289102978758150702048483617229663863",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_odd",
+          "mass_GeV": "347.735881153198472415893375347607092849376",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_odd",
+          "mass_GeV": "31349.2525174189016062976423825531853984818",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_odd",
+          "mass_GeV": "31732.0316406160577172865367339715686367287",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_odd",
+          "mass_GeV": "34932.0557590152236511568021438616840007527",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        }
+      ],
+      "neutral_vectors": [
+        {
+          "mass_GeV": "0.0",
+          "pair_CP_residual": "0.0"
+        },
+        {
+          "mass_GeV": "91.3932213022388220054728920908919222958641",
+          "pair_CP_residual": "0.0"
+        },
+        {
+          "mass_GeV": "634.875953871807865439410356317497822652134",
+          "pair_CP_residual": "0.0"
+        },
+        {
+          "mass_GeV": "63776.9163974696164766078628361408306315631",
+          "pair_CP_residual": "0.0"
+        }
+      ],
+      "scalar_pair_entries": 1200,
+      "vector_pair_entries": 1800,
+      "maximum_scalar_pair_CP_residual": "1.09019280113759808311447363506052366668679e-99",
+      "maximum_vector_pair_CP_residual": "0.0",
+      "scalar_potential_CP_prime_exact": true,
+      "physical_up_input": "Literal round007 matrix diagonalized again; nominal eigenvalues not substituted"
+    },
+    {
+      "delta": "0.1",
+      "xi": "2.7",
+      "kinetic_mixing_stress": true,
+      "scalar_modes": [
+        {
+          "block": "charged_real",
+          "mass_GeV": "131.371255417614092312654202404772391828566",
+          "pair_CP_residual": "1.09019280113759808311447363506052366668679e-99",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "charged_imaginary",
+          "mass_GeV": "131.371255417614092312654202404772391828566",
+          "pair_CP_residual": "1.09019280113759808311447363506052366668679e-99",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_even",
+          "mass_GeV": "125.0",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_even",
+          "mass_GeV": "14142.1356237309504880168872420969807856967",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_even",
+          "mass_GeV": "44319.716721960167806334215575116534065856",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_even",
+          "mass_GeV": "44334.5380803927027846525786525588279835713",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_even",
+          "mass_GeV": "141511.342920372140156883157793857004250373",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_odd",
+          "mass_GeV": "150.174319073655912645910265785570177234009",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_odd",
+          "mass_GeV": "1043.30272870463630532497335122566333591078",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_odd",
+          "mass_GeV": "31349.2525174189016062976423825531853984818",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_odd",
+          "mass_GeV": "31732.0316406160577172865367339715686367287",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        },
+        {
+          "block": "neutral_odd",
+          "mass_GeV": "104809.044859170917028930608867937927533986",
+          "pair_CP_residual": "0.0",
+          "neutral_parity_residual": "0.0"
+        }
+      ],
+      "neutral_vectors": [
+        {
+          "mass_GeV": "0.0",
+          "pair_CP_residual": "0.0"
+        },
+        {
+          "mass_GeV": "91.3931801273551832445247226986344944612716",
+          "pair_CP_residual": "0.0"
+        },
+        {
+          "mass_GeV": "634.933820909135421695999542957243602636099",
+          "pair_CP_residual": "0.0"
+        },
+        {
+          "mass_GeV": "63784.7534443764193575169856530212029455094",
+          "pair_CP_residual": "0.0"
+        }
+      ],
+      "scalar_pair_entries": 1200,
+      "vector_pair_entries": 1800,
+      "maximum_scalar_pair_CP_residual": "1.09019280113759808311447363506052366668679e-99",
+      "maximum_vector_pair_CP_residual": "0.0",
+      "scalar_potential_CP_prime_exact": true,
+      "physical_up_input": "Literal round007 matrix diagonalized again; nominal eigenvalues not substituted"
+    }
+  ],
+  "all_checks_passed": true,
+  "loop_counting": "One radiative order for theta; two Feynman loops including the colored loop carrying the anomalous gluon normalization",
+  "scope": "Actual scalar and vector pair tensors plus exact analytic reality/tadpole identities. Direct gluonic matching is inferred from its CP-odd coupling structure, not equated to a p=0 mass phase.",
+  "not_claimed": [
+    "Two-extra-boson-exchange direct matching",
+    "Quality-induced scalar/fermion misalignment",
+    "Total physical theta bound",
+    "A new general matching formula",
+    "Lean or external acceptance"
+  ],
+  "proof": "FIRST_RADIATIVE_ORDER.md"
+}
+

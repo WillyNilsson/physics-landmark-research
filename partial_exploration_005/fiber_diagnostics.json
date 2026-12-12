@@ -1,0 +1,13 @@
+{
+  "cases": 3000,
+  "good_region_cases": 1408,
+  "bad_region_cases": 1592,
+  "good_isolated_central_mode": 1075,
+  "small_variance_cases": 600,
+  "max_error_over_good_bound_excluding_tiny_bounds": 0.038433288193561004,
+  "max_error_over_bad_bound_excluding_tiny_bounds": 0.028861195332925044,
+  "same_sign_crossing_eigenvalues": [
+    -0.25,
+    0.75
+  ]
+}

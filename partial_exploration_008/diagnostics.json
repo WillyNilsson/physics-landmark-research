@@ -1,0 +1,17 @@
+{
+  "exact_power_and_fisher_cases_each": 2500,
+  "weighted_variance_cases": 2000,
+  "max_weighted_variance_ratio": 0.7695140298429984,
+  "exact_D": "161/4",
+  "exact_margin": "81/25760",
+  "certified_ratio_upper": 0.9961,
+  "analytic_ratio_bound_float": 0.9960741210413276,
+  "matrix_form_cases": 160,
+  "matrix_cases_with_more_than_two_low_modes": 160,
+  "minimum_form_difference_eigenvalue": 0.00010207032900533519,
+  "max_trace_excess": 0,
+  "covariance_and_fisher_cases_each": 1000,
+  "minimum_covariance_determinant_ratio": 1.0700196158578332,
+  "maximum_covariance_scaling_relative_error": 6.852962641801241e-12,
+  "minimum_fisher_difference_eigenvalue": 0.00003520032041805647
+}

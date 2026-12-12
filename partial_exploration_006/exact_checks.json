@@ -1,0 +1,8 @@
+{
+  "wkb_residual_second_order": "0",
+  "integrated_weyl_coefficient": "-1/12",
+  "gradient_deficit_coefficient_without_pi_squared": "1/96",
+  "nonseparable_example_mean_squared_gradient": "77/800",
+  "coefficient_lower_bound": "77/998400",
+  "signed_kink_kernel_area": "0"
+}

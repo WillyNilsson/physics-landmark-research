@@ -261,6 +261,22 @@ published local run exactly. The ten new programs include the independent
 arbitrary-parameter symbolic cancellation check and the 2,268-component
 physical Weyl-to-kernel mapping audit.
 
+All seventy-seven calculations passed together in
+[run 48990915131](https://github.com/WillyNilsson/physics-landmark-research/actions/runs/48990915131),
+testing commit `bd5d2597a021385eff15d3dcf418dfade8076758`.
+The [round-009 CI record](ci/round_009_github_actions.json) contains all nine
+runner summaries from the actual completed job log, the verified run head,
+all job-step outcomes, and the uploaded artifact metadata. All fourteen new
+source hashes match the published local run. Ten stdout and result hashes also
+match exactly. The four gravity outputs differ only in 87 ordinary floating-point
+diagnostic fields, with a largest absolute difference of
+`1.3416717046e-11`; every check outcome and exact rational field is unchanged.
+The actual artifact was downloaded and its SHA-256 verified before comparing
+these fields. The [four remote result files](ci/round_009_remote_results/) and
+the complete field-level comparison are retained so those cross-host differences
+remain reviewable. Byte identity is not claimed for these four numerical files.
+The 179 gravity checks passed on both hosts.
+
 ## Evidence and publication status
 
 Analytic proofs, exact algebra, finite numerical tests and interval certificates

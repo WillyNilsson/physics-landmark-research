@@ -1,0 +1,236 @@
+{
+  "check_count": 37,
+  "checks": [
+    {
+      "name": "exact_width_log_derivative",
+      "passed": true
+    },
+    {
+      "name": "real_vacuum_Berry_connection",
+      "passed": true
+    },
+    {
+      "name": "exact_quantum_metric",
+      "passed": true
+    },
+    {
+      "name": "mode_kinetic_coefficient_decomposition",
+      "passed": true
+    },
+    {
+      "name": "zero_mode_kinetic_term",
+      "passed": true
+    },
+    {
+      "name": "independent_rescaled_field_kinetic_term",
+      "passed": true
+    },
+    {
+      "name": "proper_to_volume_time",
+      "passed": true
+    },
+    {
+      "name": "de_sitter_symplectic_generator_square",
+      "passed": true
+    },
+    {
+      "name": "dilation_generator_antihermitian",
+      "passed": true
+    },
+    {
+      "name": "fock_exact_particle_production_0",
+      "passed": true
+    },
+    {
+      "name": "vacuum_persistence_0",
+      "passed": true
+    },
+    {
+      "name": "symplectic_ODE_particle_production_0",
+      "passed": true
+    },
+    {
+      "name": "small_retained_Fock_edge_0",
+      "passed": true
+    },
+    {
+      "name": "fock_exact_particle_production_1",
+      "passed": true
+    },
+    {
+      "name": "vacuum_persistence_1",
+      "passed": true
+    },
+    {
+      "name": "symplectic_ODE_particle_production_1",
+      "passed": true
+    },
+    {
+      "name": "small_retained_Fock_edge_1",
+      "passed": true
+    },
+    {
+      "name": "fock_exact_particle_production_2",
+      "passed": true
+    },
+    {
+      "name": "vacuum_persistence_2",
+      "passed": true
+    },
+    {
+      "name": "symplectic_ODE_particle_production_2",
+      "passed": true
+    },
+    {
+      "name": "small_retained_Fock_edge_2",
+      "passed": true
+    },
+    {
+      "name": "fock_exact_particle_production_3",
+      "passed": true
+    },
+    {
+      "name": "vacuum_persistence_3",
+      "passed": true
+    },
+    {
+      "name": "symplectic_ODE_particle_production_3",
+      "passed": true
+    },
+    {
+      "name": "small_retained_Fock_edge_3",
+      "passed": true
+    },
+    {
+      "name": "exact_quasienergy_derivative_expansion",
+      "passed": true
+    },
+    {
+      "name": "D_ground_to_two_quanta",
+      "passed": true
+    },
+    {
+      "name": "D2_ground_components",
+      "passed": true
+    },
+    {
+      "name": "ground_Born_Huang_sign",
+      "passed": true
+    },
+    {
+      "name": "inverse_gap_norm_packet_1",
+      "passed": true
+    },
+    {
+      "name": "linear_packet_offdiagonal_domain_divergence",
+      "passed": true
+    },
+    {
+      "name": "linear_packet_fast_form_log_divergence",
+      "passed": true
+    },
+    {
+      "name": "inverse_gap_norm_packet_2",
+      "passed": true
+    },
+    {
+      "name": "quadratic_packet_finite_offdiagonal_norm",
+      "passed": true
+    },
+    {
+      "name": "quadratic_packet_finite_fast_form",
+      "passed": true
+    },
+    {
+      "name": "operator_graph_cutoff_exponent",
+      "passed": true
+    },
+    {
+      "name": "massless_inverse_square_indicial_equation",
+      "passed": true
+    }
+  ],
+  "exact_formulas": {
+    "classical_path_kinetic_coefficient": "v*(d_v log gamma)^2/(16 omega)",
+    "diagonal_Born_Huang": "-alpha*(d_v log gamma)^2/8",
+    "massless_supercritical_sector": "k^2>alpha/2; indicial powers 1/2 +/- i sqrt(k^2/(2alpha)-1/4)",
+    "omega": "sqrt(m^2+k^2 v^(-2/3))",
+    "quantum_metric": "(d_v log gamma)^2/8",
+    "volume_time_mode_H": "p_q^2/(2v^2)+omega(v)^2 q^2/2",
+    "width": "gamma=v omega"
+  },
+  "exact_mode_results": [
+    {
+      "all_time_stable_upper": 0.02301790281329923,
+      "c_equal_3H_over_2": 0.6,
+      "last_six_fock_levels_probability": 5.2541378992213005e-34,
+      "mass": 4.0,
+      "particle_number_ODE": 0.020128421044819156,
+      "particle_number_exact": 0.020128421044883073,
+      "particle_number_fock": 0.0201284210448832,
+      "proper_time_interval": 1.1,
+      "regime": "oscillatory",
+      "vacuum_survival_probability": 0.9900852175961118
+    },
+    {
+      "all_time_stable_upper": 0.0056568196103079825,
+      "c_equal_3H_over_2": 0.6,
+      "last_six_fock_levels_probability": 1.3105014831655798e-46,
+      "mass": 8.0,
+      "particle_number_ODE": 0.0020694310968831786,
+      "particle_number_exact": 0.002069431096978663,
+      "particle_number_fock": 0.002069431096978497,
+      "proper_time_interval": 1.1,
+      "regime": "oscillatory",
+      "vacuum_survival_probability": 0.9989668876414054
+    },
+    {
+      "all_time_stable_upper": null,
+      "c_equal_3H_over_2": 0.8,
+      "last_six_fock_levels_probability": 5.512304455297298e-13,
+      "mass": 0.5,
+      "particle_number_ODE": 0.33409232379075826,
+      "particle_number_exact": 0.33409232379082593,
+      "particle_number_fock": 0.334092323790806,
+      "proper_time_interval": 0.7,
+      "regime": "hyperbolic",
+      "vacuum_survival_probability": 0.8657790195872487
+    },
+    {
+      "all_time_stable_upper": null,
+      "c_equal_3H_over_2": 0.8,
+      "last_six_fock_levels_probability": 2.1958793861668963e-13,
+      "mass": 0.8,
+      "particle_number_ODE": 0.31359999999999977,
+      "particle_number_exact": 0.31360000000000005,
+      "particle_number_fock": 0.3135999999999946,
+      "proper_time_interval": 0.7,
+      "regime": "critical",
+      "vacuum_survival_probability": 0.8725060159497184
+    }
+  ],
+  "not_claimed": [
+    "Full massive coupled self-adjoint extension classification",
+    "Continuum-field renormalization of the summed Born-Huang term",
+    "Uniform global Born-Oppenheimer bound for all geometry states",
+    "Observed-curvature selection"
+  ],
+  "scope": "Exact single-mode prescribed de Sitter evolution, exact vacuum-bundle differential identities, and exact massless Fourier-sector indicial equation. The local derivative expansion is distinct from full quantum-geometry evolution. L2 states outside an operator domain can still be evolved by a specified self-adjoint group; the failed condition is differentiability/perturbative premises, not admissibility in Hilbert space.",
+  "status": "passed",
+  "vacuum_bundle_packets": [
+    {
+      "QHP_norm_squared": "diverges at v=0",
+      "local_fast_inverse_gap_correction_excitation_energy": "logarithmically diverges at v=0",
+      "local_fast_inverse_gap_correction_norm_squared": "35*alpha**2*b/(256*m**2)",
+      "power": 1,
+      "volume_density_endpoint_s": 2
+    },
+    {
+      "QHP_norm_squared": "9*alpha**2*b**2/8",
+      "local_fast_inverse_gap_correction_excitation_energy": "43*alpha**2*b**(3/2)/(96*sqrt(pi)*m)",
+      "local_fast_inverse_gap_correction_norm_squared": "33*alpha**2*b/(256*m**2)",
+      "power": 2,
+      "volume_density_endpoint_s": 4
+    }
+  ]
+}

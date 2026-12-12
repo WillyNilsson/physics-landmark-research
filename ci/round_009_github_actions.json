@@ -1,0 +1,2155 @@
+{
+  "round": "009",
+  "retrieved_date": "2026-12-12",
+  "repository": "WillyNilsson/physics-landmark-research",
+  "tested_commit": "bd5d2597a021385eff15d3dcf418dfade8076758",
+  "tested_tree": "d644af2d983d09d6052ae5437fff25ab2f9b7745",
+  "workflow_run_id": 48990915131,
+  "job_id": 150684978927,
+  "run_url": "https://github.com/WillyNilsson/physics-landmark-research/actions/runs/48990915131",
+  "status": "completed",
+  "conclusion": "success",
+  "total_calculation_scripts": 77,
+  "evidence_method": "Retrieved the completed run and verified its head SHA, retrieved completed job step outcomes and the actual job log, extracted all nine runner summaries, compared the fourteen new source/stdout/result hashes with the local run, then downloaded and SHA-256-verified the actual artifact to inspect four nonidentical numerical result files.",
+  "actual_job_log": {
+    "characters": 117867,
+    "scope": "The actual completed job log was parsed; all nine calculation summaries are preserved below. Unrelated runner environment output is not republished."
+  },
+  "completed_job": {
+    "id": 150684978927,
+    "name": "reproduce",
+    "status": "completed",
+    "conclusion": "success",
+    "run_id": 48990915131,
+    "logs_url": null,
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1
+      },
+      {
+        "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2
+      },
+      {
+        "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3
+      },
+      {
+        "name": "Install pinned calculation dependencies",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4
+      },
+      {
+        "name": "Reproduce round 001",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5
+      },
+      {
+        "name": "Reproduce round 002",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 6
+      },
+      {
+        "name": "Reproduce round 003",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7
+      },
+      {
+        "name": "Reproduce round 004",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 8
+      },
+      {
+        "name": "Reproduce round 005",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 9
+      },
+      {
+        "name": "Reproduce round 006",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10
+      },
+      {
+        "name": "Reproduce round 007",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 11
+      },
+      {
+        "name": "Reproduce round 008",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 12
+      },
+      {
+        "name": "Reproduce round 009",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 13
+      },
+      {
+        "name": "Preserve actual calculation outputs",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 14
+      },
+      {
+        "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 27
+      },
+      {
+        "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 28
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 29
+      }
+    ]
+  },
+  "new_round_hash_comparison": [
+    {
+      "script": "strong_cp_quantum_quality/verify_quality_in_loop.py",
+      "script_sha256_matches": true,
+      "stdout_sha256_matches": true,
+      "generated_results": [
+        {
+          "source": "strong_cp_quantum_quality/quality_in_loop_results.json",
+          "sha256_matches": true
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_finite_gauge/verify_finite_gauge_identities.py",
+      "script_sha256_matches": true,
+      "stdout_sha256_matches": true,
+      "generated_results": [
+        {
+          "source": "strong_cp_finite_gauge/finite_gauge_identity_results.json",
+          "sha256_matches": true
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_finite_gauge/verify_finite_gauge.py",
+      "script_sha256_matches": true,
+      "stdout_sha256_matches": true,
+      "generated_results": [
+        {
+          "source": "strong_cp_finite_gauge/finite_gauge_results.json",
+          "sha256_matches": true
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_finite_gauge/verify_ew_crossed.py",
+      "script_sha256_matches": true,
+      "stdout_sha256_matches": true,
+      "generated_results": [
+        {
+          "source": "strong_cp_finite_gauge/ew_crossed_results.json",
+          "sha256_matches": true
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_finite_gauge/verify_crossed_uv_fixture.py",
+      "script_sha256_matches": true,
+      "stdout_sha256_matches": true,
+      "generated_results": [
+        {
+          "source": "strong_cp_finite_gauge/crossed_uv_fixture_results.json",
+          "sha256_matches": true
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_topological/verify_first_radiative_order.py",
+      "script_sha256_matches": true,
+      "stdout_sha256_matches": true,
+      "generated_results": [
+        {
+          "source": "strong_cp_topological/first_radiative_order_results.json",
+          "sha256_matches": true
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_topological/verify_higher_order_obstruction.py",
+      "script_sha256_matches": true,
+      "stdout_sha256_matches": true,
+      "generated_results": [
+        {
+          "source": "strong_cp_topological/higher_order_obstruction_results.json",
+          "sha256_matches": true
+        }
+      ]
+    },
+    {
+      "script": "vacuum_dynamics/verify_mode_dynamics.py",
+      "script_sha256_matches": true,
+      "stdout_sha256_matches": false,
+      "generated_results": [
+        {
+          "source": "vacuum_dynamics/mode_dynamics_results.json",
+          "sha256_matches": false
+        }
+      ]
+    },
+    {
+      "script": "vacuum_dynamics/verify_coupled_evolution.py",
+      "script_sha256_matches": true,
+      "stdout_sha256_matches": false,
+      "generated_results": [
+        {
+          "source": "vacuum_dynamics/coupled_evolution_results.json",
+          "sha256_matches": false
+        }
+      ]
+    },
+    {
+      "script": "vacuum_dynamics/verify_kinetic_threshold.py",
+      "script_sha256_matches": true,
+      "stdout_sha256_matches": false,
+      "generated_results": [
+        {
+          "source": "vacuum_dynamics/kinetic_threshold_results.json",
+          "sha256_matches": false
+        }
+      ]
+    },
+    {
+      "script": "vacuum_dynamics/verify_raw_band.py",
+      "script_sha256_matches": true,
+      "stdout_sha256_matches": false,
+      "generated_results": [
+        {
+          "source": "vacuum_dynamics/raw_band_results.json",
+          "sha256_matches": false
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_quantum_quality/optional_quality_theta/verify_reference_scalar_theta.py",
+      "script_sha256_matches": true,
+      "stdout_sha256_matches": true,
+      "generated_results": [
+        {
+          "source": "strong_cp_quantum_quality/optional_quality_theta/reference_scalar_theta_results.json",
+          "sha256_matches": true
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_quantum_quality/optional_quality_theta/audit_direct_kernel.py",
+      "script_sha256_matches": true,
+      "stdout_sha256_matches": true,
+      "generated_results": [
+        {
+          "source": "strong_cp_quantum_quality/optional_quality_theta/direct_kernel_audit_results.json",
+          "sha256_matches": true
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_quantum_quality/audit_quality_derivatives.py",
+      "script_sha256_matches": true,
+      "stdout_sha256_matches": true,
+      "generated_results": [
+        {
+          "source": "strong_cp_quantum_quality/quality_derivative_audit_results.json",
+          "sha256_matches": true
+        }
+      ]
+    }
+  ],
+  "cross_host_result_comparison": {
+    "source_hashes_matching": 14,
+    "stdout_hashes_matching": 10,
+    "result_hashes_matching": 10,
+    "result_files_with_floating_point_differences": 4,
+    "differing_numeric_fields": 87,
+    "maximum_absolute_difference": "1.3416717046e-11",
+    "check_outcomes_and_exact_rational_fields_unchanged": true,
+    "interpretation": "All four differences are confined to ordinary floating-point numerical diagnostics. All 179 gravity checks still pass. Near-zero residuals can have large relative differences while remaining far below their gates. Byte identity is not claimed for these four cross-host results.",
+    "actual_artifact_comparison": {
+      "artifact_sha256": "9f437f779e7f06f7beb01ab625b000b82126197b1734874fc930ab3ad6378729",
+      "compared_from_actual_download": true,
+      "files": [
+        {
+          "script": "vacuum_dynamics/verify_mode_dynamics.py",
+          "retained_remote_result": "ci/round_009_remote_results/mode_dynamics_results.json",
+          "local_sha256": "8eed8cea38ee59c869b6c8dd22ed468a3c2d7428d031996b3e76aff68737407c",
+          "remote_sha256": "c0153e167ad2d66ac20e592b1b092b465e4856974a56409a41e7762016f804c9",
+          "differing_fields": 11,
+          "all_differences_numeric": true,
+          "differences": [
+            {
+              "path": "/exact_mode_results/0/last_six_fock_levels_probability",
+              "local": 5.254137899221366e-34,
+              "remote": 5.2541378992213005e-34,
+              "kind": "numeric",
+              "absolute_difference": "6.55E-48",
+              "relative_difference": "1.246636484545004719519678995E-14"
+            },
+            {
+              "path": "/exact_mode_results/0/particle_number_ODE",
+              "local": 0.020128421044818934,
+              "remote": 0.020128421044819156,
+              "kind": "numeric",
+              "absolute_difference": "2.22E-16",
+              "relative_difference": "1.102918105228827506465845696E-14"
+            },
+            {
+              "path": "/exact_mode_results/0/particle_number_fock",
+              "local": 0.020128421044883178,
+              "remote": 0.0201284210448832,
+              "kind": "numeric",
+              "absolute_difference": "2.2E-17",
+              "relative_difference": "1.092981906079144236553307058E-15"
+            },
+            {
+              "path": "/exact_mode_results/1/last_six_fock_levels_probability",
+              "local": 1.2521067480109566e-46,
+              "remote": 1.3105014831655798e-46,
+              "kind": "numeric",
+              "absolute_difference": "5.83947351546232E-48",
+              "relative_difference": "0.04455907597568519280474651772"
+            },
+            {
+              "path": "/exact_mode_results/1/particle_number_ODE",
+              "local": 0.0020694310968835117,
+              "remote": 0.0020694310968831786,
+              "kind": "numeric",
+              "absolute_difference": "3.331E-16",
+              "relative_difference": "1.609621120034566692276260221E-13"
+            },
+            {
+              "path": "/exact_mode_results/1/particle_number_fock",
+              "local": 0.0020694310969784973,
+              "remote": 0.002069431096978497,
+              "kind": "numeric",
+              "absolute_difference": "3E-19",
+              "relative_difference": "1.449673779610344717063477741E-16"
+            },
+            {
+              "path": "/exact_mode_results/2/particle_number_ODE",
+              "local": 0.3340923237907587,
+              "remote": 0.33409232379075826,
+              "kind": "numeric",
+              "absolute_difference": "4.4E-16",
+              "relative_difference": "1.317001225911347333473258730E-15"
+            },
+            {
+              "path": "/exact_mode_results/3/last_six_fock_levels_probability",
+              "local": 2.1958793862379206e-13,
+              "remote": 2.1958793861668963e-13,
+              "kind": "numeric",
+              "absolute_difference": "7.10243E-24",
+              "relative_difference": "3.234435390446559431950385053E-11"
+            },
+            {
+              "path": "/exact_mode_results/3/particle_number_ODE",
+              "local": 0.31359999999999955,
+              "remote": 0.31359999999999977,
+              "kind": "numeric",
+              "absolute_difference": "2.2E-16",
+              "relative_difference": "7.015306122448984736991097459E-16"
+            },
+            {
+              "path": "/exact_mode_results/3/particle_number_fock",
+              "local": 0.3135999999999944,
+              "remote": 0.3135999999999946,
+              "kind": "numeric",
+              "absolute_difference": "2E-16",
+              "relative_difference": "6.377551020408273082830070806E-16"
+            },
+            {
+              "path": "/exact_mode_results/3/vacuum_survival_probability",
+              "local": 0.8725060159497195,
+              "remote": 0.8725060159497184,
+              "kind": "numeric",
+              "absolute_difference": "1.1E-15",
+              "relative_difference": "1.260736292806708224657636851E-15"
+            }
+          ]
+        },
+        {
+          "script": "vacuum_dynamics/verify_coupled_evolution.py",
+          "retained_remote_result": "ci/round_009_remote_results/coupled_evolution_results.json",
+          "local_sha256": "97af538c3c71631205a866e719d1bbd31105af28ef23bc7375fc1c8c090cce64",
+          "remote_sha256": "79b6e2ad27dd6155317a72a98105c29058104c679e1318b1a727f1dada226e19",
+          "differing_fields": 35,
+          "all_differences_numeric": true,
+          "differences": [
+            {
+              "path": "/constant_shift_phase_residual",
+              "local": 1.6164483898612667e-15,
+              "remote": 1.5503001510320613e-15,
+              "kind": "numeric",
+              "absolute_difference": "6.61482388292054E-17",
+              "relative_difference": "0.04092196153251922801313777164"
+            },
+            {
+              "path": "/coupled_evolutions/0/full_state_error_vs_continuum_Born_Huang_H",
+              "local": 0.002486602136304224,
+              "remote": 0.0024866021363042236,
+              "kind": "numeric",
+              "absolute_difference": "4E-19",
+              "relative_difference": "1.608620833063829932977259134E-16"
+            },
+            {
+              "path": "/coupled_evolutions/0/full_state_error_vs_exact_compressed_H",
+              "local": 0.002486602512745076,
+              "remote": 0.0024866025127450756,
+              "kind": "numeric",
+              "absolute_difference": "4E-19",
+              "relative_difference": "1.608620589538540370311096386E-16"
+            },
+            {
+              "path": "/coupled_evolutions/0/full_state_error_vs_static_only_H",
+              "local": 0.0024883909357164046,
+              "remote": 0.002488390935716404,
+              "kind": "numeric",
+              "absolute_difference": "6E-19",
+              "relative_difference": "2.411196694972933421418605844E-16"
+            },
+            {
+              "path": "/coupled_evolutions/1/full_state_error_vs_continuum_Born_Huang_H",
+              "local": 0.0015737765038478478,
+              "remote": 0.0015737765038478482,
+              "kind": "numeric",
+              "absolute_difference": "4E-19",
+              "relative_difference": "2.541656957147402984110442806E-16"
+            },
+            {
+              "path": "/coupled_evolutions/1/full_state_error_vs_exact_compressed_H",
+              "local": 0.0015737799227611054,
+              "remote": 0.0015737799227611056,
+              "kind": "numeric",
+              "absolute_difference": "2E-19",
+              "relative_difference": "1.270825717798658909031005564E-16"
+            },
+            {
+              "path": "/coupled_evolutions/1/full_state_error_vs_static_only_H",
+              "local": 0.001576663723147741,
+              "remote": 0.0015766637231477412,
+              "kind": "numeric",
+              "absolute_difference": "2E-19",
+              "relative_difference": "1.268501311114767174797444718E-16"
+            },
+            {
+              "path": "/coupled_evolutions/2/energy_error",
+              "local": 1.3877787807814457e-16,
+              "remote": 1.1102230246251565e-16,
+              "kind": "numeric",
+              "absolute_difference": "2.775557561562892E-17",
+              "relative_difference": "0.2000000000000000432345564228"
+            },
+            {
+              "path": "/coupled_evolutions/2/full_state_error_vs_continuum_Born_Huang_H",
+              "local": 0.00032724533779542736,
+              "remote": 0.0003272453377954277,
+              "kind": "numeric",
+              "absolute_difference": "3.4E-19",
+              "relative_difference": "1.038975840849245887215555029E-15"
+            },
+            {
+              "path": "/coupled_evolutions/2/full_state_error_vs_exact_compressed_H",
+              "local": 0.0003272441541306122,
+              "remote": 0.0003272441541306117,
+              "kind": "numeric",
+              "absolute_difference": "5E-19",
+              "relative_difference": "1.527911174848477690600565051E-15"
+            },
+            {
+              "path": "/coupled_evolutions/2/full_state_error_vs_static_only_H",
+              "local": 0.0003404650797620816,
+              "remote": 0.00034046507976208726,
+              "kind": "numeric",
+              "absolute_difference": "5.66E-18",
+              "relative_difference": "1.662431872295137350946729150E-14"
+            },
+            {
+              "path": "/coupled_evolutions/2/geometry_purity",
+              "local": 0.9999998154438984,
+              "remote": 0.9999998154438985,
+              "kind": "numeric",
+              "absolute_difference": "1E-16",
+              "relative_difference": "1.000000184556135560960887036E-16"
+            },
+            {
+              "path": "/coupled_evolutions/2/norm_error",
+              "local": 3.1086244689504383e-15,
+              "remote": 2.886579864025407e-15,
+              "kind": "numeric",
+              "absolute_difference": "2.220446049250313E-16",
+              "relative_difference": "0.07142857142857142627367365950"
+            },
+            {
+              "path": "/coupled_evolutions/2/pure_state_trace_distance_vs_static_only_H",
+              "local": 0.00032783704772735433,
+              "remote": 0.0003278370480660052,
+              "kind": "numeric",
+              "absolute_difference": "3.3865087E-13",
+              "relative_difference": "1.032985356590380215176841868E-9"
+            },
+            {
+              "path": "/coupled_evolutions/3/energy_error",
+              "local": 8.104628079763643e-15,
+              "remote": 7.965850201685498e-15,
+              "kind": "numeric",
+              "absolute_difference": "1.38777878078145E-16",
+              "relative_difference": "0.01712328767123292953180272296"
+            },
+            {
+              "path": "/coupled_evolutions/3/excited_fast_probability",
+              "local": 3.3552232103772894e-9,
+              "remote": 3.3552217670873574e-9,
+              "kind": "numeric",
+              "absolute_difference": "1.4432899320E-15",
+              "relative_difference": "4.301621208198855990666379106E-7"
+            },
+            {
+              "path": "/coupled_evolutions/3/full_state_error_vs_continuum_Born_Huang_H",
+              "local": 0.00005795726250398132,
+              "remote": 0.00005795726250397175,
+              "kind": "numeric",
+              "absolute_difference": "9.57E-18",
+              "relative_difference": "1.651216704609296857483648649E-13"
+            },
+            {
+              "path": "/coupled_evolutions/3/full_state_error_vs_exact_compressed_H",
+              "local": 0.00005792485550581423,
+              "remote": 0.0000579248555058149,
+              "kind": "numeric",
+              "absolute_difference": "6.7E-19",
+              "relative_difference": "1.156670990629818210881625248E-14"
+            },
+            {
+              "path": "/coupled_evolutions/3/full_state_error_vs_static_only_H",
+              "local": 0.000110048435506441,
+              "remote": 0.00011004843550654596,
+              "kind": "numeric",
+              "absolute_difference": "1.0496E-16",
+              "relative_difference": "9.537618551038530034074349235E-13"
+            },
+            {
+              "path": "/coupled_evolutions/3/geometry_purity",
+              "local": 0.9999999933302695,
+              "remote": 0.9999999933302725,
+              "kind": "numeric",
+              "absolute_difference": "3.0E-15",
+              "relative_difference": "3.000000020009182633455795663E-15"
+            },
+            {
+              "path": "/coupled_evolutions/3/norm_error",
+              "local": 3.419486915845482e-14,
+              "remote": 3.552713678800501e-14,
+              "kind": "numeric",
+              "absolute_difference": "1.33226762955019E-15",
+              "relative_difference": "0.03750000000000005981343255101"
+            },
+            {
+              "path": "/coupled_evolutions/3/pure_state_trace_distance_vs_Born_Huang_H",
+              "local": 0.000057946878019269904,
+              "remote": 0.00005794686460774138,
+              "kind": "numeric",
+              "absolute_difference": "1.3411528524E-11",
+              "relative_difference": "2.314452302251740401321189014E-7"
+            },
+            {
+              "path": "/coupled_evolutions/3/pure_state_trace_distance_vs_compressed_H",
+              "local": 0.0000579244687724467,
+              "remote": 0.000057924455355729654,
+              "kind": "numeric",
+              "absolute_difference": "1.3416717046E-11",
+              "relative_difference": "2.316243433963440165531994588E-7"
+            },
+            {
+              "path": "/coupled_evolutions/3/pure_state_trace_distance_vs_static_only_H",
+              "local": 0.00006122572530282265,
+              "remote": 0.00006122571260952756,
+              "kind": "numeric",
+              "absolute_difference": "1.269329509E-11",
+              "relative_difference": "2.073196361042505972428282046E-7"
+            },
+            {
+              "path": "/regulator_comparisons/0/excited_probability",
+              "local": 1.0708791475799728e-7,
+              "remote": 1.0708791486901958e-7,
+              "kind": "numeric",
+              "absolute_difference": "1.1102230E-16",
+              "relative_difference": "1.036739767842081996111871200E-9"
+            },
+            {
+              "path": "/regulator_comparisons/0/expectation_v_over_1_plus_v",
+              "local": 0.5123211267036581,
+              "remote": 0.512321126703658,
+              "kind": "numeric",
+              "absolute_difference": "1E-16",
+              "relative_difference": "1.951900766681499710648966306E-16"
+            },
+            {
+              "path": "/regulator_comparisons/1/excited_probability",
+              "local": 1.0708791464697498e-7,
+              "remote": 1.0708791453595268e-7,
+              "kind": "numeric",
+              "absolute_difference": "1.1102230E-16",
+              "relative_difference": "1.036739769991740693019652666E-9"
+            },
+            {
+              "path": "/regulator_comparisons/3/excited_probability",
+              "local": 1.0869782829381336e-7,
+              "remote": 1.0869782873790257e-7,
+              "kind": "numeric",
+              "absolute_difference": "4.4408921E-16",
+              "relative_difference": "4.085538921580570404136029624E-9"
+            },
+            {
+              "path": "/regulator_comparisons/3/expectation_v_over_1_plus_v",
+              "local": 0.5123210020027488,
+              "remote": 0.5123210020027484,
+              "kind": "numeric",
+              "absolute_difference": "4E-16",
+              "relative_difference": "7.807604967126720398369228031E-16"
+            },
+            {
+              "path": "/unsubtracted_constant_shift_phase_residual",
+              "local": 4.61004319269789e-14,
+              "remote": 4.430960878611723e-14,
+              "kind": "numeric",
+              "absolute_difference": "1.79082314086167E-15",
+              "relative_difference": "0.03884612499289066917460488966"
+            },
+            {
+              "path": "/unsubtracted_coupled_evolutions/2/full_state_error_vs_unsubtracted_compressed_H",
+              "local": 0.0003914373164155432,
+              "remote": 0.0003914373164155434,
+              "kind": "numeric",
+              "absolute_difference": "2E-19",
+              "relative_difference": "5.109374901489547771067304822E-16"
+            },
+            {
+              "path": "/unsubtracted_coupled_evolutions/3/excited_fast_probability",
+              "local": 1.892753986876272e-8,
+              "remote": 1.8927542755342586e-8,
+              "kind": "numeric",
+              "absolute_difference": "2.886579866E-15",
+              "relative_difference": "1.525068469432049786080705213E-7"
+            },
+            {
+              "path": "/unsubtracted_coupled_evolutions/3/full_state_error_vs_unsubtracted_compressed_H",
+              "local": 0.0001375785777033013,
+              "remote": 0.00013757857770330464,
+              "kind": "numeric",
+              "absolute_difference": "3.34E-18",
+              "relative_difference": "2.427703539138835811474014371E-14"
+            },
+            {
+              "path": "/unsubtracted_coupled_evolutions/3/pure_state_trace_distance_vs_unsubtracted_compressed_H",
+              "local": 0.0001375779180378236,
+              "remote": 0.00013757792933550997,
+              "kind": "numeric",
+              "absolute_difference": "1.129768637E-11",
+              "relative_difference": "8.211845042709169695932824782E-8"
+            },
+            {
+              "path": "/unsubtracted_coupled_evolutions/3/volume_expectation",
+              "local": 1.0446017085445112,
+              "remote": 1.0446017085445078,
+              "kind": "numeric",
+              "absolute_difference": "3.4E-15",
+              "relative_difference": "3.254829062779695475312158575E-15"
+            }
+          ]
+        },
+        {
+          "script": "vacuum_dynamics/verify_kinetic_threshold.py",
+          "retained_remote_result": "ci/round_009_remote_results/kinetic_threshold_results.json",
+          "local_sha256": "db6a893b88c7845bc0b223f0bec3ac49c82110ee19d7903ac305f09e31bd1edd",
+          "remote_sha256": "7eb9a3487e82a8f33407389353c99639a94811ac0857b067eef5a9c39acbd9f2",
+          "differing_fields": 1,
+          "all_differences_numeric": true,
+          "differences": [
+            {
+              "path": "/Gaussian_state/direct_scaled_integrals/2/quadrature_error_estimate_scaled",
+              "local": 1.9970805470078764e-11,
+              "remote": 1.9970805503956892e-11,
+              "kind": "numeric",
+              "absolute_difference": "3.3878128E-20",
+              "relative_difference": "1.696382651830823601783705156E-9"
+            }
+          ]
+        },
+        {
+          "script": "vacuum_dynamics/verify_raw_band.py",
+          "retained_remote_result": "ci/round_009_remote_results/raw_band_results.json",
+          "local_sha256": "22c8cb82773985a1f8f841c500d0d20f672c2a65cda08f835709acfc70fbd182",
+          "remote_sha256": "bda63850e17567b55dc681b41694101dc66c531ccdb88fd097827f990823bfb8",
+          "differing_fields": 40,
+          "all_differences_numeric": true,
+          "differences": [
+            {
+              "path": "/raw_band_results/0/Sylvester_residual",
+              "local": 6.2472833482353636e-12,
+              "remote": 5.518127924821535e-12,
+              "kind": "numeric",
+              "absolute_difference": "7.291554234138286E-13",
+              "relative_difference": "0.1167155998486588888177735634"
+            },
+            {
+              "path": "/raw_band_results/0/observed_compression_gap",
+              "local": 64.24063430154177,
+              "remote": 64.24063430154189,
+              "kind": "numeric",
+              "absolute_difference": "1.2E-13",
+              "relative_difference": "1.867976574401909129338958603E-15"
+            },
+            {
+              "path": "/raw_band_results/0/principal_angle_sine",
+              "local": 0.000368816737857082,
+              "remote": 0.0003688167378571327,
+              "kind": "numeric",
+              "absolute_difference": "5.07E-17",
+              "relative_difference": "1.374666461575816241197520194E-13"
+            },
+            {
+              "path": "/raw_band_results/0/projection_distance",
+              "local": 0.00036881673785768186,
+              "remote": 0.0003688167378580409,
+              "kind": "numeric",
+              "absolute_difference": "3.5904E-16",
+              "relative_difference": "9.734916101833642724728540576E-13"
+            },
+            {
+              "path": "/raw_band_results/0/times/0/operator_transition_probability",
+              "local": 3.8470802614364207e-7,
+              "remote": 3.847080261436313e-7,
+              "kind": "numeric",
+              "absolute_difference": "1.077E-20",
+              "relative_difference": "2.799525683921838261163029216E-14"
+            },
+            {
+              "path": "/raw_band_results/0/times/0/packet_excited_probability",
+              "local": 2.3135507340145543e-8,
+              "remote": 2.3135507340099995e-8,
+              "kind": "numeric",
+              "absolute_difference": "4.5548E-20",
+              "relative_difference": "1.968748700010719644238168664E-12"
+            },
+            {
+              "path": "/raw_band_results/0/times/0/packet_state_error_vs_raw_compression",
+              "local": 0.0001521046600327466,
+              "remote": 0.0001521046600326451,
+              "kind": "numeric",
+              "absolute_difference": "1.015E-16",
+              "relative_difference": "6.673036840432638499051170162E-13"
+            },
+            {
+              "path": "/raw_band_results/0/times/1/operator_transition_probability",
+              "local": 3.582532137693458e-7,
+              "remote": 3.5825321376938695e-7,
+              "kind": "numeric",
+              "absolute_difference": "4.115E-20",
+              "relative_difference": "1.148628914365828459141451043E-13"
+            },
+            {
+              "path": "/raw_band_results/0/times/1/packet_excited_probability",
+              "local": 5.897590116934969e-8,
+              "remote": 5.8975901169340094e-8,
+              "kind": "numeric",
+              "absolute_difference": "9.596E-21",
+              "relative_difference": "1.627105276856223455866055920E-13"
+            },
+            {
+              "path": "/raw_band_results/0/times/1/packet_state_error_vs_raw_compression",
+              "local": 0.0002444892630544363,
+              "remote": 0.0002444892630602468,
+              "kind": "numeric",
+              "absolute_difference": "5.8105E-15",
+              "relative_difference": "2.376586982704505266435353491E-11"
+            },
+            {
+              "path": "/raw_band_results/0/times/2/operator_transition_probability",
+              "local": 4.0183214002355045e-7,
+              "remote": 4.018321400235335e-7,
+              "kind": "numeric",
+              "absolute_difference": "1.695E-20",
+              "relative_difference": "4.218179262367266043454321049E-14"
+            },
+            {
+              "path": "/raw_band_results/0/times/2/packet_excited_probability",
+              "local": 7.056263423911605e-8,
+              "remote": 7.056263423916051e-8,
+              "kind": "numeric",
+              "absolute_difference": "4.446E-20",
+              "relative_difference": "6.300785178924882583151357838E-13"
+            },
+            {
+              "path": "/raw_band_results/0/times/2/packet_state_error_vs_raw_compression",
+              "local": 0.00027796736960728125,
+              "remote": 0.000277967369654114,
+              "kind": "numeric",
+              "absolute_difference": "4.683275E-14",
+              "relative_difference": "1.684829052355169535197315317E-10"
+            },
+            {
+              "path": "/raw_band_results/1/Sylvester_residual",
+              "local": 9.08873017952795e-12,
+              "remote": 8.568386056424657e-12,
+              "kind": "numeric",
+              "absolute_difference": "5.20344123103293E-13",
+              "relative_difference": "0.05725157561342838832831528405"
+            },
+            {
+              "path": "/raw_band_results/1/observed_compression_gap",
+              "local": 98.13943593258836,
+              "remote": 98.13943593259052,
+              "kind": "numeric",
+              "absolute_difference": "2.16E-12",
+              "relative_difference": "2.200950086450108607039038487E-14"
+            },
+            {
+              "path": "/raw_band_results/1/principal_angle_sine",
+              "local": 0.00025817091299737584,
+              "remote": 0.0002581709129970632,
+              "kind": "numeric",
+              "absolute_difference": "3.1264E-16",
+              "relative_difference": "1.210980727341572391563183807E-12"
+            },
+            {
+              "path": "/raw_band_results/1/projection_distance",
+              "local": 0.00025817091299760244,
+              "remote": 0.00025817091299728883,
+              "kind": "numeric",
+              "absolute_difference": "3.1361E-16",
+              "relative_difference": "1.214737928292148105264500198E-12"
+            },
+            {
+              "path": "/raw_band_results/1/times/0/operator_transition_probability",
+              "local": 1.75462273223819e-7,
+              "remote": 1.7546227322369738e-7,
+              "kind": "numeric",
+              "absolute_difference": "1.2162E-19",
+              "relative_difference": "6.931404555830756642019084519E-13"
+            },
+            {
+              "path": "/raw_band_results/1/times/0/packet_excited_probability",
+              "local": 1.892751614277031e-8,
+              "remote": 1.8927516142775748e-8,
+              "kind": "numeric",
+              "absolute_difference": "5.438E-21",
+              "relative_difference": "2.873065836520538465667359795E-13"
+            },
+            {
+              "path": "/raw_band_results/1/times/0/packet_state_error_vs_raw_compression",
+              "local": 0.0001375785777031075,
+              "remote": 0.000137578577703153,
+              "kind": "numeric",
+              "absolute_difference": "4.55E-17",
+              "relative_difference": "3.307200929070023344707409462E-13"
+            },
+            {
+              "path": "/raw_band_results/1/times/1/operator_transition_probability",
+              "local": 1.9316224689214728e-7,
+              "remote": 1.931622468921146e-7,
+              "kind": "numeric",
+              "absolute_difference": "3.268E-20",
+              "relative_difference": "1.691841989094637940995100556E-13"
+            },
+            {
+              "path": "/raw_band_results/1/times/1/packet_excited_probability",
+              "local": 4.069766486050994e-8,
+              "remote": 4.069766486049927e-8,
+              "kind": "numeric",
+              "absolute_difference": "1.067E-20",
+              "relative_difference": "2.621772044310432546122360939E-13"
+            },
+            {
+              "path": "/raw_band_results/1/times/1/packet_state_error_vs_raw_compression",
+              "local": 0.00020273473620742915,
+              "remote": 0.0002027347362475332,
+              "kind": "numeric",
+              "absolute_difference": "4.010405E-14",
+              "relative_difference": "1.978153854751073571532071127E-10"
+            },
+            {
+              "path": "/raw_band_results/1/times/2/operator_transition_probability",
+              "local": 2.0461333024082384e-7,
+              "remote": 2.0461333024082217e-7,
+              "kind": "numeric",
+              "absolute_difference": "1.67E-21",
+              "relative_difference": "8.161736080608528173610706147E-15"
+            },
+            {
+              "path": "/raw_band_results/1/times/2/packet_excited_probability",
+              "local": 3.5676819106329264e-8,
+              "remote": 3.5676819106413134e-8,
+              "kind": "numeric",
+              "absolute_difference": "8.3870E-20",
+              "relative_difference": "2.350826169503542897529983718E-12"
+            },
+            {
+              "path": "/raw_band_results/1/times/2/packet_state_error_vs_raw_compression",
+              "local": 0.000196893024898461,
+              "remote": 0.00019689302509092395,
+              "kind": "numeric",
+              "absolute_difference": "1.9246295E-13",
+              "relative_difference": "9.775000912862293144965163196E-10"
+            },
+            {
+              "path": "/raw_band_results/2/Sylvester_residual",
+              "local": 2.380922150598624e-11,
+              "remote": 1.6919368152566015e-11,
+              "kind": "numeric",
+              "absolute_difference": "6.889853353420225E-12",
+              "relative_difference": "0.2893775149972014727412718075"
+            },
+            {
+              "path": "/raw_band_results/2/observed_compression_gap",
+              "local": 207.08175694713316,
+              "remote": 207.0817569471452,
+              "kind": "numeric",
+              "absolute_difference": "1.204E-11",
+              "relative_difference": "5.814128766095531114825465181E-14"
+            },
+            {
+              "path": "/raw_band_results/2/principal_angle_sine",
+              "local": 0.0001290851120089523,
+              "remote": 0.00012908511200909194,
+              "kind": "numeric",
+              "absolute_difference": "1.3964E-16",
+              "relative_difference": "1.081766888734346377246360113E-12"
+            },
+            {
+              "path": "/raw_band_results/2/projection_distance",
+              "local": 0.0001290851120094845,
+              "remote": 0.0001290851120093121,
+              "kind": "numeric",
+              "absolute_difference": "1.724E-16",
+              "relative_difference": "1.335552933380364950245803161E-12"
+            },
+            {
+              "path": "/raw_band_results/2/times/0/operator_transition_probability",
+              "local": 4.635057375454527e-8,
+              "remote": 4.63505737545516e-8,
+              "kind": "numeric",
+              "absolute_difference": "6.33E-21",
+              "relative_difference": "1.365678887497783691958399711E-13"
+            },
+            {
+              "path": "/raw_band_results/2/times/0/packet_excited_probability",
+              "local": 1.2643713327661378e-8,
+              "remote": 1.2643713327661087e-8,
+              "kind": "numeric",
+              "absolute_difference": "2.91E-22",
+              "relative_difference": "2.301539053114741084016122819E-14"
+            },
+            {
+              "path": "/raw_band_results/2/times/0/packet_state_error_vs_raw_compression",
+              "local": 0.00011244650365686035,
+              "remote": 0.00011244650365703969,
+              "kind": "numeric",
+              "absolute_difference": "1.7934E-16",
+              "relative_difference": "1.594891741116153917507616720E-12"
+            },
+            {
+              "path": "/raw_band_results/2/times/1/operator_transition_probability",
+              "local": 4.954009003936614e-8,
+              "remote": 4.954009003938705e-8,
+              "kind": "numeric",
+              "absolute_difference": "2.091E-20",
+              "relative_difference": "4.220823979806136703953842299E-13"
+            },
+            {
+              "path": "/raw_band_results/2/times/1/packet_excited_probability",
+              "local": 7.89584353737424e-9,
+              "remote": 7.895843537398122e-9,
+              "kind": "numeric",
+              "absolute_difference": "2.3882E-20",
+              "relative_difference": "3.024629336547076074523689612E-12"
+            },
+            {
+              "path": "/raw_band_results/2/times/1/packet_state_error_vs_raw_compression",
+              "local": 0.00008935336819033966,
+              "remote": 0.0000893533682315235,
+              "kind": "numeric",
+              "absolute_difference": "4.118384E-14",
+              "relative_difference": "4.609097655198465255687487117E-10"
+            },
+            {
+              "path": "/raw_band_results/2/times/2/operator_transition_probability",
+              "local": 4.5668908479766926e-8,
+              "remote": 4.566890847978177e-8,
+              "kind": "numeric",
+              "absolute_difference": "1.4844E-20",
+              "relative_difference": "3.250351386561304654660519566E-13"
+            },
+            {
+              "path": "/raw_band_results/2/times/2/packet_excited_probability",
+              "local": 9.736544914891443e-9,
+              "remote": 9.73654491491197e-9,
+              "kind": "numeric",
+              "absolute_difference": "2.0527E-20",
+              "relative_difference": "2.108242726694758805745306791E-12"
+            },
+            {
+              "path": "/raw_band_results/2/times/2/packet_state_error_vs_raw_compression",
+              "local": 0.00010225488566749843,
+              "remote": 0.0001022548859413396,
+              "kind": "numeric",
+              "absolute_difference": "2.7384117E-13",
+              "relative_difference": "2.678025284357502822804231170E-9"
+            },
+            {
+              "path": "/regulator/cross_coupling_observed_norm",
+              "local": 0.369917506778267,
+              "remote": 0.3699175067782672,
+              "kind": "numeric",
+              "absolute_difference": "2E-16",
+              "relative_difference": "5.406610834449700589144780787E-16"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "runner_summaries": [
+    {
+      "recorded_utc": "2026-12-12T15:22:06.902507+00:00",
+      "status": "all included scripts passed",
+      "scope": "Reproducibility of stated calculations only. No official checker verdict, Lean formalization, novelty certification or full landmark solution is implied.",
+      "scripts": [
+        {
+          "script": "strong_cp/explore_sector_cutoffs.py",
+          "exit_code": 0,
+          "elapsed_seconds": 3.154,
+          "script_sha256": "150706bedbb9d6f8fca12a97904056456fc456cd9985e2e499b9db30acab5ff9",
+          "stdout_file": "verification/strong_cp__explore_sector_cutoffs.py.stdout.txt",
+          "stdout_sha256": "fe4543123cdcbde1ff1f5735e5cbf641fea552d4cfc06414ef6ddec06c2a7bc3"
+        },
+        {
+          "script": "strong_cp/explore_flavor_transport.py",
+          "exit_code": 0,
+          "elapsed_seconds": 8.343,
+          "script_sha256": "94fd2833987c5f84e42c86a9dd6d3fe547bca31fde5010db645fd917c1c83f9b",
+          "stdout_file": "verification/strong_cp__explore_flavor_transport.py.stdout.txt",
+          "stdout_sha256": "48cc3380328476fb7e71f430bf1e04dc1c2fd8a1dc8bcca7a3122cf050c2b3f9"
+        },
+        {
+          "script": "measurement/verify.py",
+          "exit_code": 0,
+          "elapsed_seconds": 2.94,
+          "script_sha256": "44902f1782dec62b1694ec8dd72f9140134731163e20d7f67e4fd866f9e2f845",
+          "stdout_file": "verification/measurement__verify.py.stdout.txt",
+          "stdout_sha256": "382f7845100a5eeb97623c3e209f6f495bf72150ec01cce6be0f6a8123ecdd30"
+        },
+        {
+          "script": "measurement/audit_record_rates.py",
+          "exit_code": 0,
+          "elapsed_seconds": 2.399,
+          "script_sha256": "0d48dc02f20f833cc45df3974ffbb4a860ead7261b59067789e68ff2769c0663",
+          "stdout_file": "verification/measurement__audit_record_rates.py.stdout.txt",
+          "stdout_sha256": "aa92288e91fd40c984417144cdefb1e21d0397596412994ba856c66a672f1bd6"
+        },
+        {
+          "script": "measurement/verify_cycle_tradeoff.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.743,
+          "script_sha256": "0cab060839b7fad087e985409caf2d74cbc4235478fd6c27a6bab83e2505a6a8",
+          "stdout_file": "verification/measurement__verify_cycle_tradeoff.py.stdout.txt",
+          "stdout_sha256": "3f0d833e206d7c67407f982119206abac3eefddcd60469e653ed362ab150ce9e"
+        },
+        {
+          "script": "glass/verify_resolvent.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.914,
+          "script_sha256": "9e90667238b15952211d03ccd9fc802ca2fd3f5b57f2a719497e6580fe1ed149",
+          "stdout_file": "verification/glass__verify_resolvent.py.stdout.txt",
+          "stdout_sha256": "6202de4bce8d5646e08e9862cec8cb9915b43a517d546de94b8b6a7bd96273aa"
+        },
+        {
+          "script": "glass/analyze_published_clocks.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.119,
+          "script_sha256": "2c38afcfc38109533aa2d2769df588bb3730d65d79d69bd23e5f93adf4afe93e",
+          "stdout_file": "verification/glass__analyze_published_clocks.py.stdout.txt",
+          "stdout_sha256": "cdcb2a7209ca4e08127441482da243072f7969a72032a3801aff23848d511a10"
+        },
+        {
+          "script": "vacuum_energy/verify_vacuum_leads.py",
+          "exit_code": 0,
+          "elapsed_seconds": 3.022,
+          "script_sha256": "fbf005725d04a793556c27a952d78e14e1bf6dad2975d5eb84075f23ad4e2528",
+          "stdout_file": "verification/vacuum_energy__verify_vacuum_leads.py.stdout.txt",
+          "stdout_sha256": "8a0b309b30aba27c8522c5c07a982cf428b87d8831baaabd323b72c10f08aa28"
+        },
+        {
+          "script": "vacuum_energy/audit_two_threshold.py",
+          "exit_code": 0,
+          "elapsed_seconds": 0.124,
+          "script_sha256": "6ccfc54066d904e262feee0ae1abca99dab42ed3d884231fd4abe350c0dc51db",
+          "stdout_file": "verification/vacuum_energy__audit_two_threshold.py.stdout.txt",
+          "stdout_sha256": "141e4ea19c9acd103ca6b4af1440173e070016bca5ab4a1737b12effaad52f17"
+        },
+        {
+          "script": "yang_mills/verify_transfer.py",
+          "exit_code": 0,
+          "elapsed_seconds": 0.949,
+          "script_sha256": "68d1d7e305dd8fc5445f614ac658bd5c1431a2939b3e1c2ee5b74ccd6dea8eb6",
+          "stdout_file": "verification/yang_mills__verify_transfer.py.stdout.txt",
+          "stdout_sha256": "1ad21b4f3aa53983e84f4f4aa4bdd2fda6ae71b7dc01204a76902b98be4d662d"
+        }
+      ]
+    },
+    {
+      "recorded_utc": "2026-12-12T15:22:11.814487+00:00",
+      "status": "all included scripts passed",
+      "scope": "Reproducibility of stated calculations only. No official verdict, Lean formalization, novelty certification or full landmark solution is implied.",
+      "scripts": [
+        {
+          "script": "measurement/verify_energy_outcomes.py",
+          "exit_code": 0,
+          "elapsed_seconds": 2.993,
+          "script_sha256": "0ea05d462b31e96afb4474e924fef8a13f37937c5da7f4ce9266718a3269d9a8",
+          "stdout_file": "verification/measurement__verify_energy_outcomes.py.stdout.txt",
+          "stdout_sha256": "4cd9c7a0c0e85ea7acc67466cb6db7582e228c2d83d266eea43d5e3f67704b7a"
+        },
+        {
+          "script": "measurement/verify_zero_mode.py",
+          "exit_code": 0,
+          "elapsed_seconds": 2.983,
+          "script_sha256": "f27b5d657cf9e341289410c86c04cd9c6add6e7b456ab8d6770254cd766f78f3",
+          "stdout_file": "verification/measurement__verify_zero_mode.py.stdout.txt",
+          "stdout_sha256": "8c8b6548e6942306f0ac547d7b20a601be4905329bd4503b0f20b54f13ef64bf"
+        },
+        {
+          "script": "measurement/verify_source_span.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.155,
+          "script_sha256": "5b2877651a50039b5dd582e98097a3980ea20f264717eec41da13fc9b9178a61",
+          "stdout_file": "verification/measurement__verify_source_span.py.stdout.txt",
+          "stdout_sha256": "8b64d7c2babfc2e526918bc929f36cac31d2c863d62ddc064ecc60b2d956fb9e"
+        },
+        {
+          "script": "strong_cp/verify_uv_leads.py",
+          "exit_code": 0,
+          "elapsed_seconds": 0.719,
+          "script_sha256": "56bbfb5b411d8b45a925c29df2c5727d45067c793667cf848a1c2b11f1b31f47",
+          "stdout_file": "verification/strong_cp__verify_uv_leads.py.stdout.txt",
+          "stdout_sha256": "3136b88b516d771cacb972cea2d8ad60749e84bec8aebe01d3972a7e4b505f5e"
+        },
+        {
+          "script": "strong_cp/verify_soft_threshold.py",
+          "exit_code": 0,
+          "elapsed_seconds": 0.745,
+          "script_sha256": "969dba24f34b04e955d051a0a3cce15013700aafdcfb334472db43bcaa471b3d",
+          "stdout_file": "verification/strong_cp__verify_soft_threshold.py.stdout.txt",
+          "stdout_sha256": "7d30252169a4f41e9ceddc7d93c0cb8d4bb47d8a8879652f9c5135e3ea544ab3"
+        },
+        {
+          "script": "vacuum_energy/verify_action_compatibility.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.242,
+          "script_sha256": "6923020eda45a2f647ca52a081a86a8a6ef461c90814a675cfdf65b369be6f2a",
+          "stdout_file": "verification/vacuum_energy__verify_action_compatibility.py.stdout.txt",
+          "stdout_sha256": "4aab47c12fb312eb714140b949d6aeb354e5853de4796706130c81c067d08cb8"
+        },
+        {
+          "script": "vacuum_energy/verify_radion_matter.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.376,
+          "script_sha256": "8b2dbcbb17605433c496656aec7b347cbfa552ecc3e24afd3507a8ce26cd4401",
+          "stdout_file": "verification/vacuum_energy__verify_radion_matter.py.stdout.txt",
+          "stdout_sha256": "ed8e04589b97ff5c2cb7f888f8a4733c0577f06fc741c15ad9c41c6001bdd7f5"
+        },
+        {
+          "script": "vacuum_energy/verify_softened_scalar.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.854,
+          "script_sha256": "c4b1eb242ef9d8efa6240f00fe8e89076c46a4e141a4d8fb742055a0f7abcdb5",
+          "stdout_file": "verification/vacuum_energy__verify_softened_scalar.py.stdout.txt",
+          "stdout_sha256": "4febb21f4bc89de2fd8c6b65c79e4850c77b3ff1a65e8450c7642908e905b31d"
+        }
+      ]
+    },
+    {
+      "recorded_utc": "2026-12-12T15:22:16.210660+00:00",
+      "status": "all included scripts passed",
+      "scope": "Reproduction of explicitly scoped calculations. No official verdict, full landmark solution, Lean certificate or novelty certification is implied.",
+      "scripts": [
+        {
+          "script": "measurement/verify_measurement_003.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.458,
+          "script_sha256": "81b2a141bbe1d5b2486b1095a5cab54e608cecb8a7b38ccbee853ec33ee18f26",
+          "stdout_file": "verification/measurement__verify_measurement_003.py.stdout.txt",
+          "stdout_sha256": "b5d164cb3ba6ec219514737d15669dd75d5e1dd668a938bc64a3ca06620e1855",
+          "generated_results": [
+            {
+              "source": "measurement/RESULTS.json",
+              "captured_file": "verification/measurement__verify_measurement_003.py__RESULTS.json",
+              "sha256": "d901beaba7928b4ab11b945faaf92ea3e0c753ef280ede2a0435a1ffe90e8916"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp/verify_flavor_protection.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.267,
+          "script_sha256": "720baef474db8409ca83dc79b0a47d92f76806d899f1ab5ab3dc041993cbde50",
+          "stdout_file": "verification/strong_cp__verify_flavor_protection.py.stdout.txt",
+          "stdout_sha256": "1b43426d3a44b249ebb3c1f039d3e046e0d54fd1431f44678599e26d1fa5fa0c",
+          "generated_results": [
+            {
+              "source": "strong_cp/flavor_results.json",
+              "captured_file": "verification/strong_cp__verify_flavor_protection.py__flavor_results.json",
+              "sha256": "1b43426d3a44b249ebb3c1f039d3e046e0d54fd1431f44678599e26d1fa5fa0c"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp/verify_consistency_window.py",
+          "exit_code": 0,
+          "elapsed_seconds": 0.39,
+          "script_sha256": "7bc8f3867f1ea05f4d2b373495e64166e53c750ff80506e2b1c21b63591dbad2",
+          "stdout_file": "verification/strong_cp__verify_consistency_window.py.stdout.txt",
+          "stdout_sha256": "fb1dea6f34abcd03b5fe490108fa3ee3b07040bf392aa53947e286bb8e816745",
+          "generated_results": [
+            {
+              "source": "strong_cp/window_results.json",
+              "captured_file": "verification/strong_cp__verify_consistency_window.py__window_results.json",
+              "sha256": "fb1dea6f34abcd03b5fe490108fa3ee3b07040bf392aa53947e286bb8e816745"
+            }
+          ]
+        },
+        {
+          "script": "vacuum_quantum/verify_quantum_spectrum.py",
+          "exit_code": 0,
+          "elapsed_seconds": 3.945,
+          "script_sha256": "7606fea81db6dbb38350fa0f9d6cb5852f8412600b7149903842f81074dba88a",
+          "stdout_file": "verification/vacuum_quantum__verify_quantum_spectrum.py.stdout.txt",
+          "stdout_sha256": "dbb86427a6d179fcd90d8115143d50c9a3e9891bb5caa7a7c02ea68ff9b374ae",
+          "generated_results": [
+            {
+              "source": "vacuum_quantum/quantum_spectrum_results.json",
+              "captured_file": "verification/vacuum_quantum__verify_quantum_spectrum.py__quantum_spectrum_results.json",
+              "sha256": "61a4478c73c7f4abf05b9dcb6c051e06629efed4c5d25da8b9a0f50a67daef9d"
+            }
+          ]
+        },
+        {
+          "script": "vacuum_quantum/verify_leading_branch.py",
+          "exit_code": 0,
+          "elapsed_seconds": 0.934,
+          "script_sha256": "68b047a21ebd01e9c29394b67d8fb69bb736cb342d8692e63f00296ead4e9d19",
+          "stdout_file": "verification/vacuum_quantum__verify_leading_branch.py.stdout.txt",
+          "stdout_sha256": "6d5e31f8e0a9480a645404986ee72dc09b6cb90362f8730bdfaf04eb4afd4f47",
+          "generated_results": [
+            {
+              "source": "vacuum_quantum/leading_branch_results.json",
+              "captured_file": "verification/vacuum_quantum__verify_leading_branch.py__leading_branch_results.json",
+              "sha256": "df5aef7d19d10ccfabbbd89cc56e87ca30f703f79dff16801037e02b456d635f"
+            }
+          ]
+        },
+        {
+          "script": "global_response/verify_global_response.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.739,
+          "script_sha256": "a0558e5d54aa2a727843fd3623767a7a6d44e74c69e766c19f5038eea7e0a04b",
+          "stdout_file": "verification/global_response__verify_global_response.py.stdout.txt",
+          "stdout_sha256": "4f821911cf9213433580e62a562ecce9f0972c69c92eed243a02dec9f02ba672",
+          "generated_results": [
+            {
+              "source": "global_response/global_response_results.json",
+              "captured_file": "verification/global_response__verify_global_response.py__global_response_results.json",
+              "sha256": "4f821911cf9213433580e62a562ecce9f0972c69c92eed243a02dec9f02ba672"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "recorded_utc": "2026-12-12T15:22:22.876030+00:00",
+      "status": "all included scripts passed",
+      "scope": "Reproduction of explicitly scoped calculations. No official verdict, full landmark solution, Lean certificate or novelty certification is implied.",
+      "scripts": [
+        {
+          "script": "measurement/verify_bell_completion.py",
+          "exit_code": 0,
+          "elapsed_seconds": 6.599,
+          "script_sha256": "4516da16d25b6179aa8adaacb326aadac99c7ab233b48315cddc11062526a055",
+          "stdout_file": "verification/measurement__verify_bell_completion.py.stdout.txt",
+          "stdout_sha256": "8e65bb8993dffb8c4478d094d65dc25d4a3b4d898af9e628771c632054cebd32",
+          "generated_results": [
+            {
+              "source": "measurement/BELL_RESULTS.json",
+              "captured_file": "verification/measurement__verify_bell_completion.py__BELL_RESULTS.json",
+              "sha256": "5184f18679198e1564e71b45c32e10c3ef782e80efd6d609aa78dc2015b8b228"
+            }
+          ]
+        },
+        {
+          "script": "measurement/verify_feedback.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.173,
+          "script_sha256": "66cb51839ca93a08b20dc51ae963292b4b07856e28b0aab28e321e8a1010579d",
+          "stdout_file": "verification/measurement__verify_feedback.py.stdout.txt",
+          "stdout_sha256": "68513a517964a03dfdff4131ce7b42a0c34f5a3826377a07b594831075af7303",
+          "generated_results": [
+            {
+              "source": "measurement/FEEDBACK_RESULTS.json",
+              "captured_file": "verification/measurement__verify_feedback.py__FEEDBACK_RESULTS.json",
+              "sha256": "68513a517964a03dfdff4131ce7b42a0c34f5a3826377a07b594831075af7303"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_uv/verify_gauged_embedding.py",
+          "exit_code": 0,
+          "elapsed_seconds": 0.672,
+          "script_sha256": "30bea6be7cbbfb1d47ff6f8cea174cb9b6c49083a183c5b4f62bee5b94545dcb",
+          "stdout_file": "verification/strong_cp_uv__verify_gauged_embedding.py.stdout.txt",
+          "stdout_sha256": "5cf937af5b9c29152751acea3ea0d1af544c675a758a6e763fe76eef68623bd6",
+          "generated_results": [
+            {
+              "source": "strong_cp_uv/embedding_results.json",
+              "captured_file": "verification/strong_cp_uv__verify_gauged_embedding.py__embedding_results.json",
+              "sha256": "5cf937af5b9c29152751acea3ea0d1af544c675a758a6e763fe76eef68623bd6"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_thresholds/verify_portal_cancellation.py",
+          "exit_code": 0,
+          "elapsed_seconds": 0.692,
+          "script_sha256": "8949e9b3d20b05386d13bad38447539cf6e59f0a3b7552de33a88a13affc4e27",
+          "stdout_file": "verification/strong_cp_thresholds__verify_portal_cancellation.py.stdout.txt",
+          "stdout_sha256": "f58f9a8877357580bd9a95d455be97c19ae24da555616d9bdc665116afa6286f",
+          "generated_results": [
+            {
+              "source": "strong_cp_thresholds/portal_results.json",
+              "captured_file": "verification/strong_cp_thresholds__verify_portal_cancellation.py__portal_results.json",
+              "sha256": "f58f9a8877357580bd9a95d455be97c19ae24da555616d9bdc665116afa6286f"
+            }
+          ]
+        },
+        {
+          "script": "vacuum/verify_global_completion.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.364,
+          "script_sha256": "83f0be640b9d631193888ae011b5a804bf7240982500fd98f912d9e068316a3c",
+          "stdout_file": "verification/vacuum__verify_global_completion.py.stdout.txt",
+          "stdout_sha256": "6fdaddaeae5bfab09b6c64b03319570220f8396ecc35e10c645e75852e7b0977",
+          "generated_results": [
+            {
+              "source": "vacuum/global_completion_results.json",
+              "captured_file": "verification/vacuum__verify_global_completion.py__global_completion_results.json",
+              "sha256": "d91411f078f73aa8b65170bf2b47c091db6724b90cf4b5c6504b50fdbf33dfc3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "recorded_utc": "2026-12-12T15:22:29.905262+00:00",
+      "status": "all included scripts passed",
+      "scope": "Reproduction of explicitly scoped calculations. No official verdict, full landmark solution, Lean certificate or novelty certification is implied.",
+      "scripts": [
+        {
+          "script": "strong_cp_quality/verify_quality.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.198,
+          "script_sha256": "a95e5168e222dfd73790144cfaf667e2f028df138089f95d7a9a4f674b13e416",
+          "stdout_file": "verification/strong_cp_quality__verify_quality.py.stdout.txt",
+          "stdout_sha256": "abd74168955549c1e7b820f75a0ec44dac0443493b29dd918ef3ab6e33324dd2",
+          "generated_results": [
+            {
+              "source": "strong_cp_quality/quality_results.json",
+              "captured_file": "verification/strong_cp_quality__verify_quality.py__quality_results.json",
+              "sha256": "abd74168955549c1e7b820f75a0ec44dac0443493b29dd918ef3ab6e33324dd2"
+            },
+            {
+              "source": "strong_cp_quality/operator_catalogue.json",
+              "captured_file": "verification/strong_cp_quality__verify_quality.py__operator_catalogue.json",
+              "sha256": "edb2166f36ed2f65c3bab22dc5483f9fad9db3f14e562207abb2aae0499a04f3"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_uv_loops/verify_uv_loops.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.656,
+          "script_sha256": "20d212c17785d0e46cf8605cf7e8bf148d3affac08b314808334b4087e67a086",
+          "stdout_file": "verification/strong_cp_uv_loops__verify_uv_loops.py.stdout.txt",
+          "stdout_sha256": "52e090b9c0a5b0d5a739b9babd96b42e6f33a682480410da2eb7a1807fa65a9b",
+          "generated_results": [
+            {
+              "source": "strong_cp_uv_loops/uv_loop_results.json",
+              "captured_file": "verification/strong_cp_uv_loops__verify_uv_loops.py__uv_loop_results.json",
+              "sha256": "52e090b9c0a5b0d5a739b9babd96b42e6f33a682480410da2eb7a1807fa65a9b"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_electroweak/verify_massive_kernel.py",
+          "exit_code": 0,
+          "elapsed_seconds": 6.597,
+          "script_sha256": "7a6ffe42484a09656ede790b52fbca9c248da008aed320107167f046641c2c70",
+          "stdout_file": "verification/strong_cp_electroweak__verify_massive_kernel.py.stdout.txt",
+          "stdout_sha256": "94ffeb4c697b018971fbec5026f67191838d0b59fae2f0a70553664f8185180a",
+          "generated_results": [
+            {
+              "source": "strong_cp_electroweak/kernel_results.json",
+              "captured_file": "verification/strong_cp_electroweak__verify_massive_kernel.py__kernel_results.json",
+              "sha256": "94ffeb4c697b018971fbec5026f67191838d0b59fae2f0a70553664f8185180a"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_electroweak/verify_neutral_factorization.py",
+          "exit_code": 0,
+          "elapsed_seconds": 0.928,
+          "script_sha256": "3bbdbe696582a6f8f605310b6e9f0a4780ae61548ea4dd2b93d8872d4403f78b",
+          "stdout_file": "verification/strong_cp_electroweak__verify_neutral_factorization.py.stdout.txt",
+          "stdout_sha256": "056b33a145e3fe5534e4d3a23da9a812514bf9624d494ebd429b5ab93d8c0ef1",
+          "generated_results": [
+            {
+              "source": "strong_cp_electroweak/neutral_factorization_results.json",
+              "captured_file": "verification/strong_cp_electroweak__verify_neutral_factorization.py__neutral_factorization_results.json",
+              "sha256": "056b33a145e3fe5534e4d3a23da9a812514bf9624d494ebd429b5ab93d8c0ef1"
+            }
+          ]
+        },
+        {
+          "script": "vacuum_control/verify_corrected_saddle.py",
+          "exit_code": 0,
+          "elapsed_seconds": 5.314,
+          "script_sha256": "26c5b358efe51d57f54a2c5564076e381b0c3b650ee9855948dca904e13248ff",
+          "stdout_file": "verification/vacuum_control__verify_corrected_saddle.py.stdout.txt",
+          "stdout_sha256": "7a98143390c77f1bdc8c458d4bcc5d733214ec553da2bc6ab0e74812ee30ead9",
+          "generated_results": [
+            {
+              "source": "vacuum_control/corrected_saddle_results.json",
+              "captured_file": "verification/vacuum_control__verify_corrected_saddle.py__corrected_saddle_results.json",
+              "sha256": "d1204b5d18509c71f5dcf30eadd9786044d8ec4c9d8d6827d5883b8c5247de47"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "recorded_utc": "2026-12-12T15:22:39.997736+00:00",
+      "status": "all included scripts passed",
+      "scope": "Reproduction of explicitly scoped calculations. No official verdict, full landmark solution, Lean certificate or novelty certification is implied.",
+      "scripts": [
+        {
+          "script": "strong_cp_matching/verify_portal_vacuum.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.96,
+          "script_sha256": "b16b0dffc334f4b94cd7234ba613f2608914a54f69c71894eb7c9c94f57a8ba1",
+          "stdout_file": "verification/strong_cp_matching__verify_portal_vacuum.py.stdout.txt",
+          "stdout_sha256": "459f73d53e8d9c9ab4849423c84bcfb46f1071d050867828d151fea496c1acea",
+          "generated_results": [
+            {
+              "source": "strong_cp_matching/portal_vacuum_results.json",
+              "captured_file": "verification/strong_cp_matching__verify_portal_vacuum.py__portal_vacuum_results.json",
+              "sha256": "459f73d53e8d9c9ab4849423c84bcfb46f1071d050867828d151fea496c1acea"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_matching/verify_decoupling_residual.py",
+          "exit_code": 0,
+          "elapsed_seconds": 0.782,
+          "script_sha256": "cd28ed1361c03e62261846a770f6b0e588b36387768b9a4651ead26b5ee03a24",
+          "stdout_file": "verification/strong_cp_matching__verify_decoupling_residual.py.stdout.txt",
+          "stdout_sha256": "8e14bc75235741149416bf60b836becd3495ec4d11ef1bbe7446af772a47f772",
+          "generated_results": [
+            {
+              "source": "strong_cp_matching/decoupling_residual_results.json",
+              "captured_file": "verification/strong_cp_matching__verify_decoupling_residual.py__decoupling_residual_results.json",
+              "sha256": "8e14bc75235741149416bf60b836becd3495ec4d11ef1bbe7446af772a47f772"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_spectrum/compute_spectrum.py",
+          "exit_code": 0,
+          "elapsed_seconds": 8.145,
+          "script_sha256": "3139782859d214281596c7217a7396bbccb70f4a3c15c975824be446c7bd363b",
+          "stdout_file": "verification/strong_cp_spectrum__compute_spectrum.py.stdout.txt",
+          "stdout_sha256": "3c0afbfcd183f02610445e9eb471340e4021b2da764368f9cf0b89d00528b3c0",
+          "generated_results": [
+            {
+              "source": "strong_cp_spectrum/spectrum_results.json",
+              "captured_file": "verification/strong_cp_spectrum__compute_spectrum.py__spectrum_results.json",
+              "sha256": "5dd575e9525e1404434eded5fe59efb88b11b34ba170fd4818f0f7db1948f921"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_spectrum/verify_homothety.py",
+          "exit_code": 0,
+          "elapsed_seconds": 2.468,
+          "script_sha256": "9da08a7f65e896634fb2b24986f63b68bacae9b6c62b3cb80457df5622abe563",
+          "stdout_file": "verification/strong_cp_spectrum__verify_homothety.py.stdout.txt",
+          "stdout_sha256": "a56374264fd8c2d664ca349dee1a42293b956380219a351e11a011fba9a0f0e1",
+          "generated_results": [
+            {
+              "source": "strong_cp_spectrum/homothety_results.json",
+              "captured_file": "verification/strong_cp_spectrum__verify_homothety.py__homothety_results.json",
+              "sha256": "a56374264fd8c2d664ca349dee1a42293b956380219a351e11a011fba9a0f0e1"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_spectrum/verify_zero_mixing_continuation.py",
+          "exit_code": 0,
+          "elapsed_seconds": 4.803,
+          "script_sha256": "3e5c053e01d02d3c3eee19fd665e69f6f872c61b4b6b530dcc77d461d65206a4",
+          "stdout_file": "verification/strong_cp_spectrum__verify_zero_mixing_continuation.py.stdout.txt",
+          "stdout_sha256": "41e987ca30d6a2c2e20cbf1ca2e07a90d8a426e368cd90ba8136d29307c46ac0",
+          "generated_results": [
+            {
+              "source": "strong_cp_spectrum/zero_mixing_continuation_results.json",
+              "captured_file": "verification/strong_cp_spectrum__verify_zero_mixing_continuation.py__zero_mixing_continuation_results.json",
+              "sha256": "41e987ca30d6a2c2e20cbf1ca2e07a90d8a426e368cd90ba8136d29307c46ac0"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_spectrum/verify_charge_audit.py",
+          "exit_code": 0,
+          "elapsed_seconds": 0.939,
+          "script_sha256": "b8924be9cab4bd932476eda4f1083c4f808e6aac0bac6481c701dace6d2125ff",
+          "stdout_file": "verification/strong_cp_spectrum__verify_charge_audit.py.stdout.txt",
+          "stdout_sha256": "4e228979e54b089ae04d78d6a3cc9347b65bc585ff264ff309ea6a3bf9157bbe",
+          "generated_results": [
+            {
+              "source": "strong_cp_spectrum/charge_audit_results.json",
+              "captured_file": "verification/strong_cp_spectrum__verify_charge_audit.py__charge_audit_results.json",
+              "sha256": "4e228979e54b089ae04d78d6a3cc9347b65bc585ff264ff309ea6a3bf9157bbe"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_gauge/verify_charge_resolvent.py",
+          "exit_code": 0,
+          "elapsed_seconds": 3.419,
+          "script_sha256": "6331f231c15350d3c96ad4be16b31426ca9fd759a82586559f46521385505fe8",
+          "stdout_file": "verification/strong_cp_gauge__verify_charge_resolvent.py.stdout.txt",
+          "stdout_sha256": "4dba96c29f9cd394769fe6d2a5f20e0b0a66e9278f73771b207d612822c39b53",
+          "generated_results": [
+            {
+              "source": "strong_cp_gauge/charge_resolvent_results.json",
+              "captured_file": "verification/strong_cp_gauge__verify_charge_resolvent.py__charge_resolvent_results.json",
+              "sha256": "4dba96c29f9cd394769fe6d2a5f20e0b0a66e9278f73771b207d612822c39b53"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_deformation/verify_dilated_quality.py",
+          "exit_code": 0,
+          "elapsed_seconds": 0.765,
+          "script_sha256": "778bcc2dd83a6c4b6026fc01a3f8bd5180717ae3efa2967cd60b937391920b65",
+          "stdout_file": "verification/strong_cp_deformation__verify_dilated_quality.py.stdout.txt",
+          "stdout_sha256": "eddd29e7142eb4ee5e6af4ceb6928ba4b0657c39658593f950fce654e9dfd0ed",
+          "generated_results": [
+            {
+              "source": "strong_cp_deformation/dilated_quality_results.json",
+              "captured_file": "verification/strong_cp_deformation__verify_dilated_quality.py__dilated_quality_results.json",
+              "sha256": "eddd29e7142eb4ee5e6af4ceb6928ba4b0657c39658593f950fce654e9dfd0ed"
+            },
+            {
+              "source": "strong_cp_deformation/operator_catalogue.json",
+              "captured_file": "verification/strong_cp_deformation__verify_dilated_quality.py__operator_catalogue.json",
+              "sha256": "edb2166f36ed2f65c3bab22dc5483f9fad9db3f14e562207abb2aae0499a04f3"
+            }
+          ]
+        },
+        {
+          "script": "vacuum_gaussian/verify_gaussian_constraint.py",
+          "exit_code": 0,
+          "elapsed_seconds": 2.504,
+          "script_sha256": "a7f8872d73e079e221ccf83b0eed5aeca0da7cc40f18f32984ed3b1e1505e060",
+          "stdout_file": "verification/vacuum_gaussian__verify_gaussian_constraint.py.stdout.txt",
+          "stdout_sha256": "edee10f3da0f7efac0416134447696cff7587038da11432b2f8137c38cf4aebf",
+          "generated_results": [
+            {
+              "source": "vacuum_gaussian/gaussian_constraint_results.json",
+              "captured_file": "verification/vacuum_gaussian__verify_gaussian_constraint.py__gaussian_constraint_results.json",
+              "sha256": "81d1df55adb439ed248394de0be01a679358ecc600a07dd033a3f0a7e16c3ec8"
+            }
+          ]
+        },
+        {
+          "script": "vacuum_gaussian/verify_nonlinear_resummation.py",
+          "exit_code": 0,
+          "elapsed_seconds": 2.047,
+          "script_sha256": "da21db41c40fe6d03e799466087461da4a58f2178d603e24d2e2d2cfe1d43da3",
+          "stdout_file": "verification/vacuum_gaussian__verify_nonlinear_resummation.py.stdout.txt",
+          "stdout_sha256": "944379ab957f9a288504b346afbc2d2242f3323b5fae33265aa18722d409381b",
+          "generated_results": [
+            {
+              "source": "vacuum_gaussian/nonlinear_resummation_results.json",
+              "captured_file": "verification/vacuum_gaussian__verify_nonlinear_resummation.py__nonlinear_resummation_results.json",
+              "sha256": "ccf1c743bad4c5ab982afc5c90b6ea93044ccbdffac510c27545be7526c692ee"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "recorded_utc": "2026-12-12T15:22:49.020601+00:00",
+      "status": "all included scripts passed",
+      "scope": "Reproduction of explicitly scoped calculations. No official verdict, full landmark solution, Lean certificate or novelty certification is implied.",
+      "scripts": [
+        {
+          "script": "strong_cp_gauge_matching/verify_neutral_embedding.py",
+          "exit_code": 0,
+          "elapsed_seconds": 0.572,
+          "script_sha256": "2a178d18c7d7eac03a3cacf8df392f6a4bc18c619de0a1b670f5e29cad7f4a6b",
+          "stdout_file": "verification/strong_cp_gauge_matching__verify_neutral_embedding.py.stdout.txt",
+          "stdout_sha256": "9483f9b13ad4fa04fbfdf825d2f58db40ff75d82234a861a668cfce2dc9d8b6e",
+          "generated_results": [
+            {
+              "source": "strong_cp_gauge_matching/neutral_embedding_results.json",
+              "captured_file": "verification/strong_cp_gauge_matching__verify_neutral_embedding.py__neutral_embedding_results.json",
+              "sha256": "9483f9b13ad4fa04fbfdf825d2f58db40ff75d82234a861a668cfce2dc9d8b6e"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_gauge_matching/verify_gauge_factorization.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.876,
+          "script_sha256": "5964123c676b236974871f7dedd2409980c397570b51f1241ecec1487021251b",
+          "stdout_file": "verification/strong_cp_gauge_matching__verify_gauge_factorization.py.stdout.txt",
+          "stdout_sha256": "d673b379c91f6f19b7aafbf441f66fcb954ad8d7d459ad4afcc3c78dea56adbc",
+          "generated_results": [
+            {
+              "source": "strong_cp_gauge_matching/gauge_factorization_results.json",
+              "captured_file": "verification/strong_cp_gauge_matching__verify_gauge_factorization.py__gauge_factorization_results.json",
+              "sha256": "d673b379c91f6f19b7aafbf441f66fcb954ad8d7d459ad4afcc3c78dea56adbc"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_gauge_matching/match_kinetic_mixing.py",
+          "exit_code": 0,
+          "elapsed_seconds": 5.911,
+          "script_sha256": "1e261cc60300e0570d2e186a48067dc41e9ba50ae0c0be7f1bbfb9eeb56cd2c0",
+          "stdout_file": "verification/strong_cp_gauge_matching__match_kinetic_mixing.py.stdout.txt",
+          "stdout_sha256": "a92ef39c133759e4ea28dbaa8dbefbf67ede1eb494e97a2dda94270de5e624a0",
+          "generated_results": [
+            {
+              "source": "strong_cp_gauge_matching/kinetic_mixing_results.json",
+              "captured_file": "verification/strong_cp_gauge_matching__match_kinetic_mixing.py__kinetic_mixing_results.json",
+              "sha256": "a92ef39c133759e4ea28dbaa8dbefbf67ede1eb494e97a2dda94270de5e624a0"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_irreducible/verify_weak_flavor_reduction.py",
+          "exit_code": 0,
+          "elapsed_seconds": 0.881,
+          "script_sha256": "82a810394d3f4bf86d3d79afc00277a9bf82a996ef4a84b5e5089f48ae680a70",
+          "stdout_file": "verification/strong_cp_irreducible__verify_weak_flavor_reduction.py.stdout.txt",
+          "stdout_sha256": "73958e5de6c00083eb6c70316554769596ebd1524733b185d14ed1a3fdfbe36b",
+          "generated_results": [
+            {
+              "source": "strong_cp_irreducible/weak_flavor_results.json",
+              "captured_file": "verification/strong_cp_irreducible__verify_weak_flavor_reduction.py__weak_flavor_results.json",
+              "sha256": "00589fb72866f0a5138ea3151e1fc365323dc901ea3aa29cebdf4515e760fa6c"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_vacuum_quality/verify_potential_quality.py",
+          "exit_code": 0,
+          "elapsed_seconds": 5.022,
+          "script_sha256": "7222be11c77cc723fdeb9c7e3cce9b972d65acc4c28a425ce33312d6d6e5dda4",
+          "stdout_file": "verification/strong_cp_vacuum_quality__verify_potential_quality.py.stdout.txt",
+          "stdout_sha256": "fc154c55c0ca6187285d827233419292fb4cf59b26490212344c42e649042f83",
+          "generated_results": [
+            {
+              "source": "strong_cp_vacuum_quality/potential_quality_results.json",
+              "captured_file": "verification/strong_cp_vacuum_quality__verify_potential_quality.py__potential_quality_results.json",
+              "sha256": "596e669440e1d9dff0f7021a21bd5c2f45ff0708a0a39433a62f583b5c4ca217"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_vacuum_quality/verify_phase_forces.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.259,
+          "script_sha256": "c93866fc6573fb74d1dbd2ed0d8b20fd42b48db756b3801089fecc778af2aac8",
+          "stdout_file": "verification/strong_cp_vacuum_quality__verify_phase_forces.py.stdout.txt",
+          "stdout_sha256": "fa45bdbc9873914a122cec504258eeee29d708f061fca837a0596cffa0ee3098",
+          "generated_results": [
+            {
+              "source": "strong_cp_vacuum_quality/phase_force_results.json",
+              "captured_file": "verification/strong_cp_vacuum_quality__verify_phase_forces.py__phase_force_results.json",
+              "sha256": "fa45bdbc9873914a122cec504258eeee29d708f061fca837a0596cffa0ee3098"
+            }
+          ]
+        },
+        {
+          "script": "vacuum_positive_mixture/verify_positive_mixture.py",
+          "exit_code": 0,
+          "elapsed_seconds": 5.425,
+          "script_sha256": "4208200e5627791d8160c72833c6c45854256a5f90e5d952bfa10ba1a4971e2f",
+          "stdout_file": "verification/vacuum_positive_mixture__verify_positive_mixture.py.stdout.txt",
+          "stdout_sha256": "18e0e1805cabeb6be1768c08907dfec80de450c8efada9ac28b8b1deedface37",
+          "generated_results": [
+            {
+              "source": "vacuum_positive_mixture/positive_mixture_results.json",
+              "captured_file": "verification/vacuum_positive_mixture__verify_positive_mixture.py__positive_mixture_results.json",
+              "sha256": "0d2a31302b5d9a18f22803e81f91a8b420f5369f0e579a778d70b552347ce203"
+            }
+          ]
+        },
+        {
+          "script": "vacuum_positive_mixture/verify_volume_obstruction.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.809,
+          "script_sha256": "bc9ee2e0f495c945c0f7779c56fbc16b99eac90e62015b560df97774a90d16b7",
+          "stdout_file": "verification/vacuum_positive_mixture__verify_volume_obstruction.py.stdout.txt",
+          "stdout_sha256": "fb50f154585b6a46633eb3fe35e8c07b7125423eebb56c2e014451d428cf9ca1",
+          "generated_results": [
+            {
+              "source": "vacuum_positive_mixture/volume_obstruction_results.json",
+              "captured_file": "verification/vacuum_positive_mixture__verify_volume_obstruction.py__volume_obstruction_results.json",
+              "sha256": "d4b554ede944347ec567642ae247236382884dd084f400a991513bb49f6ba525"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_gauge_matching/audit_phase_force.py",
+          "exit_code": 0,
+          "elapsed_seconds": 0.403,
+          "script_sha256": "83f998a01e912362fc171b4c367c31411c5d5ecd538b626b765cb84140b460f5",
+          "stdout_file": "verification/strong_cp_gauge_matching__audit_phase_force.py.stdout.txt",
+          "stdout_sha256": "e3b9fd807f96076bbd572343fb026201c8050e60e249d3a3ac2ac2cd2e20cf66",
+          "generated_results": [
+            {
+              "source": "strong_cp_gauge_matching/phase_force_audit_results.json",
+              "captured_file": "verification/strong_cp_gauge_matching__audit_phase_force.py__phase_force_audit_results.json",
+              "sha256": "e3b9fd807f96076bbd572343fb026201c8050e60e249d3a3ac2ac2cd2e20cf66"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "recorded_utc": "2026-12-12T15:24:07.056475+00:00",
+      "status": "all included scripts passed",
+      "scope": "Reproduction of explicitly scoped calculations. No official verdict, full landmark solution, Lean certificate or novelty certification is implied.",
+      "scripts": [
+        {
+          "script": "strong_cp_quantum_vacuum/verify_quantum_basin.py",
+          "exit_code": 0,
+          "elapsed_seconds": 44.353,
+          "script_sha256": "aa74fdb34b36464a14e30dad7f5b47854f3723d4c1157a4d9a7745f4ac91560c",
+          "stdout_file": "verification/strong_cp_quantum_vacuum__verify_quantum_basin.py.stdout.txt",
+          "stdout_sha256": "b3ea462b7ce2e8c08e52a2516d7dcf0c0755556d8d309a44de4c23161561b868",
+          "generated_results": [
+            {
+              "source": "strong_cp_quantum_vacuum/quantum_basin_results.json",
+              "captured_file": "verification/strong_cp_quantum_vacuum__verify_quantum_basin.py__quantum_basin_results.json",
+              "sha256": "179d97e37363703e8e4174c4473cd4a12d52c474e73e1069f20a2a8dad8c8883"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_matching/verify_gaugeless_mass_phase.py",
+          "exit_code": 0,
+          "elapsed_seconds": 36.668,
+          "script_sha256": "c69ef3a5756a5696bd304502d6f5e3c0939a124dbf47abb750162e5fcb55339b",
+          "stdout_file": "verification/strong_cp_matching__verify_gaugeless_mass_phase.py.stdout.txt",
+          "stdout_sha256": "36fb425dc28711eb6c82c6b4a554a49f217c5495946117f0e51b0e836ee6406d",
+          "generated_results": [
+            {
+              "source": "strong_cp_matching/gaugeless_mass_phase_results.json",
+              "captured_file": "verification/strong_cp_matching__verify_gaugeless_mass_phase.py__gaugeless_mass_phase_results.json",
+              "sha256": "36fb425dc28711eb6c82c6b4a554a49f217c5495946117f0e51b0e836ee6406d"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_matching/verify_singlet_mass_phase.py",
+          "exit_code": 0,
+          "elapsed_seconds": 69.104,
+          "script_sha256": "ee72470a11ad09d3ae3b99c0ea9f9cded6f743f48a4e371c869ae53ec0254355",
+          "stdout_file": "verification/strong_cp_matching__verify_singlet_mass_phase.py.stdout.txt",
+          "stdout_sha256": "c0399de7070d5031c2ac27c9b6155e500d825c081d80042cda8938358fd6f488",
+          "generated_results": [
+            {
+              "source": "strong_cp_matching/singlet_mass_phase_results.json",
+              "captured_file": "verification/strong_cp_matching__verify_singlet_mass_phase.py__singlet_mass_phase_results.json",
+              "sha256": "c0399de7070d5031c2ac27c9b6155e500d825c081d80042cda8938358fd6f488"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_matching/verify_mixed_kernel_map.py",
+          "exit_code": 0,
+          "elapsed_seconds": 4.332,
+          "script_sha256": "3fce490307fa5d01da552b52fbb982fcbb1ce0ef5b841dd49806f333c52b2d83",
+          "stdout_file": "verification/strong_cp_matching__verify_mixed_kernel_map.py.stdout.txt",
+          "stdout_sha256": "45fcbc18b14a03bff71c830abe64b97d7315124d61ab3730c7120ad3b269d38d",
+          "generated_results": [
+            {
+              "source": "strong_cp_matching/mixed_kernel_map_results.json",
+              "captured_file": "verification/strong_cp_matching__verify_mixed_kernel_map.py__mixed_kernel_map_results.json",
+              "sha256": "45fcbc18b14a03bff71c830abe64b97d7315124d61ab3730c7120ad3b269d38d"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_quantum_vacuum/verify_nested_resolvent_zero.py",
+          "exit_code": 0,
+          "elapsed_seconds": 0.789,
+          "script_sha256": "4320d8303325d381ace6eaaa6a47a83f1eda28c2a01a929a3b71a46c209836f6",
+          "stdout_file": "verification/strong_cp_quantum_vacuum__verify_nested_resolvent_zero.py.stdout.txt",
+          "stdout_sha256": "8cc9883d59e79bd4b6f13dfcf86e958c38debf6eb4a7b1cfdc7ca2c4e0228664",
+          "generated_results": [
+            {
+              "source": "strong_cp_quantum_vacuum/nested_resolvent_zero_results.json",
+              "captured_file": "verification/strong_cp_quantum_vacuum__verify_nested_resolvent_zero.py__nested_resolvent_zero_results.json",
+              "sha256": "8cc9883d59e79bd4b6f13dfcf86e958c38debf6eb4a7b1cfdc7ca2c4e0228664"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_resolvent/verify_resolvent_certificate.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.308,
+          "script_sha256": "19be50d94711054b3b16a57f04d85b10db81209a4c1ea4e8ab826d9d03500b6a",
+          "stdout_file": "verification/strong_cp_resolvent__verify_resolvent_certificate.py.stdout.txt",
+          "stdout_sha256": "e66cbcb3305efc4d7118583ceb304bb0cba728b9cd00a34f72e08bb6016dcf4e",
+          "generated_results": [
+            {
+              "source": "strong_cp_resolvent/resolvent_certificate_results.json",
+              "captured_file": "verification/strong_cp_resolvent__verify_resolvent_certificate.py__resolvent_certificate_results.json",
+              "sha256": "e66cbcb3305efc4d7118583ceb304bb0cba728b9cd00a34f72e08bb6016dcf4e"
+            }
+          ]
+        },
+        {
+          "script": "vacuum_quantum/verify_unimodular_hilbert.py",
+          "exit_code": 0,
+          "elapsed_seconds": 2.84,
+          "script_sha256": "82ba4c195bcd9b608ae3ee19989d3c4eac7aa03884e591c39f794f715a7b03ad",
+          "stdout_file": "verification/vacuum_quantum__verify_unimodular_hilbert.py.stdout.txt",
+          "stdout_sha256": "b8931f7d7d4f02404c11afaf2c97eb5db8d7e41b364fc3b28e1560b3a428f8bf",
+          "generated_results": [
+            {
+              "source": "vacuum_quantum/unimodular_hilbert_results.json",
+              "captured_file": "verification/vacuum_quantum__verify_unimodular_hilbert.py__unimodular_hilbert_results.json",
+              "sha256": "b8931f7d7d4f02404c11afaf2c97eb5db8d7e41b364fc3b28e1560b3a428f8bf"
+            }
+          ]
+        },
+        {
+          "script": "vacuum_quantum/verify_casimir_threshold.py",
+          "exit_code": 0,
+          "elapsed_seconds": 2.259,
+          "script_sha256": "07426bc2b1547ede786fda300d291c0539698fb9e9589189d05c68b579c1ff94",
+          "stdout_file": "verification/vacuum_quantum__verify_casimir_threshold.py.stdout.txt",
+          "stdout_sha256": "e808f19a660c1473d4c3587f4f5d9b5549513d339f5f723e483c35743da3eef5",
+          "generated_results": [
+            {
+              "source": "vacuum_quantum/casimir_threshold_results.json",
+              "captured_file": "verification/vacuum_quantum__verify_casimir_threshold.py__casimir_threshold_results.json",
+              "sha256": "e808f19a660c1473d4c3587f4f5d9b5549513d339f5f723e483c35743da3eef5"
+            }
+          ]
+        },
+        {
+          "script": "vacuum_quantum/verify_quantum_decoupling.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.034,
+          "script_sha256": "2eec09c49b10f97b135f7975aa2266438f0717171f2a578da63ff25060342693",
+          "stdout_file": "verification/vacuum_quantum__verify_quantum_decoupling.py.stdout.txt",
+          "stdout_sha256": "08933fc8648decefe5c6e763c9ea14fd0a0904e4dd6691213af8061270a444e3",
+          "generated_results": [
+            {
+              "source": "vacuum_quantum/quantum_decoupling_results.json",
+              "captured_file": "verification/vacuum_quantum__verify_quantum_decoupling.py__quantum_decoupling_results.json",
+              "sha256": "08933fc8648decefe5c6e763c9ea14fd0a0904e4dd6691213af8061270a444e3"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_quantum_vacuum/audit_quantum_basin.py",
+          "exit_code": 0,
+          "elapsed_seconds": 8.868,
+          "script_sha256": "80bbab5d1bcf2beea576d98b1caeb7202eb3e0c0373bc507292d626e40012280",
+          "stdout_file": "verification/strong_cp_quantum_vacuum__audit_quantum_basin.py.stdout.txt",
+          "stdout_sha256": "fcaa02ad2005259486adcabd3c50786ef7fe5f06fd9be83c314247cb2d0f16b2",
+          "generated_results": [
+            {
+              "source": "strong_cp_quantum_vacuum/quantum_basin_audit_results.json",
+              "captured_file": "verification/strong_cp_quantum_vacuum__audit_quantum_basin.py__quantum_basin_audit_results.json",
+              "sha256": "fcaa02ad2005259486adcabd3c50786ef7fe5f06fd9be83c314247cb2d0f16b2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "recorded_utc": "2026-12-12T15:27:44.661183+00:00",
+      "status": "all included scripts passed",
+      "scope": "Reproduction of explicitly scoped calculations. No official verdict, full landmark solution, Lean certificate or novelty certification is implied.",
+      "scripts": [
+        {
+          "script": "strong_cp_quantum_quality/verify_quality_in_loop.py",
+          "exit_code": 0,
+          "elapsed_seconds": 43.543,
+          "script_sha256": "bb06e494dc5ddcf60e92636e089935be587115884e4f98f3e2ce49c1f949c839",
+          "stdout_file": "verification/strong_cp_quantum_quality__verify_quality_in_loop.py.stdout.txt",
+          "stdout_sha256": "e1b549faa561fc319b73fd7cec50fa9d3c30c68fbe3a8e8c43c92cbf9089eed3",
+          "generated_results": [
+            {
+              "source": "strong_cp_quantum_quality/quality_in_loop_results.json",
+              "captured_file": "verification/strong_cp_quantum_quality__verify_quality_in_loop.py__quality_in_loop_results.json",
+              "sha256": "ef065e201529af9357b3e0e42f3bcafdc99691f15e75558dd16cd5772394c900"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_finite_gauge/verify_finite_gauge_identities.py",
+          "exit_code": 0,
+          "elapsed_seconds": 0.731,
+          "script_sha256": "da1b9c9686170efcd8691aaf5193644f5cdef9418fc91ea37ced0199f856a28f",
+          "stdout_file": "verification/strong_cp_finite_gauge__verify_finite_gauge_identities.py.stdout.txt",
+          "stdout_sha256": "8e24d88ab3a1eb1d51d77ee929d8eabdd52ea552e04f8e06b1b768edca0eee9f",
+          "generated_results": [
+            {
+              "source": "strong_cp_finite_gauge/finite_gauge_identity_results.json",
+              "captured_file": "verification/strong_cp_finite_gauge__verify_finite_gauge_identities.py__finite_gauge_identity_results.json",
+              "sha256": "8e24d88ab3a1eb1d51d77ee929d8eabdd52ea552e04f8e06b1b768edca0eee9f"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_finite_gauge/verify_finite_gauge.py",
+          "exit_code": 0,
+          "elapsed_seconds": 52.301,
+          "script_sha256": "a39b063c1cc5592052e5e6f750eb53aaacf31851ee3f740b820b93f6b97a9be3",
+          "stdout_file": "verification/strong_cp_finite_gauge__verify_finite_gauge.py.stdout.txt",
+          "stdout_sha256": "71df8262661b28485c0fa2af3345cd28893942100c41e427d760aebb2c448b9b",
+          "generated_results": [
+            {
+              "source": "strong_cp_finite_gauge/finite_gauge_results.json",
+              "captured_file": "verification/strong_cp_finite_gauge__verify_finite_gauge.py__finite_gauge_results.json",
+              "sha256": "71df8262661b28485c0fa2af3345cd28893942100c41e427d760aebb2c448b9b"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_finite_gauge/verify_ew_crossed.py",
+          "exit_code": 0,
+          "elapsed_seconds": 61.245,
+          "script_sha256": "2adef6d68c863789f3fc7e72106ec8522640548904f58fbb519e5cc07f858b06",
+          "stdout_file": "verification/strong_cp_finite_gauge__verify_ew_crossed.py.stdout.txt",
+          "stdout_sha256": "4f3d35a159254dcc8b3b49e7916f7691cde742bfa8da154c6bfa6acf4a0f34cf",
+          "generated_results": [
+            {
+              "source": "strong_cp_finite_gauge/ew_crossed_results.json",
+              "captured_file": "verification/strong_cp_finite_gauge__verify_ew_crossed.py__ew_crossed_results.json",
+              "sha256": "4f3d35a159254dcc8b3b49e7916f7691cde742bfa8da154c6bfa6acf4a0f34cf"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_finite_gauge/verify_crossed_uv_fixture.py",
+          "exit_code": 0,
+          "elapsed_seconds": 111.838,
+          "script_sha256": "87f2e6ebad3a1fc55ec65d44efeeea1deda400aa57e12dd427fd0ab85d2932fa",
+          "stdout_file": "verification/strong_cp_finite_gauge__verify_crossed_uv_fixture.py.stdout.txt",
+          "stdout_sha256": "2711ca7bd32e7c5bf5a75decc33c1b5ee81b50d992645b68dd87b189d7a76d46",
+          "generated_results": [
+            {
+              "source": "strong_cp_finite_gauge/crossed_uv_fixture_results.json",
+              "captured_file": "verification/strong_cp_finite_gauge__verify_crossed_uv_fixture.py__crossed_uv_fixture_results.json",
+              "sha256": "2711ca7bd32e7c5bf5a75decc33c1b5ee81b50d992645b68dd87b189d7a76d46"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_topological/verify_first_radiative_order.py",
+          "exit_code": 0,
+          "elapsed_seconds": 2.549,
+          "script_sha256": "0d24cf7dc9d83054e9b04b980f3b3c842219a41926f04a56d85eb10412891974",
+          "stdout_file": "verification/strong_cp_topological__verify_first_radiative_order.py.stdout.txt",
+          "stdout_sha256": "9f01caa4d2336e3b6b098218a52bfc2fdefd547cbb56f1c36132e4703dedc58c",
+          "generated_results": [
+            {
+              "source": "strong_cp_topological/first_radiative_order_results.json",
+              "captured_file": "verification/strong_cp_topological__verify_first_radiative_order.py__first_radiative_order_results.json",
+              "sha256": "3a94df5add42ac7fcd1abd0d3c2105973eafdee131cfe4d760e3283459831320"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_topological/verify_higher_order_obstruction.py",
+          "exit_code": 0,
+          "elapsed_seconds": 1.426,
+          "script_sha256": "fc5a5d001ffea74290e7aa347f8b3aebf4c1ce275947e44547e24d4c3f67c464",
+          "stdout_file": "verification/strong_cp_topological__verify_higher_order_obstruction.py.stdout.txt",
+          "stdout_sha256": "d1be598bedb9b594122513565d32f153627f9570fdb62f9393748c9e34fd196f",
+          "generated_results": [
+            {
+              "source": "strong_cp_topological/higher_order_obstruction_results.json",
+              "captured_file": "verification/strong_cp_topological__verify_higher_order_obstruction.py__higher_order_obstruction_results.json",
+              "sha256": "d1be598bedb9b594122513565d32f153627f9570fdb62f9393748c9e34fd196f"
+            }
+          ]
+        },
+        {
+          "script": "vacuum_dynamics/verify_mode_dynamics.py",
+          "exit_code": 0,
+          "elapsed_seconds": 3.498,
+          "script_sha256": "9c5833759fca50bab536c0302fa074c4388fb87ce80091da77fb8ff0f0570620",
+          "stdout_file": "verification/vacuum_dynamics__verify_mode_dynamics.py.stdout.txt",
+          "stdout_sha256": "c0153e167ad2d66ac20e592b1b092b465e4856974a56409a41e7762016f804c9",
+          "generated_results": [
+            {
+              "source": "vacuum_dynamics/mode_dynamics_results.json",
+              "captured_file": "verification/vacuum_dynamics__verify_mode_dynamics.py__mode_dynamics_results.json",
+              "sha256": "c0153e167ad2d66ac20e592b1b092b465e4856974a56409a41e7762016f804c9"
+            }
+          ]
+        },
+        {
+          "script": "vacuum_dynamics/verify_coupled_evolution.py",
+          "exit_code": 0,
+          "elapsed_seconds": 2.087,
+          "script_sha256": "7edd368f383b113616c7d81635f3e163269cf0aa64f74c711963a7f36c65c990",
+          "stdout_file": "verification/vacuum_dynamics__verify_coupled_evolution.py.stdout.txt",
+          "stdout_sha256": "79b6e2ad27dd6155317a72a98105c29058104c679e1318b1a727f1dada226e19",
+          "generated_results": [
+            {
+              "source": "vacuum_dynamics/coupled_evolution_results.json",
+              "captured_file": "verification/vacuum_dynamics__verify_coupled_evolution.py__coupled_evolution_results.json",
+              "sha256": "79b6e2ad27dd6155317a72a98105c29058104c679e1318b1a727f1dada226e19"
+            }
+          ]
+        },
+        {
+          "script": "vacuum_dynamics/verify_kinetic_threshold.py",
+          "exit_code": 0,
+          "elapsed_seconds": 4.76,
+          "script_sha256": "41d70ebf882620b4d74ccc2730c994d9cc119f7ed8bb81d64f4eccc819a0f26a",
+          "stdout_file": "verification/vacuum_dynamics__verify_kinetic_threshold.py.stdout.txt",
+          "stdout_sha256": "7eb9a3487e82a8f33407389353c99639a94811ac0857b067eef5a9c39acbd9f2",
+          "generated_results": [
+            {
+              "source": "vacuum_dynamics/kinetic_threshold_results.json",
+              "captured_file": "verification/vacuum_dynamics__verify_kinetic_threshold.py__kinetic_threshold_results.json",
+              "sha256": "7eb9a3487e82a8f33407389353c99639a94811ac0857b067eef5a9c39acbd9f2"
+            }
+          ]
+        },
+        {
+          "script": "vacuum_dynamics/verify_raw_band.py",
+          "exit_code": 0,
+          "elapsed_seconds": 0.404,
+          "script_sha256": "91c968d3cde87ff3c2811bc1092575218396705dd4472cede98b4f720d9ffaa1",
+          "stdout_file": "verification/vacuum_dynamics__verify_raw_band.py.stdout.txt",
+          "stdout_sha256": "bda63850e17567b55dc681b41694101dc66c531ccdb88fd097827f990823bfb8",
+          "generated_results": [
+            {
+              "source": "vacuum_dynamics/raw_band_results.json",
+              "captured_file": "verification/vacuum_dynamics__verify_raw_band.py__raw_band_results.json",
+              "sha256": "bda63850e17567b55dc681b41694101dc66c531ccdb88fd097827f990823bfb8"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_quantum_quality/optional_quality_theta/verify_reference_scalar_theta.py",
+          "exit_code": 0,
+          "elapsed_seconds": 11.893,
+          "script_sha256": "f52eb363c24c5f630a7dee995327b802926f642652175e7250cb94647ade06e6",
+          "stdout_file": "verification/strong_cp_quantum_quality__optional_quality_theta__verify_reference_scalar_theta.py.stdout.txt",
+          "stdout_sha256": "c2c0a8fddc167aaa681b6fa3d0ff934b8627cff28fd3ba32739813a597cbc5f0",
+          "generated_results": [
+            {
+              "source": "strong_cp_quantum_quality/optional_quality_theta/reference_scalar_theta_results.json",
+              "captured_file": "verification/strong_cp_quantum_quality__optional_quality_theta__verify_reference_scalar_theta.py__reference_scalar_theta_results.json",
+              "sha256": "f8aa6cd182cb44e49963388c3e9a2d08afde2bbd7f854fd3f3a4235003966475"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_quantum_quality/optional_quality_theta/audit_direct_kernel.py",
+          "exit_code": 0,
+          "elapsed_seconds": 22.07,
+          "script_sha256": "332ffd785ed71efb29abafb45a18b7f5da7b89632ab4e994be96dc527648a188",
+          "stdout_file": "verification/strong_cp_quantum_quality__optional_quality_theta__audit_direct_kernel.py.stdout.txt",
+          "stdout_sha256": "8ce804cc8f51965908714bf09d575f4312de794a1b2fc54fdea7eecd809b2dd4",
+          "generated_results": [
+            {
+              "source": "strong_cp_quantum_quality/optional_quality_theta/direct_kernel_audit_results.json",
+              "captured_file": "verification/strong_cp_quantum_quality__optional_quality_theta__audit_direct_kernel.py__direct_kernel_audit_results.json",
+              "sha256": "8ce804cc8f51965908714bf09d575f4312de794a1b2fc54fdea7eecd809b2dd4"
+            }
+          ]
+        },
+        {
+          "script": "strong_cp_quantum_quality/audit_quality_derivatives.py",
+          "exit_code": 0,
+          "elapsed_seconds": 62.163,
+          "script_sha256": "60014577f9de1cef73fb0ee9b179b94f768e76c9fe857f3ac0e5e672194121eb",
+          "stdout_file": "verification/strong_cp_quantum_quality__audit_quality_derivatives.py.stdout.txt",
+          "stdout_sha256": "6c2fdc65f4c937655368caaa5c8b2c0a5d821efbbe6af3a420a3e8ba4036e100",
+          "generated_results": [
+            {
+              "source": "strong_cp_quantum_quality/quality_derivative_audit_results.json",
+              "captured_file": "verification/strong_cp_quantum_quality__audit_quality_derivatives.py__quality_derivative_audit_results.json",
+              "sha256": "6c2fdc65f4c937655368caaa5c8b2c0a5d821efbbe6af3a420a3e8ba4036e100"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16623758096,
+      "name": "calculation-results",
+      "size_in_bytes": 360763,
+      "expired": false,
+      "digest": "sha256:9f437f779e7f06f7beb01ab625b000b82126197b1734874fc930ab3ad6378729",
+      "created_at": "2026-12-12T15:27:45Z",
+      "expires_at": "2026-12-26T15:27:44Z"
+    }
+  ],
+  "publication_note": "This record and the repository README are added in a follow-up documentation-only commit. The tested research commit is identified explicitly above; the scientific round009 snapshot is unchanged.",
+  "scope": "Reproduction of scoped mathematical and numerical calculations. No Physics Commons acceptance, full landmark solution, Lean certificate or historical novelty certification is implied."
+}

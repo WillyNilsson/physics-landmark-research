@@ -1,0 +1,43 @@
+{
+  "exact_harmonic_identities": 2500,
+  "exact_scale_and_stress_cases_each": 1001,
+  "exact_example_frequency_margin": "85/1296",
+  "matrix_form_diagnostics": 300,
+  "minimum_form_difference_eigenvalue": 6.926927427459268e-7,
+  "weighted_mean_diagnostics": 2000,
+  "maximum_harmonic_minus_power_mean": -0.0000033188136321360417,
+  "example_effective_moment_ratio_float": 0.9867631099884908,
+  "example_quadrature_nodes_per_axis": 96,
+  "affine_diagnostics": 1000,
+  "max_relative_affine_factor_error": 5.140468005525499e-15,
+  "slice_angular_factor": [
+    {
+      "sigma": 1,
+      "dimensionless_angular_ratio": 1
+    },
+    {
+      "sigma": 0.5,
+      "dimensionless_angular_ratio": 0.959742339614883
+    },
+    {
+      "sigma": 0.1,
+      "dimensionless_angular_ratio": 0.686044310933789
+    },
+    {
+      "sigma": 0.01,
+      "dimensionless_angular_ratio": 0.3362801535713157
+    },
+    {
+      "sigma": 0.001,
+      "dimensionless_angular_ratio": 0.1569797111526983
+    },
+    {
+      "sigma": 0.0001,
+      "dimensionless_angular_ratio": 0.07290526567899665
+    },
+    {
+      "sigma": 0.000001,
+      "dimensionless_angular_ratio": 0.015707953267956837
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+name: Partial exploration 004 public verification
+on:
+  push:
+    branches:
+      - partial-exploration-004-20261212
+    paths:
+      - 'partial_exploration_002/Proofs004.lean'
+      - 'partial_exploration_004/**'
+      - '.github/workflows/partial-exploration-004-lean.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: partial-exploration-004-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: partial_exploration_002
+          auto-config: false
+          build: false
+          use-github-cache: false
+          use-mathlib-cache: true
+      - name: Compile and audit exact named declarations
+        working-directory: partial_exploration_002
+        run: |
+          set -o pipefail
+          lean --version
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = 56a005855ea17e0b0958f73ec801ae140b0a1679
+          git diff --exit-code -- lake-manifest.json
+          lake env lean Proofs004.lean | tee lean004_output.txt
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          s=Path("lean004_output.txt").read_text()
+          allowed={"propext","Classical.choice","Quot.sound"}
+          wanted=set(re.findall(r"^#print axioms (\S+)\s*$",Path("Proofs004.lean").read_text(),re.M))
+          got={n:set(filter(None,map(str.strip,a.split(",")))) for n,a in re.findall(r"'([^']+)' depends on axioms: \[(.*?)\]",s)}
+          got.update({n:set() for n in re.findall(r"'([^']+)' does not depend on any axioms",s)})
+          assert len(wanted)==14, wanted
+          assert set(got)==wanted, got
+          assert all(a<=allowed for a in got.values()), got
+          print("PASS: all fourteen declarations compiled and audited",got)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: partial-exploration-004-lean-evidence
+          path: partial_exploration_002/lean004_output.txt
+          if-no-files-found: warn
+          retention-days: 30

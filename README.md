@@ -305,6 +305,27 @@ the complete field-level comparison are retained so those cross-host differences
 remain reviewable. Byte identity is not claimed for these four numerical files.
 The 179 gravity checks passed on both hosts.
 
+All eighty-four calculations passed together in
+[run 49007256776](https://github.com/WillyNilsson/physics-landmark-research/actions/runs/49007256776),
+testing commit `37b59f1925725aea2d0b575b5f2f9d88f939c4be`.
+The [round-010 CI record](ci/round_010_github_actions.json) contains all ten
+runner summaries from the actual completed job log, the verified run head,
+all job-step outcomes and the artifact metadata. All seven new source hashes
+match. All six strong-CP stdout files and their seven generated result files
+match the local run byte for byte, including the exact scalar-quality
+certificate and the preserved coarse-bound diagnostic.
+
+The continuum stdout/result differs in 135 ordinary floating-point diagnostic
+fields. The maximum absolute difference is `1.4551915228366852e-10`, in a
+numerical time-sampling endpoint of about 419.4; every one of the 126 check
+records and all exact-algebra fields are unchanged. The actual artifact was
+downloaded and its SHA-256 verified before inspecting the differences. Its
+[remote continuum result](ci/round_010_remote_results/continuum_results.json)
+and complete field-level comparison are retained. The scalar certificates
+are not subject to this gravity diagnostic discrepancy. The later CI-evidence
+and README commit changes documentation only; the tested research commit is
+identified explicitly above.
+
 ## Evidence and publication status
 
 Analytic proofs, exact algebra, finite numerical tests and interval certificates

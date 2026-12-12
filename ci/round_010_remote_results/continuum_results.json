@@ -1,0 +1,1042 @@
+{
+  "block_resonances": [
+    {
+      "analytic_mass_lower": 0.0,
+      "analytic_mass_upper": 0.39097222222222217,
+      "cross_block_matrix_element_magnitude": 0.00018264746790702424,
+      "crossing_mass": 0.0038506313062525877,
+      "excited_branch_index_descending": 1,
+      "geometry_sines": 96,
+      "local_fast_gap_lower": 0.004278479229169542,
+      "root_residual": 6.573214195171317e-14,
+      "shared_compressed_energy": -0.04974131689695368
+    },
+    {
+      "analytic_mass_lower": 0.02443872403590902,
+      "analytic_mass_upper": 1.4786429113218658,
+      "cross_block_matrix_element_magnitude": 0.013503295383835287,
+      "crossing_mass": 0.0779749527726494,
+      "excited_branch_index_descending": 2,
+      "geometry_sines": 96,
+      "local_fast_gap_lower": 0.08663883641405488,
+      "root_residual": 1.1143863609675009e-14,
+      "shared_compressed_energy": -0.013453226133138893
+    },
+    {
+      "analytic_mass_lower": 0.12561739278936424,
+      "analytic_mass_upper": 5.829325667720439,
+      "cross_block_matrix_element_magnitude": 0.007489881980108162,
+      "crossing_mass": 0.37880551534365425,
+      "excited_branch_index_descending": 4,
+      "geometry_sines": 96,
+      "local_fast_gap_lower": 0.42089501704850474,
+      "root_residual": 3.214095656289828e-14,
+      "shared_compressed_energy": 0.14663425469998553
+    },
+    {
+      "analytic_mass_lower": 0.5303320678031851,
+      "analytic_mass_upper": 23.23205669331474,
+      "cross_block_matrix_element_magnitude": 0.007994729053919425,
+      "crossing_mass": 1.6895883216401062,
+      "excited_branch_index_descending": 8,
+      "geometry_sines": 96,
+      "local_fast_gap_lower": 1.8773203573778958,
+      "root_residual": 1.5365486660812167e-13,
+      "shared_compressed_energy": 1.0414819884584818
+    },
+    {
+      "analytic_mass_lower": 2.1491907678584687,
+      "analytic_mass_upper": 92.8429807956919,
+      "cross_block_matrix_element_magnitude": 0.009262463850449043,
+      "crossing_mass": 7.577307295827017,
+      "excited_branch_index_descending": 16,
+      "geometry_sines": 96,
+      "local_fast_gap_lower": 8.419230328696687,
+      "root_residual": 9.059419880941277e-14,
+      "shared_compressed_energy": 6.146050403267984
+    },
+    {
+      "analytic_mass_lower": 8.624625568079603,
+      "analytic_mass_upper": 371.28667720520065,
+      "cross_block_matrix_element_magnitude": 0.009945396806645721,
+      "crossing_mass": 33.52611291319132,
+      "excited_branch_index_descending": 32,
+      "geometry_sines": 96,
+      "local_fast_gap_lower": 37.251236570212576,
+      "root_residual": 0.0,
+      "shared_compressed_energy": 32.15671004316086
+    },
+    {
+      "analytic_mass_lower": 0.0,
+      "analytic_mass_upper": 0.39097222222222217,
+      "cross_block_matrix_element_magnitude": 0.00018264746906247265,
+      "crossing_mass": 0.0038506313062491716,
+      "excited_branch_index_descending": 1,
+      "geometry_sines": 192,
+      "local_fast_gap_lower": 0.004278479229165746,
+      "root_residual": 4.18554080283684e-14,
+      "shared_compressed_energy": -0.04974131689708538
+    },
+    {
+      "analytic_mass_lower": 0.02443872403590902,
+      "analytic_mass_upper": 1.4786429113218658,
+      "cross_block_matrix_element_magnitude": 0.013503295397173654,
+      "crossing_mass": 0.07797495277262734,
+      "excited_branch_index_descending": 2,
+      "geometry_sines": 192,
+      "local_fast_gap_lower": 0.08663883641403038,
+      "root_residual": 1.0837511443817505e-13,
+      "shared_compressed_energy": -0.013453226133158584
+    },
+    {
+      "analytic_mass_lower": 0.12561739278936424,
+      "analytic_mass_upper": 5.829325667720439,
+      "cross_block_matrix_element_magnitude": 0.007489882271126224,
+      "crossing_mass": 0.37880551533859363,
+      "excited_branch_index_descending": 4,
+      "geometry_sines": 192,
+      "local_fast_gap_lower": 0.4208950170428818,
+      "root_residual": 4.505007478172729e-13,
+      "shared_compressed_energy": 0.14663425469725952
+    },
+    {
+      "analytic_mass_lower": 0.5303320678031851,
+      "analytic_mass_upper": 23.23205669331474,
+      "cross_block_matrix_element_magnitude": 0.007994736783548876,
+      "crossing_mass": 1.6895883211098197,
+      "excited_branch_index_descending": 8,
+      "geometry_sines": 192,
+      "local_fast_gap_lower": 1.8773203567886885,
+      "root_residual": 1.1124434706744069e-13,
+      "shared_compressed_energy": 1.041481988065245
+    },
+    {
+      "analytic_mass_lower": 2.1491907678584687,
+      "analytic_mass_upper": 92.8429807956919,
+      "cross_block_matrix_element_magnitude": 0.009262682481159877,
+      "crossing_mass": 7.577307228800437,
+      "excited_branch_index_descending": 16,
+      "geometry_sines": 192,
+      "local_fast_gap_lower": 8.419230254222708,
+      "root_residual": 2.5934809855243657e-13,
+      "shared_compressed_energy": 6.1460503423921615
+    },
+    {
+      "analytic_mass_lower": 8.624625568079603,
+      "analytic_mass_upper": 371.28667720520065,
+      "cross_block_matrix_element_magnitude": 0.009957352633253862,
+      "crossing_mass": 33.52608509678507,
+      "excited_branch_index_descending": 32,
+      "geometry_sines": 192,
+      "local_fast_gap_lower": 37.25120566309452,
+      "root_residual": 1.1368683772161603e-13,
+      "shared_compressed_energy": 32.156681168842866
+    }
+  ],
+  "check_count": 126,
+  "checks": [
+    {
+      "name": "exact_antihermitian_dilation",
+      "passed": true
+    },
+    {
+      "name": "exact_highest_channel_Galerkin_correction",
+      "passed": true
+    },
+    {
+      "name": "exact_ground_connection_norm_squared",
+      "passed": true
+    },
+    {
+      "name": "exact_ground_second_connection_norm_squared",
+      "passed": true
+    },
+    {
+      "name": "exact_raw_ground_Born_Huang",
+      "passed": true
+    },
+    {
+      "name": "exact_two_quanta_source",
+      "passed": true
+    },
+    {
+      "name": "exact_four_quanta_source",
+      "passed": true
+    },
+    {
+      "name": "Dirichlet_integrated_source_coefficient",
+      "passed": true
+    },
+    {
+      "name": "two_channel_integrated_source_coefficient",
+      "passed": true
+    },
+    {
+      "name": "local_inverse_gap_boundary_trace",
+      "passed": true
+    },
+    {
+      "name": "Galerkin_derivative_integration_identity_32",
+      "passed": true
+    },
+    {
+      "name": "Galerkin_negative_gravitational_form_32",
+      "passed": true
+    },
+    {
+      "name": "weighted_source_identity_32",
+      "passed": true
+    },
+    {
+      "name": "source_under_H1_bound_32",
+      "passed": true
+    },
+    {
+      "name": "raw_ground_compression_32_5",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_state_error_bound_32_5",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_excitation_bound_32_5",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_unitarity_32_5",
+      "passed": true
+    },
+    {
+      "name": "raw_ground_compression_32_20",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_state_error_bound_32_20",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_excitation_bound_32_20",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_unitarity_32_20",
+      "passed": true
+    },
+    {
+      "name": "raw_ground_compression_32_80",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_state_error_bound_32_80",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_excitation_bound_32_80",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_unitarity_32_80",
+      "passed": true
+    },
+    {
+      "name": "raw_ground_compression_32_400",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_state_error_bound_32_400",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_excitation_bound_32_400",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_unitarity_32_400",
+      "passed": true
+    },
+    {
+      "name": "Galerkin_derivative_integration_identity_64",
+      "passed": true
+    },
+    {
+      "name": "Galerkin_negative_gravitational_form_64",
+      "passed": true
+    },
+    {
+      "name": "weighted_source_identity_64",
+      "passed": true
+    },
+    {
+      "name": "source_under_H1_bound_64",
+      "passed": true
+    },
+    {
+      "name": "raw_ground_compression_64_5",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_state_error_bound_64_5",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_excitation_bound_64_5",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_unitarity_64_5",
+      "passed": true
+    },
+    {
+      "name": "raw_ground_compression_64_20",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_state_error_bound_64_20",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_excitation_bound_64_20",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_unitarity_64_20",
+      "passed": true
+    },
+    {
+      "name": "raw_ground_compression_64_80",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_state_error_bound_64_80",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_excitation_bound_64_80",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_unitarity_64_80",
+      "passed": true
+    },
+    {
+      "name": "raw_ground_compression_64_400",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_state_error_bound_64_400",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_excitation_bound_64_400",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_unitarity_64_400",
+      "passed": true
+    },
+    {
+      "name": "Galerkin_derivative_integration_identity_128",
+      "passed": true
+    },
+    {
+      "name": "Galerkin_negative_gravitational_form_128",
+      "passed": true
+    },
+    {
+      "name": "weighted_source_identity_128",
+      "passed": true
+    },
+    {
+      "name": "source_under_H1_bound_128",
+      "passed": true
+    },
+    {
+      "name": "raw_ground_compression_128_5",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_state_error_bound_128_5",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_excitation_bound_128_5",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_unitarity_128_5",
+      "passed": true
+    },
+    {
+      "name": "raw_ground_compression_128_20",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_state_error_bound_128_20",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_excitation_bound_128_20",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_unitarity_128_20",
+      "passed": true
+    },
+    {
+      "name": "raw_ground_compression_128_80",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_state_error_bound_128_80",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_excitation_bound_128_80",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_unitarity_128_80",
+      "passed": true
+    },
+    {
+      "name": "continuum_Galerkin_constant_shift_identity",
+      "passed": true
+    },
+    {
+      "name": "uniform_energy_cutoff_subspace_state_bound",
+      "passed": true
+    },
+    {
+      "name": "raw_ground_compression_128_400",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_state_error_bound_128_400",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_excitation_bound_128_400",
+      "passed": true
+    },
+    {
+      "name": "raw_packet_unitarity_128_400",
+      "passed": true
+    },
+    {
+      "name": "packet_Galerkin_convergence_improves_5",
+      "passed": true
+    },
+    {
+      "name": "packet_Galerkin_convergence_improves_20",
+      "passed": true
+    },
+    {
+      "name": "packet_Galerkin_convergence_improves_80",
+      "passed": true
+    },
+    {
+      "name": "packet_Galerkin_convergence_improves_400",
+      "passed": true
+    },
+    {
+      "name": "exact_resonance_monotonicity_gap_5_over_36",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_enclosure_96_1",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_residual_96_1",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_enclosure_96_2",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_residual_96_2",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_enclosure_96_4",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_residual_96_4",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_enclosure_96_8",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_residual_96_8",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_enclosure_96_16",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_residual_96_16",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_enclosure_96_32",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_residual_96_32",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_enclosure_192_1",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_residual_192_1",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_enclosure_192_2",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_residual_192_2",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_enclosure_192_4",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_residual_192_4",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_enclosure_192_8",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_residual_192_8",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_enclosure_192_16",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_residual_192_16",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_enclosure_192_32",
+      "passed": true
+    },
+    {
+      "name": "block_resonance_residual_192_32",
+      "passed": true
+    },
+    {
+      "name": "resonance_root_geometry_convergence_1",
+      "passed": true
+    },
+    {
+      "name": "resonance_root_geometry_convergence_2",
+      "passed": true
+    },
+    {
+      "name": "resonance_root_geometry_convergence_4",
+      "passed": true
+    },
+    {
+      "name": "resonance_root_geometry_convergence_8",
+      "passed": true
+    },
+    {
+      "name": "resonance_root_geometry_convergence_16",
+      "passed": true
+    },
+    {
+      "name": "resonance_root_geometry_convergence_32",
+      "passed": true
+    },
+    {
+      "name": "highest_resonance_branch_targeted_refinement",
+      "passed": true
+    },
+    {
+      "name": "exact_compact_packet_normalization_integral",
+      "passed": true
+    },
+    {
+      "name": "transport_support_stays_inside_Dirichlet_interval",
+      "passed": true
+    },
+    {
+      "name": "transport_second_order_positive_lower_condition",
+      "passed": true
+    },
+    {
+      "name": "parallel_transport_lower_bound",
+      "passed": true
+    },
+    {
+      "name": "transport_projection_resolved_64_128",
+      "passed": true
+    },
+    {
+      "name": "transport_residual_regression_64_128",
+      "passed": true
+    },
+    {
+      "name": "transport_excitation_lower_regression_64_128",
+      "passed": true
+    },
+    {
+      "name": "transport_projection_resolved_128_192",
+      "passed": true
+    },
+    {
+      "name": "transport_residual_regression_128_192",
+      "passed": true
+    },
+    {
+      "name": "transport_excitation_lower_regression_128_192",
+      "passed": true
+    },
+    {
+      "name": "transport_projection_resolved_256_256",
+      "passed": true
+    },
+    {
+      "name": "transport_residual_regression_256_256",
+      "passed": true
+    },
+    {
+      "name": "transport_excitation_lower_regression_256_256",
+      "passed": true
+    },
+    {
+      "name": "transport_projection_resolved_256_384",
+      "passed": true
+    },
+    {
+      "name": "transport_residual_regression_256_384",
+      "passed": true
+    },
+    {
+      "name": "transport_excitation_lower_regression_256_384",
+      "passed": true
+    },
+    {
+      "name": "high_momentum_256_positive_analytic_lower",
+      "passed": true
+    },
+    {
+      "name": "high_momentum_Galerkin_cutoff_stability",
+      "passed": true
+    }
+  ],
+  "constant_shift_residual": 2.063178115427761e-13,
+  "energy_cutoff_example": {
+    "analytic_operator_state_error_upper": 0.0929775473197531,
+    "lower_raw_compressed_energy_cutoff": 56.76806597201535,
+    "operator_state_error": 0.00655821393299073,
+    "retained_scalar_eigenstates": 4
+  },
+  "exact_algebra": {
+    "bump_integrals_exact": [
+      "2048/3003",
+      "1024/385",
+      "1024/35"
+    ],
+    "resonance_Delta_exact": "215/36",
+    "resonance_delta_exact": "5/36",
+    "source_norm_identity_three_or_more_channels": "alpha^2[1/2 int |f'|^2/v^2-17/32 int |f|^2/v^4]",
+    "source_norm_identity_two_channels": "alpha^2[1/2 int |f'|^2/v^2-5/8 int |f|^2/v^4]"
+  },
+  "finite_Galerkin_resonance_dynamics": [
+    {
+      "crossing_mass": 0.37880551533859363,
+      "excited_branch_index_descending": 4,
+      "geometry_sines": 192,
+      "interpretation": "Finite sine-Galerkin observation; not an asymptotic or all-time transition theorem.",
+      "sample_count": 121,
+      "sampled_max_excited_probability": 0.854868292497512,
+      "sampled_time_upper": 419.4448644007063,
+      "time_at_sampled_maximum": 195.74093672032961
+    },
+    {
+      "crossing_mass": 7.577307228800437,
+      "excited_branch_index_descending": 16,
+      "geometry_sines": 192,
+      "interpretation": "Finite sine-Galerkin observation; not an asymptotic or all-time transition theorem.",
+      "sample_count": 121,
+      "sampled_max_excited_probability": 0.924128960967405,
+      "sampled_time_upper": 339.1666139889534,
+      "time_at_sampled_maximum": 163.9305300946608
+    }
+  ],
+  "high_momentum": {
+    "algebraic_limit_excited_norm_lower": 0.042631831435029244,
+    "bounded_potential_norm_upper": 6.375,
+    "displacement_to_smaller_volume": 0.6,
+    "gauged_packet_second_derivative_norm_upper": 27.962014012888517,
+    "geometry_cutoff_state_difference_at_p256": 3.5889183844719497e-06,
+    "input_support": [
+      1.7999999999999998,
+      2.8
+    ],
+    "interval": [
+      1.0,
+      3.0
+    ],
+    "limit_probability_quadrature": 0.01145968442265683,
+    "mass_limit": "Take p_m=m^2, t_m=s/(2 alpha p_m); residual O(m/p_m) tends to zero while excitation has a fixed positive limit.",
+    "rows": [
+      {
+        "alpha": 1.0,
+        "analytic_continuum_excited_norm_lower_using_algebraic_bound": 0.0,
+        "analytic_continuum_excited_norm_lower_using_limit_integral": 0.0,
+        "analytic_continuum_residual_upper": 0.1609547531854149,
+        "carrier_momentum": 64,
+        "excited_probability": 0.01153595045781028,
+        "geometry_sines": 128,
+        "initial_projection_norm": 0.9999999999894007,
+        "mass": 1.0,
+        "parallel_transport_limit_probability": 0.01145968442265683,
+        "state_error_vs_parallel_transport": 0.12081966204696978,
+        "time": 0.0046875
+      },
+      {
+        "alpha": 1.0,
+        "analytic_continuum_excited_norm_lower_using_algebraic_bound": 0.0,
+        "analytic_continuum_excited_norm_lower_using_limit_integral": 0.02657253897314822,
+        "analytic_continuum_residual_upper": 0.08047737659270746,
+        "carrier_momentum": 128,
+        "excited_probability": 0.011478742015136613,
+        "geometry_sines": 192,
+        "initial_projection_norm": 0.9999999999979132,
+        "mass": 1.0,
+        "parallel_transport_limit_probability": 0.01145968442265683,
+        "state_error_vs_parallel_transport": 0.060886489062099175,
+        "time": 0.00234375
+      },
+      {
+        "alpha": 1.0,
+        "analytic_continuum_excited_norm_lower_using_algebraic_bound": 0.002393143138675516,
+        "analytic_continuum_excited_norm_lower_using_limit_integral": 0.06681122726950195,
+        "analytic_continuum_residual_upper": 0.04023868829635373,
+        "carrier_momentum": 256,
+        "excited_probability": 0.011464448070277179,
+        "geometry_sines": 256,
+        "initial_projection_norm": 0.9999999999936833,
+        "mass": 1.0,
+        "parallel_transport_limit_probability": 0.01145968442265683,
+        "state_error_vs_parallel_transport": 0.030528552745620417,
+        "time": 0.001171875
+      },
+      {
+        "alpha": 1.0,
+        "analytic_continuum_excited_norm_lower_using_algebraic_bound": 0.002393143138675516,
+        "analytic_continuum_excited_norm_lower_using_limit_integral": 0.06681122726950195,
+        "analytic_continuum_residual_upper": 0.04023868829635373,
+        "carrier_momentum": 256,
+        "excited_probability": 0.01146444807040359,
+        "geometry_sines": 384,
+        "initial_projection_norm": 0.9999999999998972,
+        "mass": 1.0,
+        "parallel_transport_limit_probability": 0.01145968442265683,
+        "state_error_vs_parallel_transport": 0.030528553192824506,
+        "time": 0.001171875
+      }
+    ],
+    "state_restriction": "Carrier H1 norms and negative kinetic energies diverge. This does not refute decoupling for a uniformly regular or energy-limited initial family.",
+    "theta_max": 0.20273255405408228,
+    "theta_min": 0.12058102840844402
+  },
+  "highest_resonance_branch_refinement": {
+    "branch_index": 32,
+    "coarse_crossing_mass": 33.52608509678507,
+    "coarse_sines": 192,
+    "fine_crossing_mass": 33.52608504801491,
+    "fine_sines": 384,
+    "mass_difference": 4.877015413740082e-08
+  },
+  "model": {
+    "alpha": 0.01,
+    "boundary": "Dirichlet on every retained even fast channel",
+    "domain": "H^2(I;C^r) intersect H_0^1(I;C^r)",
+    "full_field_limit_claimed": false,
+    "ground_energy_subtracted": false,
+    "hamiltonian": "alpha(derivative+D_r/(2v))^2 +m(N+1/2)/v-alpha W_r E_top/(4v^2)+B I",
+    "volume_interval": [
+      0.4,
+      1.8
+    ]
+  },
+  "not_claimed": [
+    "A heavy-mass finite-time adiabatic estimate for uniformly regular packets at fixed alpha",
+    "An all-time transition theorem from the observed block resonances",
+    "A zero-volume boundary prescription",
+    "Removal of the fast-channel or field ultraviolet cutoffs",
+    "A physical cosmological state or PC109 solution"
+  ],
+  "numerics": "Floating-point quadrature and eigendecompositions are reproducible Galerkin regressions, not directed-rounding certificates. Existence, self-adjointness, resonances, transport obstruction, and continuum error estimates are proved separately in CONTINUUM_THEOREMS.md.",
+  "raw_packet_geometry_convergence": [
+    {
+      "coarse_sines": 32,
+      "fine_sines": 64,
+      "full_state_difference": 2.3393674001158334e-06,
+      "mass": 5
+    },
+    {
+      "coarse_sines": 64,
+      "fine_sines": 128,
+      "full_state_difference": 2.4601670603015865e-07,
+      "mass": 5
+    },
+    {
+      "coarse_sines": 32,
+      "fine_sines": 64,
+      "full_state_difference": 3.9064640196660294e-06,
+      "mass": 20
+    },
+    {
+      "coarse_sines": 64,
+      "fine_sines": 128,
+      "full_state_difference": 4.015372254184527e-07,
+      "mass": 20
+    },
+    {
+      "coarse_sines": 32,
+      "fine_sines": 64,
+      "full_state_difference": 1.377024689591394e-05,
+      "mass": 80
+    },
+    {
+      "coarse_sines": 64,
+      "fine_sines": 128,
+      "full_state_difference": 1.833954327014328e-06,
+      "mass": 80
+    },
+    {
+      "coarse_sines": 32,
+      "fine_sines": 64,
+      "full_state_difference": 0.003371895783708232,
+      "mass": 400
+    },
+    {
+      "coarse_sines": 64,
+      "fine_sines": 128,
+      "full_state_difference": 3.872976628196023e-05,
+      "mass": 400
+    }
+  ],
+  "raw_packet_results": [
+    {
+      "combined_state_error_upper": 0.005143773870515576,
+      "energy_state_error_upper": 0.02830036344370072,
+      "even_fast_channels": 3,
+      "excited_probability": 2.580048005987739e-06,
+      "excited_probability_upper": 2.6458409630998792e-05,
+      "geometry_sines": 32,
+      "initial_derivative_norm": 3.0106348847317395,
+      "kappa_squared": 400.45528552277625,
+      "mass": 5,
+      "maximum_raw_potential": 6.2421875,
+      "mean_raw_potential": 2.3282738688638744,
+      "short_time_state_error_upper": 0.005143773870515576,
+      "state_error_vs_raw_compression": 0.0016062551549635676,
+      "time": 0.08
+    },
+    {
+      "combined_state_error_upper": 0.007795424299965129,
+      "energy_state_error_upper": 0.05615405408806354,
+      "even_fast_channels": 3,
+      "excited_probability": 8.650820995562183e-07,
+      "excited_probability_upper": 6.0768640016486814e-05,
+      "geometry_sines": 32,
+      "initial_derivative_norm": 3.0106348847317395,
+      "kappa_squared": 1576.6388952625828,
+      "mass": 20,
+      "maximum_raw_potential": 24.9921875,
+      "mean_raw_potential": 9.316437771465809,
+      "short_time_state_error_upper": 0.007795424299965129,
+      "state_error_vs_raw_compression": 0.000930099875635662,
+      "time": 0.08
+    },
+    {
+      "combined_state_error_upper": 0.018402026017763338,
+      "energy_state_error_upper": 0.11208365923917554,
+      "even_fast_channels": 3,
+      "excited_probability": 7.919900697218677e-08,
+      "excited_probability_upper": 0.0003386345615584388,
+      "geometry_sines": 32,
+      "initial_derivative_norm": 3.0106348847317395,
+      "kappa_squared": 6281.373334221809,
+      "mass": 80,
+      "maximum_raw_potential": 99.9921875,
+      "mean_raw_potential": 37.269093381873546,
+      "short_time_state_error_upper": 0.018402026017763338,
+      "state_error_vs_raw_compression": 0.00028142369421871864,
+      "time": 0.08
+    },
+    {
+      "combined_state_error_upper": 0.07497056851268713,
+      "energy_state_error_upper": 0.2504926759089149,
+      "even_fast_channels": 3,
+      "excited_probability": 1.9110414385847916e-08,
+      "excited_probability_upper": 0.0056205861431155146,
+      "geometry_sines": 32,
+      "initial_derivative_norm": 3.0106348847317395,
+      "kappa_squared": 31373.290342004348,
+      "mass": 400,
+      "maximum_raw_potential": 499.9921875,
+      "mean_raw_potential": 186.34992330404813,
+      "short_time_state_error_upper": 0.07497056851268713,
+      "state_error_vs_raw_compression": 0.00013824223725418682,
+      "time": 0.08
+    },
+    {
+      "combined_state_error_upper": 0.005143773870515576,
+      "energy_state_error_upper": 0.028300363443700363,
+      "even_fast_channels": 3,
+      "excited_probability": 2.5800539536489185e-06,
+      "excited_probability_upper": 2.6458409630998792e-05,
+      "geometry_sines": 64,
+      "initial_derivative_norm": 3.0106348847317395,
+      "kappa_squared": 400.4552855227662,
+      "mass": 5,
+      "maximum_raw_potential": 6.2421875,
+      "mean_raw_potential": 2.328273868863975,
+      "short_time_state_error_upper": 0.005143773870515576,
+      "state_error_vs_raw_compression": 0.0016062570060508144,
+      "time": 0.08
+    },
+    {
+      "combined_state_error_upper": 0.007795424299965129,
+      "energy_state_error_upper": 0.056154054088062816,
+      "even_fast_channels": 3,
+      "excited_probability": 8.650916394514764e-07,
+      "excited_probability_upper": 6.0768640016486814e-05,
+      "geometry_sines": 64,
+      "initial_derivative_norm": 3.0106348847317395,
+      "kappa_squared": 1576.6388952625427,
+      "mass": 20,
+      "maximum_raw_potential": 24.9921875,
+      "mean_raw_potential": 9.31643777146621,
+      "short_time_state_error_upper": 0.007795424299965129,
+      "state_error_vs_raw_compression": 0.0009301050041782727,
+      "time": 0.08
+    },
+    {
+      "combined_state_error_upper": 0.018402026017763338,
+      "energy_state_error_upper": 0.11208365923917409,
+      "even_fast_channels": 3,
+      "excited_probability": 7.920157287720292e-08,
+      "excited_probability_upper": 0.0003386345615584388,
+      "geometry_sines": 64,
+      "initial_derivative_norm": 3.0106348847317395,
+      "kappa_squared": 6281.373334221647,
+      "mass": 80,
+      "maximum_raw_potential": 99.9921875,
+      "mean_raw_potential": 37.26909338187516,
+      "short_time_state_error_upper": 0.018402026017763338,
+      "state_error_vs_raw_compression": 0.0002814282535888264,
+      "time": 0.08
+    },
+    {
+      "combined_state_error_upper": 0.07497056851268713,
+      "energy_state_error_upper": 0.2504926759089117,
+      "even_fast_channels": 3,
+      "excited_probability": 1.9583877406748956e-08,
+      "excited_probability_upper": 0.0056205861431155146,
+      "geometry_sines": 64,
+      "initial_derivative_norm": 3.0106348847317395,
+      "kappa_squared": 31373.290342003547,
+      "mass": 400,
+      "maximum_raw_potential": 499.9921875,
+      "mean_raw_potential": 186.34992330405618,
+      "short_time_state_error_upper": 0.07497056851268713,
+      "state_error_vs_raw_compression": 0.00013994421015649922,
+      "time": 0.08
+    },
+    {
+      "combined_state_error_upper": 0.005143773870515576,
+      "energy_state_error_upper": 0.02830036344370083,
+      "even_fast_channels": 3,
+      "excited_probability": 2.580054027289086e-06,
+      "excited_probability_upper": 2.6458409630998792e-05,
+      "geometry_sines": 128,
+      "initial_derivative_norm": 3.0106348847317395,
+      "kappa_squared": 400.4552855227792,
+      "mass": 5,
+      "maximum_raw_potential": 6.2421875,
+      "mean_raw_potential": 2.3282738688638447,
+      "short_time_state_error_upper": 0.005143773870515576,
+      "state_error_vs_raw_compression": 0.0016062570288917202,
+      "time": 0.08
+    },
+    {
+      "combined_state_error_upper": 0.007795424299965129,
+      "energy_state_error_upper": 0.056154054088063746,
+      "even_fast_channels": 3,
+      "excited_probability": 8.650919313431799e-07,
+      "excited_probability_upper": 6.0768640016486814e-05,
+      "geometry_sines": 128,
+      "initial_derivative_norm": 3.0106348847317395,
+      "kappa_squared": 1576.6388952625948,
+      "mass": 20,
+      "maximum_raw_potential": 24.9921875,
+      "mean_raw_potential": 9.31643777146569,
+      "short_time_state_error_upper": 0.007795424299965129,
+      "state_error_vs_raw_compression": 0.0009301051610982532,
+      "time": 0.08
+    },
+    {
+      "combined_state_error_upper": 0.018402026017763338,
+      "energy_state_error_upper": 0.11208365923917596,
+      "even_fast_channels": 3,
+      "excited_probability": 7.920441255480074e-08,
+      "excited_probability_upper": 0.0003386345615584388,
+      "geometry_sines": 128,
+      "initial_derivative_norm": 3.0106348847317395,
+      "kappa_squared": 6281.373334221857,
+      "mass": 80,
+      "maximum_raw_potential": 99.9921875,
+      "mean_raw_potential": 37.26909338187307,
+      "short_time_state_error_upper": 0.018402026017763338,
+      "state_error_vs_raw_compression": 0.0002814332985835459,
+      "time": 0.08
+    },
+    {
+      "combined_state_error_upper": 0.07497056851268713,
+      "energy_state_error_upper": 0.2504926759089159,
+      "even_fast_channels": 3,
+      "excited_probability": 1.9593884271020463e-08,
+      "excited_probability_upper": 0.0056205861431155146,
+      "geometry_sines": 128,
+      "initial_derivative_norm": 3.0106348847317395,
+      "kappa_squared": 31373.290342004588,
+      "mass": 400,
+      "maximum_raw_potential": 499.9921875,
+      "mean_raw_potential": 186.34992330404577,
+      "short_time_state_error_upper": 0.07497056851268713,
+      "state_error_vs_raw_compression": 0.00013997995976101568,
+      "time": 0.08
+    }
+  ],
+  "status": "passed",
+  "theorems": {
+    "Galerkin_convergence": "An explicit O(M^-1) finite-time state error follows for H^2 initial states from sine-projection tails; density gives strong convergence for every L^2 initial state.",
+    "kinetic_bound": "kappa_m(f)^2=||f'||^2+(max w_m-<w_m>_f)/alpha for normalized f; w_m=m/(2v)-alpha/(8v^2).",
+    "resolvent_obstruction": "When b<5a, infinitely many excited compressed eigenbranches cross the top ground compressed eigenvalue at masses tending to infinity; local fast gaps remain positive and grow.",
+    "self_adjointness": "Unitary dilation gauge reduces to the Dirichlet Laplacian plus a bounded Hermitian matrix potential.",
+    "state_comparison": "||exp(-itH)P f-P exp(-itA_m)f|| <= alpha |t| kappa_m(f)/(sqrt(2) a), for f in H_0^1.",
+    "unrestricted_no_go": "For every fixed T>0, sup_(0<=t<=T) ||Q exp(-itH_m)P|| has a positive mass-independent lower bound."
+  }
+}

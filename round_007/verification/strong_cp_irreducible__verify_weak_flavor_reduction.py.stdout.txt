@@ -1,0 +1,99 @@
+{
+  "status": "Exact flavor reduction and conditional kernel-norm targets; no physical theta amplitude or upper bound computed",
+  "input_scope": "Same literal rounded-Yu benchmark as round006 decoupling residual; all masses common-scale tree parameters, not pole masses or a running fit",
+  "symbolic": {
+    "active_pair": "Im(V_i_alpha V_i_beta*) = a_i b_i (y_alpha x_beta - x_alpha y_beta)",
+    "active_WW_quartet": "(y_alpha x_beta-x_alpha y_beta)(a_i b_j-a_j b_i)(b_i b_j y_alpha y_beta-a_i a_j x_alpha x_beta)",
+    "bottom_WW_quartet": "-c_i c_j (a_i b_j-a_j b_i) x_alpha y_alpha",
+    "symbolic_expansions_verified": true,
+    "kernel_bound": "|sum T_a F_a| <= ||T||_1 ||F||_infinity; equality over unrestricted real arrays uses F_a=sign(T_a)"
+  },
+  "rigorous_rational_bounds": {
+    "heavy_mixing_probability_upper": "0.00000000021078783103939541284143361787485845637",
+    "rational_comparison_heavy_probability_less_than": "2.107879e-10",
+    "polar_reference_operator_and_Frobenius_distance_upper": "0.00000000010539391553080558385046068869534848080",
+    "WW_difference_l1_upper": "0.0000000034779992123832897379082761698514688351",
+    "rational_comparison_WW_l1_less_than": "3.478001e-9",
+    "proof_inputs": {
+      "A_max": "26400725289/5000000000",
+      "C_minus_Amax_positive_principal_minor": "284062333490758965253502451791631827431844882693572170530999967428253326988220770923319240993613981419/2845364509219534433908462508846328566650776357028462841358669553475000000000000000000"
+    },
+    "method": "Interlacing plus exact Tr[B(C-Amax I)^(-2)B^T], followed by a polar and quartet norm inequality. All comparisons are rational; no eigenvalue rounding used."
+  },
+  "full_broken_EW_down_masses_GeV": [
+    "0.002226537832561963875385247335928606",
+    "0.04418286011176239913916509300180068",
+    "2.297856622550676028144447889757644",
+    "3002.530409122831916911692857881203",
+    "100498.7562112089985765250660986295",
+    "105232.6683630103274340344276008035"
+  ],
+  "literal_Yu_up_masses_GeV": [
+    "0.001015857886123841518229411019149708",
+    "0.5131473911070775834088079304014919",
+    "143.3681626272723389588578892723704"
+  ],
+  "spectator_bottom_column": 2,
+  "left_heavy_mixing_probability": "0.0000000002107875841609343403205594968041732",
+  "light_unitarity_defect_operator_norm": "0.000000000210787265114713325367871181001459",
+  "polar_reference_CKM_J": "0.00003256076658293938099455607752462329",
+  "up_phase_weights_a_i_b_i": [
+    "0.1000720460789382525756768705109447",
+    "-0.1000481201397479344446033319960718",
+    "-0.00002392593919031813107353851487288741"
+  ],
+  "checks": {
+    "charged_current_isometry": true,
+    "neutral_projector_rank_three": true,
+    "exact_down_rephasing_used": true,
+    "active_pair_factorization": true,
+    "up_GIM_sum_zero": true,
+    "all_pure_neutral_flavor_words_real": true,
+    "mixed_SM_neutral_bottom_terms_zero": true,
+    "new_neutral_SM_gauge_bottom_rows_zero": true,
+    "Wh_tensor_is_mass_weighted_WZ_tensor": true,
+    "mass_basis_rephasing_invariance": true
+  },
+  "residuals": {
+    "pair": "2.010764683385948796148028192762379e-87",
+    "rephasing": "5.547594532400391516012731036334778e-88",
+    "up_GIM": "9.115324445476142983170873797735094e-98",
+    "Higgs_tensor": "1.498136433501503464689871812434777e-95",
+    "bottom_WZ": "4.886727348438301736907776254621917e-88",
+    "bottom_Wh": "4.263769789423061250637641391570843e-92"
+  },
+  "declared_reference_prefactor": {
+    "formula": "(g^2/(16 pi^2))^2",
+    "g": "0.65",
+    "value": "0.000007158367167383771907651187570609791",
+    "warning": "For Wh or any other convention, move all different gauge factors and mass ratios into the kernel before using the displayed budget."
+  },
+  "conditional_kernel_norm_targets": {
+    "WW_difference_from_polar_unitary_reference": {
+      "l1_coefficient_norm": "9.378318588070227318869715161849436e-11",
+      "coefficient_norm_times_declared_WW_prefactor": "6.713344786610684834472771165108132e-16",
+      "kernel_sup_norm_budget_for_1e_minus_11_in_this_normalization": "14895.70447795907665400253510137622"
+    },
+    "WZ_full_three_down_index_tensor": {
+      "l1_coefficient_norm": "0.000000000155805083763074194275262694519215",
+      "coefficient_norm_times_declared_WW_prefactor": "1.115309996121068733502527886450137e-15",
+      "kernel_sup_norm_budget_for_1e_minus_11_in_this_normalization": "8966.117074875103658005304207441324"
+    },
+    "Wh_full_three_down_index_tensor": {
+      "l1_coefficient_norm": "0.000000004681976395051524581308669884664283",
+      "coefficient_norm_times_declared_WW_prefactor": "3.351530610480266584884015818099467e-14",
+      "kernel_sup_norm_budget_for_1e_minus_11_in_this_normalization": "298.3711373164818903005792659597341"
+    }
+  },
+  "GIM_weighted_diagnostics": {
+    "WW_delta_tensor_l1": "9.596182866553599035537109312685494e-22",
+    "WZ_tensor_l1": "3.893441633494460062628520991114238e-21",
+    "scope": "Index-weighted diagnostics only; not a completed multi-mediator loop calculation."
+  },
+  "not_established": [
+    "A bound on actual renormalized loop kernels",
+    "Gauge-complete two-loop direct theta matching",
+    "A complete list of all chirality/mass prefactors in mixed gauge graphs",
+    "An all-order or total strong-CP angle bound"
+  ]
+}

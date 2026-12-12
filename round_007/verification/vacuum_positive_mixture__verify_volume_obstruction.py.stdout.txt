@@ -1,0 +1,4 @@
+PASS 24 exact and numerical checks
+Hard two-cell total volume gives reflection norm -1/4.
+Unconstrained positive mixtures retain d<V>/dB=-Var(V), as required.
+Physical-algebra, contour and external-time qualifications are part of the theorem.

@@ -1,0 +1,114 @@
+{
+  "claim": "One-loop CP-even hypercharge/new-current polarization and hard kinetic threshold at H=0.",
+  "scheme": "MSbar; Delta K_low=Pi_heavy(0), with the same light massless modes subtracted in full and EFT theories.",
+  "kernel": "F(P,m2;mu2)=integral_0^1 dx x(1-x) log[mu2/(m2+P x(1-x))]",
+  "normalization": "Pi_Ya(P)=gY ga/(4 pi^2) sum_i [Nc Yi (qLi+qRi)] F; a massless Weyl mode uses its one chiral charge.",
+  "reference_delta": "0.1",
+  "gY": "0.36",
+  "gA_prime": "0.01",
+  "gT": "0.01",
+  "matching_scale_GeV": "100000.0",
+  "new_new_kinetic_mixing": "0.01",
+  "heavy_down_masses_H_zero_GeV": [
+    "3002.53040880638888864706339868",
+    "100498.756211208902702192649128",
+    "105232.668363010251275469558701"
+  ],
+  "exotic_E_mass_GeV": "10000.0",
+  "heavy_mass_basis_diagonal_charges": {
+    "A_prime": {
+      "left": [
+        "0.823963243727263625187827076702",
+        "-1.0",
+        "-0.823963243727263625187827076702"
+      ],
+      "right": [
+        "-0.00808232534879477597551918297606",
+        "-0.990099009900990099009900990099",
+        "-0.991763371374810639910317474648"
+      ]
+    },
+    "T": {
+      "left": [
+        "0.911981621863631812593913538351",
+        "1.31865646307119307799076922475e-141",
+        "0.088018378136368187406086461649"
+      ],
+      "right": [
+        "0.0155834065158032350043635928206",
+        "2.01122860125146334196737216107e-146",
+        "0.00000122440004976052613398711161182"
+      ]
+    }
+  },
+  "heavy_weights_NcY_times_chiral_sum_including_E": {
+    "A_prime": [
+      "-0.815880918378468849212307893726",
+      "1.9900990099009900990099009901",
+      "1.81572661510207426509814455135",
+      "-1.0"
+    ],
+    "T": [
+      "-0.927565028379435047598277131172",
+      "-1.31867657535720559262418889847e-141",
+      "-0.0880196025364179479322204487606",
+      "-2.0"
+    ]
+  },
+  "massless_right_down_total_weights": {
+    "A_prime": "0.0100552933754044851042623522766",
+    "T": "-0.984415369084147004469502420068"
+  },
+  "full_Weyl_traces": {
+    "A_prime": "2.0",
+    "T": "-4.0"
+  },
+  "hard_threshold_original_charge_basis": {
+    "A_prime": "-0.000160047161318512410716852096745",
+    "T": "-0.000238686141283255406409093265621"
+  },
+  "hard_threshold_canonical_new_basis": [
+    "-0.000158859658223017074360813525464",
+    "-0.000237894806840995324998926298349"
+  ],
+  "hard_threshold_tree_vector_eigenbasis": [
+    "-0.000142532124481908094867856289956",
+    "-0.000248022022456317631635997026585"
+  ],
+  "tree_vector_masses_GeV": [
+    "634.875953871807865439410356317",
+    "63776.9163974696164766078628361"
+  ],
+  "beta_K_Ya_at_zero_Ymix_original_basis": {
+    "A_prime": "-0.0000607927101854026628663276779258",
+    "T": "0.000121585420370805325732655355852"
+  },
+  "full_Euclidean_polarizations": [
+    {
+      "P_GeV2": "9015188.85580706078232253070859",
+      "Pi_YA_prime": "-0.000156211469535612038900446448883",
+      "Pi_YT": "-0.000365423180945639292637510976371",
+      "Pi_Y_2A_prime_plus_T": "-0.000677846120016863370438403874136"
+    },
+    {
+      "P_GeV2": "10000000000.0",
+      "Pi_YA_prime": "-0.0000579171006817590547748479959501",
+      "Pi_YT": "-0.0000969268717457023445749098162985",
+      "Pi_Y_2A_prime_plus_T": "-0.000212761073109220454124605808199"
+    }
+  ],
+  "checks": [
+    "exact Feynman-parameter moments",
+    "tanh-sinh versus Gauss-Legendre integrals",
+    "orthonormal heavy right vectors",
+    "heavy plus light charge trace",
+    "RG logarithm sign and normalization",
+    "trace-free full polarization mu independence"
+  ],
+  "limits": [
+    "The constant threshold is local matching for external momentum below the integrated masses; it is not inserted into a 60 TeV vector graph as a constant.",
+    "Displayed finite-momentum values are Euclidean current correlators, not timelike pole mixing.",
+    "No theta coefficient, gauge two-loop norm bound or complete broken-EW matching is computed.",
+    "The mixing is one radiative order; the induced upstream endpoint restores the mixed-up class at an additional order."
+  ]
+}

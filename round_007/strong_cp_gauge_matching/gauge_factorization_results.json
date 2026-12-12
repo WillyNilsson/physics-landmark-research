@@ -1,0 +1,191 @@
+{
+  "claim": "The leading unbroken-EW new-vector/Higgs mixed mass phase vanishes for the neutral-SM re-embedding at zero tree hypercharge mixing.",
+  "topology": {
+    "open_words": [
+      [
+        "U",
+        "Udag",
+        "Y",
+        "V1",
+        "V2"
+      ],
+      [
+        "U",
+        "Udag",
+        "Y",
+        "V2",
+        "V1"
+      ]
+    ],
+    "H_placements": [
+      {
+        "word": [
+          "U",
+          "Udag",
+          "Y",
+          "V1",
+          "V2"
+        ],
+        "external_H": "Y",
+        "H_chord": [
+          0,
+          1
+        ],
+        "new_boson_chord": [
+          3,
+          4
+        ],
+        "singlet_bridge_after_vertex": 2
+      },
+      {
+        "word": [
+          "U",
+          "Udag",
+          "Y",
+          "V1",
+          "V2"
+        ],
+        "external_H": "Udag",
+        "H_chord": [
+          0,
+          2
+        ],
+        "new_boson_chord": [
+          3,
+          4
+        ],
+        "singlet_bridge_after_vertex": 2
+      },
+      {
+        "word": [
+          "U",
+          "Udag",
+          "Y",
+          "V2",
+          "V1"
+        ],
+        "external_H": "Y",
+        "H_chord": [
+          0,
+          1
+        ],
+        "new_boson_chord": [
+          3,
+          4
+        ],
+        "singlet_bridge_after_vertex": 2
+      },
+      {
+        "word": [
+          "U",
+          "Udag",
+          "Y",
+          "V2",
+          "V1"
+        ],
+        "external_H": "Udag",
+        "H_chord": [
+          0,
+          2
+        ],
+        "new_boson_chord": [
+          3,
+          4
+        ],
+        "singlet_bridge_after_vertex": 2
+      }
+    ],
+    "no_upstream_new_vector_or_Goldstone_vertex": true,
+    "closed_direct_theta_paths_without_down_pair": {
+      "U Udag V1 V2": 0,
+      "U Udag Y V1 V2": 0
+    },
+    "extra_down_pair_admits_closed_paths": 12,
+    "qualification": "The enumeration applies to a single fermion component. Disconnected loops, real traced-up terms, tadpoles and counterterms are handled in the proof."
+  },
+  "determinant": {
+    "primary_1PI_mixed_mass_vertex": "Absent: the sole allowed open-chain graph has a fermion bridge.",
+    "primary_1PI_new_mass_correction_Q_rows": "0 exactly",
+    "primary_1PI_Lu_Sigma": "0 exactly",
+    "primary_1PI_mixed_logdet_product": "0 exactly",
+    "auxiliary_common_left_mixed_logdet_residual": "0 exactly",
+    "nonzero_isolated_mixed_trace": "-15/13 + 49*I/13",
+    "identical_logdet_subtraction": "-15/13 + 49*I/13",
+    "Hermitian_left_factor_determinant": "5*a**2 + 5*a + 1",
+    "general_proof": "For an actual common-left/reducible coefficient: Tr(M^-1 L Sigma) - 1/2 Tr[(M^-1 L M)(M^-1 Sigma)+(M^-1 Sigma)(M^-1 L M)] = 0 by cyclicity.",
+    "convention_warning": "The arbitrary-Sigma auxiliary identity is not used to insert L Sigma artificially into a 1PI mass matrix. Canonical field normalization has real positive determinants."
+  },
+  "Goldstones_and_CP": {
+    "charge_mismatch": {
+      "A_prime": {
+        "original_Q_rows_zero": true,
+        "nonzero_rows": [
+          [
+            "0",
+            "0",
+            "0",
+            "MD",
+            "-2*u",
+            "2*I*u"
+          ],
+          [
+            "-f",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "-f",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "T": {
+        "original_Q_rows_zero": true,
+        "nonzero_rows": [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "-u",
+            "I*u"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      }
+    },
+    "pure_down_mass_and_gauge_sector_real_in_common_basis": true,
+    "scope": "Goldstone Yukawas are proportional to QL M-M QR; the same endpoint restriction holds for every real vector/Goldstone linear combination."
+  },
+  "direct_matching": "No analytic direct pure-gluon coefficient exists at the single-down-spurion mixed-up monomial. Pure-down gauge/Higgs classes are CP-prime even; extra down pairs or external Higgs backgrounds are separate orders.",
+  "kinetic_mixing_counting": "One-loop-generated hypercharge mixing first restores the missing mixed-up endpoint with an extra radiative order; it is not set to zero to all orders.",
+  "exclusions": [
+    "additional internal EW vev insertions",
+    "higher-dimensional derivative/dipole operators",
+    "additional Yukawa pairs or scalar-Higgs connecting interactions",
+    "arbitrary O(1) boundary hypercharge mixing",
+    "a claim of a total strong-angle bound"
+  ]
+}

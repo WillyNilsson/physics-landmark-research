@@ -1,0 +1,200 @@
+{
+  "round": "007",
+  "date": "2026-12-12",
+  "full_landmark_solution": false,
+  "external_expert_verdict": null,
+  "lean_compilation": false,
+  "novelty_certified": false,
+  "claims": [
+    {
+      "id": "007-CP-1",
+      "problem": "PC-2",
+      "claim": "Neutral-SM gauging is anomaly free and preserves all-degree colored-bilinear/scalar selection",
+      "status": "exact charge-lattice argument and rational anomaly checks",
+      "assumptions": [
+        "Specified SM x U(1)A-prime x U(1)T field content",
+        "All original SM fields neutral under the new generators; scalar charges unchanged",
+        "Real renormalizable aligned benchmark retained"
+      ],
+      "verification": [
+        "strong_cp_gauge_matching/NEUTRAL_GAUGE_EMBEDDING.md",
+        "strong_cp_gauge_matching/verify_neutral_embedding.py"
+      ],
+      "limits": [
+        "A changed physical gauging, not a basis relabeling",
+        "Lepton-number-violating and multi-fermion catalogue not asserted unchanged",
+        "No full-angle or phenomenological completion"
+      ]
+    },
+    {
+      "id": "007-CP-2",
+      "problem": "PC-2",
+      "claim": "Leading new-vector/up-Higgs mixed mass phase and exact stated analytic direct-topological monomial vanish",
+      "status": "scoped topology/support proof with exact symbolic checks",
+      "assumptions": [
+        "Two up Yukawas, one external down-Higgs vertex, one new gauge exchange",
+        "No additional internal electroweak vevs or Higgs-connecting scalar interaction",
+        "Zero leading-order hypercharge/new mixing at a declared scale",
+        "Same light basis and analytic light-spurion expansion for direct hard matching"
+      ],
+      "verification": [
+        "strong_cp_gauge_matching/GAUGE_FACTORIZATION.md",
+        "strong_cp_gauge_matching/verify_gauge_factorization.py"
+      ],
+      "limits": [
+        "Uses absent linked 1PI graph and separately zero log-det product",
+        "Extra Yukawa pairs, internal vevs, portals, dipoles and broader direct matching excluded",
+        "One-loop kinetic mixing regenerates a linked interaction at higher order"
+      ]
+    },
+    {
+      "id": "007-CP-3",
+      "problem": "PC-2",
+      "claim": "Exact one-loop hypercharge/new-current polarization with heavy and massless projectors",
+      "status": "calculated CP-even kernel, exact moments, independent high-precision quadrature",
+      "assumptions": [
+        "Unbroken electroweak background and specified exact heavy singlet mixing",
+        "MSbar kinetic-matrix convention, delta=.1, gY=.36, gA-prime=gT=.01, mu=100 TeV",
+        "Local threshold means momenta below integrated masses; full kernel supplied separately"
+      ],
+      "verification": [
+        "strong_cp_gauge_matching/KINETIC_MATCHING.md",
+        "strong_cp_gauge_matching/match_kinetic_mixing.py"
+      ],
+      "limits": [
+        "Not a theta coefficient or bound",
+        "Zero ultraviolet trace does not remove split-mass finite effects",
+        "Lower-EFT anomaly/Wess-Zumino matching not completed"
+      ]
+    },
+    {
+      "id": "007-CP-4",
+      "problem": "PC-2",
+      "claim": "Uniform classical vacuum basin and all-degree tree-quality bound over the displaced vacuum",
+      "status": "exact rational contraction, positive Hessian, and all-degree coefficient-box certificate",
+      "assumptions": [
+        "Specified renormalizable scalar boundary; seven-coordinate local gauge slice",
+        "Every CP-even derivative-free potential operator of dimension at least five with real |c|<=1 in the declared conjugate-pair basis",
+        "Independent colored-mass/direct-topological coefficient boxes retained from round006",
+        "Cutoff 2.4e18 GeV, coherent .1<=delta<=1",
+        "Renormalizable inverse and scalar magnitudes enlarged over entire proven basin",
+        "Quality correction relative to the selected zero-angle renormalizable branch"
+      ],
+      "verification": [
+        "strong_cp_vacuum_quality/POTENTIAL_QUALITY_BASIN.md",
+        "strong_cp_vacuum_quality/verify_potential_quality.py"
+      ],
+      "limits": [
+        "Bound is tree quality <1.125219e-11, not total physical theta",
+        "Does not allow arbitrary lower-degree CP-prime-odd boundary terms",
+        "No global minimum, nonlinear full one-loop basin, or radiative quality-insertion theorem"
+      ]
+    },
+    {
+      "id": "007-CP-5",
+      "problem": "PC-2",
+      "claim": "Explicit CP-prime-odd gaugeless two-loop scalar-potential force and an allowed dimension-five phase displacement",
+      "status": "exact kernel and GIM identities plus two independent high-precision numerical implementations",
+      "assumptions": [
+        "Specified literal benchmark and zero tree Higgs-singlet portals",
+        "Gaugeless charged Goldstone, MSbar, mu=MF=100 TeV",
+        "Leading phase response uses tree phase Hessian",
+        "Scale check combines two-loop explicit derivative with one-loop Yukawa insertion into V1",
+        "Phase slice through the tree broken-Higgs stationary point; zero charged-Goldstone potential mass"
+      ],
+      "verification": [
+        "strong_cp_vacuum_quality/TWO_LOOP_PHASE_FORCE.md",
+        "strong_cp_vacuum_quality/verify_phase_forces.py",
+        "strong_cp_gauge_matching/audit_phase_force.py"
+      ],
+      "limits": [
+        "A=-.00141431376106773 GeV^4 is a potential coefficient, not theta",
+        "Gauge/W vacuum terms and full RG trajectory excluded",
+        "Generic allowed renormalizable CP-prime-odd boundary remains independent"
+      ]
+    },
+    {
+      "id": "007-CP-6",
+      "problem": "PC-2",
+      "claim": "Exact rank-three weak projector, bottom-spectator restriction, rational heavy-admixture and quartet bounds",
+      "status": "symbolic flavor identities, exact rational bounds and high-precision matrices",
+      "assumptions": [
+        "Full six-state aligned tree texture and literal rounded-Yu input re-diagonalized",
+        "New-current bottom support uses neutral-SM gauging",
+        "Conditional kernel contractions use exactly declared real arrays and normalization"
+      ],
+      "verification": [
+        "strong_cp_irreducible/WEAK_FLAVOR_REDUCTION.md",
+        "strong_cp_irreducible/verify_weak_flavor_reduction.py"
+      ],
+      "limits": [
+        "Bottom exclusion applies to mixed-neutral tensors; four-charged-current class retains bottom",
+        "p<2.107879e-10 and quartet l1 bound are flavor/matrix statements",
+        "Physical kernel bounds, complete chirality classification and direct topological coefficients not calculated",
+        "Common-scale tree inputs are not pole masses or a new fit"
+      ]
+    },
+    {
+      "id": "007-VAC-1",
+      "problem": "PC-109",
+      "claim": "Positive canonical mixtures preserve fixed-background reflection positivity and give exact variance source/Hessian",
+      "status": "measure proof and exact symbolic identities",
+      "assumptions": [
+        "Each canonical measure reflection positive on the same reflected background and physical algebra",
+        "Positive discrete weights or declared positive continuous prior",
+        "Specified canonical oscillator measure and compact zero-mode treatment"
+      ],
+      "verification": [
+        "vacuum_positive_mixture/POSITIVE_MIXTURE_ENSEMBLE.md",
+        "vacuum_positive_mixture/verify_positive_mixture.py"
+      ],
+      "limits": [
+        "No hard scalar-norm constraint remains",
+        "G second derivative is -Var(N)/4, not the old entropy term",
+        "Does not establish a gravitational quantum measure or select prior data"
+      ]
+    },
+    {
+      "id": "007-VAC-2",
+      "problem": "PC-109",
+      "claim": "Unique stable leading homogeneous radius over an unchanged-volume open parameter box for discrete and bounded-slope continuous priors",
+      "status": "outward-rounded interval certificate with independent massive momentum integrals",
+      "assumptions": [
+        "Declared leading short-circle free-winding compactification ansatz",
+        "Fixed supplied volume and weak-gravity parameter",
+        "Discrete ratio/prior box or positive continuous compact prior with bounded log slope",
+        "Radius in [.99,1.01] and lower kinetic coefficient within .001 of reference"
+      ],
+      "verification": [
+        "vacuum_positive_mixture/POSITIVE_MIXTURE_ENSEMBLE.md",
+        "vacuum_positive_mixture/verify_positive_mixture.py"
+      ],
+      "limits": [
+        "No complete off-shell gravity determinant or all-mode stability",
+        "Small curvature and lower prior endpoint remain supplied data",
+        "Actual finite particle thresholds still move geometry"
+      ]
+    },
+    {
+      "id": "007-VAC-3",
+      "problem": "PC-109",
+      "claim": "Exact response/positivity tradeoff for positive fluctuating-volume ensembles",
+      "status": "elementary general measure theorem and complete finite counterexample",
+      "assumptions": [
+        "B-independent positive measure and fixed domain, finite differentiable exponential moments",
+        "Reflection-invariant normalized measure and V=Vplus+Theta Vplus",
+        "Vplus belongs to the physical positive-time observable algebra"
+      ],
+      "verification": [
+        "vacuum_positive_mixture/VOLUME_SHIFT_POSITIVITY.md",
+        "vacuum_positive_mixture/verify_volume_obstruction.py"
+      ],
+      "limits": [
+        "d<V>/dB=-Var(V), RP requires Var(V)>=2Var(Vplus)",
+        "Hard total volume with fluctuating physical half-volume fails RP; finite example gives -1/4",
+        "No universal gravitational no-go: pointwise volume forms, gauge coordinates, external time and complex contours require separate analysis"
+      ]
+    }
+  ],
+  "measurement_status": "PC-308 remains a prior explored landmark without a new claim in this round."
+}

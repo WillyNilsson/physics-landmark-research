@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Chiral Nelson–Barr Models: Quality and Cosmology",
+    "authors": "P. Asadi, S. Homiller, Q. Lu, M. Reece",
+    "version": "arXiv:2212.03882v3",
+    "url": "https://arxiv.org/abs/2212.03882v3",
+    "read_url": "https://arxiv.org/html/2212.03882v3",
+    "scope": "Sections 3.2–3.3 and 5: prior radiative and higher-dimensional quality problem; no model-specific coefficient imported",
+    "access": "Primary arXiv full text read through search service"
+  },
+  {
+    "title": "Two-loop effective potential for a general renormalizable theory and softly broken supersymmetry",
+    "author": "S. P. Martin",
+    "version": "arXiv:hep-ph/0111209v2",
+    "url": "https://arxiv.org/abs/hep-ph/0111209v2",
+    "read_url": "https://arxiv.org/pdf/hep-ph/0111209",
+    "scope": "Equations 2.26–2.28, 4.4–4.5, 4.14–4.15: finite sunset, Weyl multiplicities and two-loop scalar/fermion functions",
+    "access": "Primary arXiv PDF read through search service; returned document identifies v2"
+  },
+  {
+    "title": "Two-loop Renormalization Group Equations in the Standard Model",
+    "authors": "M. Luo, Y. Xiao",
+    "version": "arXiv:hep-ph/0207271v2",
+    "url": "https://arxiv.org/abs/hep-ph/0207271v2",
+    "read_url": "https://arxiv.org/pdf/hep-ph/0207271",
+    "scope": "Equations 1–4: matrix orientation and one-loop up-spurion part of the down Yukawa beta function",
+    "access": "Primary arXiv PDF read through search service; returned document identifies v2"
+  }
+]

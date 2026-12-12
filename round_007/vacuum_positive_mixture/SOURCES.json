@@ -1,0 +1,128 @@
+{
+  "round": "007",
+  "scope": "Targeted primary-source audit of canonical positivity, fixed-volume and unimodular ensembles, constant-sector mixtures and prior Casimir work. New formulas are derived in the notes and verified locally. No claim of novelty or solved landmark is made.",
+  "sources": [
+    {
+      "id": "reflection_positivity",
+      "authors": ["Arthur Jaffe", "Gordon Ritter"],
+      "title": "Reflection Positivity and Monotonicity",
+      "arxiv": "0705.0712",
+      "url": "https://arxiv.org/abs/0705.0712",
+      "pdf_url": "https://arxiv.org/pdf/0705.0712",
+      "journal": "Journal of Mathematical Physics 49, 052301 (2008)",
+      "read_scope": "Primary full PDF audited in round006: introduction and Section 2 reflection definitions, Theorem 1 and proof, plus the nearby curvature qualification. Not newly reread in round007. Used for the reflection framework, not as the source of the finite volume example or the elementary mixture proof.",
+      "prior_round_manifest": "../../round_006/vacuum_gaussian/SOURCES.json"
+    },
+    {
+      "id": "fixed_and_weighted_volume",
+      "authors": ["Bartomeu Fiol", "Jaume Garriga"],
+      "title": "Semiclassical Unimodular Gravity",
+      "arxiv": "0809.1371",
+      "url": "https://arxiv.org/abs/0809.1371",
+      "pdf_url": "https://arxiv.org/pdf/0809.1371",
+      "journal": "JCAP 08 (2010) 015",
+      "read_scope": "Primary full PDF retrieved. Read introduction, Section 3.3, full Section 4 generalized volume weights including equation (4.1), and the beginning of Section 5. Used for the distinction between fixed-volume histories, weighted sums over volumes and finite-volume semiclassical limitations. No positivity theorem or full-paper audit attributed to it.",
+      "retrieval_refs": ["turn117561347view0", "turn955448122view2", "turn424181856view3"]
+    },
+    {
+      "id": "quantum_unimodular_measure",
+      "authors": ["Gustavo P. de Brito", "Oleg Melichev", "Roberto Percacci", "Antonio D. Pereira"],
+      "title": "Can quantum fluctuations differentiate between standard and unimodular gravity?",
+      "arxiv": "2105.13886",
+      "url": "https://arxiv.org/abs/2105.13886",
+      "pdf_url": "https://arxiv.org/pdf/2105.13886",
+      "journal": "JHEP 12 (2021) 090",
+      "read_scope": "Primary full PDF retrieved. Read the introduction and Section II formal path-integral equivalence, particularly equations (4)-(14), gauge-volume/Faddeev-Popov treatment and fixed-total-volume qualification. The beta-function calculation was not fully audited. Used to motivate precise measure and physical-algebra distinctions; no gravitational reflection-positivity theorem inferred.",
+      "retrieval_refs": ["turn972441514view0", "turn955448122view0", "turn424181856view0", "turn792500602view2"]
+    },
+    {
+      "id": "cosmological_boundary_state",
+      "authors": ["Wilfried Buchmuller", "Norbert Dragon"],
+      "title": "The cosmological constant as a boundary term",
+      "arxiv": "2203.15714",
+      "url": "https://arxiv.org/abs/2203.15714",
+      "pdf_url": "https://arxiv.org/pdf/2203.15714",
+      "journal": "JHEP 08 (2022) 167",
+      "read_scope": "Primary full PDF retrieved. Read abstract, introduction and Section 4, including equations (32)-(44), the Hamiltonian, nondynamical volume element, boundary states and evolution distinction. Used for the role of state data and the distinction between volume prescriptions. No complete gravitational positivity construction attributed to it.",
+      "retrieval_refs": ["turn972441514view1", "turn955448122view1", "turn424181856view1"]
+    },
+    {
+      "id": "unimodular_radiative_scope",
+      "authors": ["Antonio Padilla", "Ippocratis D. Saltas"],
+      "title": "A note on classical and quantum unimodular gravity",
+      "arxiv": "1409.3573",
+      "url": "https://arxiv.org/abs/1409.3573",
+      "pdf_url": "https://arxiv.org/pdf/1409.3573",
+      "read_scope": "Primary full PDF retrieved. Read the introduction and semiclassical radiative-instability/boundary-value discussion on pages 1-3. Used to distinguish a fixed integration-constant boundary ensemble from the fixed-volume shift identity. Not a complete audit of every quantum formulation discussed in the paper.",
+      "retrieval_refs": ["turn972441514view2", "turn424181856view2"]
+    },
+    {
+      "id": "local_sequestering",
+      "authors": ["Nemanja Kaloper", "Antonio Padilla", "David Stefanyszyn", "George Zahariade"],
+      "title": "A Manifestly Local Theory of Vacuum Energy Sequestering",
+      "arxiv": "1505.01492",
+      "url": "https://arxiv.org/abs/1505.01492",
+      "pdf_url": "https://arxiv.org/pdf/1505.01492",
+      "journal": "Physical Review Letters 116, 051302 (2016)",
+      "read_scope": "Primary full PDF retrieved again. Reread introduction, global/Jordan auxiliary structure and start of the local form construction on pages 1-3. Broader prior audit is in round004. Used for its additional auxiliary structure, matter-loop cancellation within its model and residual curvature data, not to identify its measure with the present positive Euclidean ensemble.",
+      "retrieval_refs": ["turn117561347view1", "turn792500602view0"],
+      "prior_round_manifest": "../../round_004/vacuum/SOURCES.json"
+    },
+    {
+      "id": "sequestering_canonical_sector_weights",
+      "authors": ["R. Bufalo", "J. Kluson", "M. Oksanen"],
+      "title": "Canonical formulation and path integral for local vacuum energy sequestering",
+      "arxiv": "1606.01282",
+      "url": "https://arxiv.org/abs/1606.01282",
+      "pdf_url": "https://arxiv.org/pdf/1606.01282",
+      "journal": "Physical Review D 94, 044005 (2016)",
+      "read_scope": "Primary full PDF retrieved. Read introduction and the constant-sector/boundary-weight discussion in Section 4, especially equations (4.3) and (4.7)-(4.9), with the corresponding conclusion. This is prior art for constant-sector integrations and state weights. Its Lorentzian amplitudes with positive modulus-squared boundary weights are not assumed to be positive Euclidean probability measures.",
+      "retrieval_refs": ["turn478308602view0", "turn657910932view0", "turn657910932view1"]
+    },
+    {
+      "id": "massive_casimir_prior",
+      "authors": ["Emilian Dudas", "Mariano Quiros"],
+      "title": "Five-dimensional Massive Vector Fields and Radion Stabilization",
+      "arxiv": "hep-th/0503157",
+      "url": "https://arxiv.org/abs/hep-th/0503157",
+      "read_scope": "Relevant full Section 5 was audited in round004 for massive supersymmetric spectra and positive/zero Casimir minima. Not newly reread. Establishes prior direction, not the present conditional radius certificate or a gravitational completion.",
+      "prior_round_manifest": "../../round_004/vacuum/SOURCES.json"
+    },
+    {
+      "id": "heat_kernel_prior",
+      "authors": ["D. V. Vassilevich"],
+      "title": "Heat kernel expansion: user's manual",
+      "arxiv": "hep-th/0306138",
+      "url": "https://arxiv.org/abs/hep-th/0306138",
+      "read_scope": "Primary technical review audited in round005 for the spinor squared operator in Section 3.3 and Laplace coefficient (4.27). Not newly reread. Retained as context for the distinction between exact free flat winding terms and the uncomputed curved/gravitational operators.",
+      "prior_round_manifest": "../../round_005/vacuum_control/SOURCES.json"
+    },
+    {
+      "id": "signed_mass_parity_prior",
+      "authors": ["Federico Bonetti", "Thomas W. Grimm", "Stefan Hohenegger"],
+      "title": "One-loop Chern-Simons terms in five dimensions",
+      "arxiv": "1302.2918",
+      "url": "https://arxiv.org/abs/1302.2918",
+      "read_scope": "Primary paper Section 2 and Tables 2.1-2.2 were audited in round005 for signed massive representations and gauge/mixed parity-odd terms. Not newly reread. The neutral opposite-mass pair is used only for the specified parity-even free spectrum; no complete global-anomaly classification of the gravitational ensemble is claimed.",
+      "prior_round_manifest": "../../round_005/vacuum_control/SOURCES.json"
+    },
+    {
+      "id": "microcanonical_prior_context",
+      "authors": ["Andrew Strominger"],
+      "title": "Microcanonical quantum field theory",
+      "journal": "Annals of Physics 146(2), 419-457 (1983)",
+      "doi": "10.1016/0003-4916(83)90040-4",
+      "url": "https://www.sciencedirect.com/science/article/pii/0003491683900404",
+      "read_scope": "Primary publisher abstract only was retrieved in round006. Its equivalence claim concerns an appropriate bulk limit. No full proof or finite-regulator reflection-positivity theorem is inferred. Not newly retrieved in round007.",
+      "prior_round_manifest": "../../round_006/vacuum_gaussian/SOURCES.json"
+    }
+  ],
+  "novelty_audit": {
+    "canonical_positive_mixtures": "Elementary consequence of linearity of the reflection norm; no priority claim.",
+    "constant_sector_integrations": "Established sequestering and quantum-state prior work; not introduced here.",
+    "volume_weight_ensembles": "Established unimodular and microcanonical context, with important measure and boundary differences.",
+    "source_and_variance": "Direct derivatives of a Laplace integral, explicitly calculated here for the changed ensemble.",
+    "conditional_volume_obstruction": "An elementary covariance identity applied to a stated physical observable algebra, with a complete finite example; not a universal quantum-gravity no-go and no priority claim.",
+    "radius_branch": "A certified property of the stated leading reduced action, not an observed-curvature prediction or a fully protected mechanism."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "claim": "Independent read-only numerical review of the charged-Goldstone phase-force coefficient, not theta.",
+  "method": "Physical-GeV weak-flavor mass matrices; complementary dilogarithm; separate FFS/barFFS direct complex-phase evaluation.",
+  "A_GeV4": "-0.00141431376106773286982515787602202989140556138",
+  "direct_complex_phase_points": [
+    [
+      ".17",
+      "-.23"
+    ],
+    [
+      "-.17",
+      ".23"
+    ]
+  ],
+  "direct_phase_difference_error_GeV4": "1.076746043209018688e-83",
+  "dA_dlog_mu2_from_finite_factor_four_GeV4": "-0.000262690571841476332333041909166729253670772257",
+  "difference_from_sibling_A_GeV4": "2.6661488384825181375e-48",
+  "difference_from_sibling_scale_derivative_GeV4": "3.5674607807801663762e-49",
+  "qualification": "Confirms the specified gaugeless zero-tree-portal potential subcalculation; no gauge completion or total-angle claim."
+}

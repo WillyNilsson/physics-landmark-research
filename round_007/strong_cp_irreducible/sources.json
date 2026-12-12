@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-12",
+  "scope": "Primary-source context for the exact benchmark flavor reduction. Kernel coefficients are not borrowed from estimates or assumed to be one.",
+  "sources": [
+    {
+      "id": "valenti_vecchi_2021",
+      "title": "The CKM Phase and theta-bar in Nelson-Barr Models",
+      "authors": ["Alessandro Valenti", "Luca Vecchi"],
+      "arxiv": "2105.09122v2",
+      "url": "https://arxiv.org/html/2105.09122v2",
+      "read": "Section 2.2, generalization to several mediators, and Appendix B, especially B.2",
+      "use": "Established mass-basis charged/neutral/Higgs organization, analytic versus electroweak-suppressed contributions, and GIM context. The single-mediator simplification and unknown coefficients are not imported as a multi-mediator bound."
+    },
+    {
+      "id": "banno_et_al_2024",
+      "title": "Closer look at the matching condition for radiative QCD theta parameter",
+      "authors": ["Tatsuya Banno", "Junji Hisano", "Teppei Kitahara", "Naohiro Osamura"],
+      "arxiv": "2311.07817v2",
+      "url": "https://arxiv.org/html/2311.07817v2",
+      "read": "Abstract, introduction, and the Nelson-Barr application, including prior-round reading",
+      "use": "Maintains the separate obligation to match direct topological terms; a selected mass-phase calculation is not assumed to be complete."
+    },
+    {
+      "id": "alves_nishi_vecchi_2026",
+      "title": "Nelson-Barr Models with Vector-Like Quark Doublets",
+      "arxiv": "2604.02506v1",
+      "url": "https://arxiv.org/html/2604.02506v1",
+      "read": "Introduction, model setup, and section V, especially equations (45)-(50)",
+      "use": "Alternative lead assessed: minimal doublet mediation has an accidental up/down spurionic exchange that forbids the indicated analytic two-loop invariant. This is prior work, not a result of this project. A doublet model, its scalar protection and matching have not been constructed here."
+    }
+  ],
+  "prior_project_input": "../../round_006/strong_cp_deformation/verify_dilated_quality.py",
+  "benchmark_qualification": "The literal rounded up rotation defines the input Yu; the verifier re-diagonalizes it. Inputs are common-scale tree parameters, not pole masses or a new fit.",
+  "new_project_derivations": [
+    "Exact spectator and rank-three projector reduction for the displayed six-state benchmark",
+    "Componentwise interlacing/resolvent upper bound on heavy charged-current probability",
+    "Polar-reference and quartet l1 bounds",
+    "Conditional sup-norm targets for explicitly declared real kernel arrays"
+  ],
+  "novelty_certified": false
+}

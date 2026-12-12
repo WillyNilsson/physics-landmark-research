@@ -1,0 +1,113 @@
+{
+  "round": "007",
+  "status": "exact conditional obstruction for positive Euclidean volume ensembles; not a universal gravity no-go",
+  "checks_passed": 24,
+  "checks": [
+    "general_reflection_variance_identity",
+    "hard_total_volume_negative_reflection_norm",
+    "positive_tilt_volume_response_equals_minus_variance",
+    "positive_two_volume_variance_certificate",
+    "log_partition_convexity",
+    "finite_cells_reflection_symmetry",
+    "finite_cells_volume_response",
+    "finite_cells_quantitative_RP_shift_tradeoff",
+    "finite_cells_positive_mixture_reflection_norm",
+    "complete_finite_volume_reflection_matrix_is_positive_rank_one_mixture",
+    "complete_reflection_matrix_positive_determinant",
+    "hard_volume_partition_shift_identity",
+    "hard_volume_mean_is_three",
+    "hard_half_volume_variance",
+    "hard_volume_negative_reflection_norm",
+    "hard_volume_reflection_Gram_determinant",
+    "complete_hard_volume_reflection_matrix_has_negative_eigenvalue",
+    "ordinary_probability_covariance_remains_positive_despite_RP_failure",
+    "independent_scalar_Gaussian_integrals_for_cell_weights",
+    "proper_uniform_cosmological_prior_retains_volume_tilt",
+    "proper_prior_relative_volume_weights_shift",
+    "external_time_Hamiltonian_shift_cancels_density_0",
+    "external_time_Hamiltonian_shift_cancels_density_1",
+    "finite_positive_ensemble_response_and_RP_tradeoff_at_three_bulk_terms"
+  ],
+  "theorem": {
+    "response": "d<BulkVolume>/dB=-Var(BulkVolume)",
+    "RP_identity": "<Theta F F>=Var(V)/2-Var(Vplus), F=Vplus-<V>/2",
+    "consequence": "Exact shift independence forces fixed V; RP then forces deterministic measurable half-volume.",
+    "hypotheses": [
+      "B-independent positive measure and domain",
+      "finite differentiable exponential moments",
+      "reflection-invariant normalized measure",
+      "V=Vplus+Theta Vplus",
+      "Vplus belongs to the physical positive-time algebra"
+    ]
+  },
+  "finite_cell_certificate": {
+    "allowed_cell_volumes": [
+      1,
+      2
+    ],
+    "canonical_scalar_sectors": [
+      1,
+      2
+    ],
+    "hard_total_volume": 3,
+    "hard_reflection_norm": "-1/4",
+    "hard_Gram": "Matrix([[1, 3/2], [3/2, 2]])",
+    "complete_hard_reflection_matrix": "Matrix([[0, 1/2], [1/2, 0]])",
+    "hard_ordinary_covariance_matrix": "Matrix([[1/4, -1/4], [-1/4, 1/4]])",
+    "unconstrained_complete_reflection_matrix": "(rho1*v1*v1^T+rho2*v2*v2^T)/Z, v_s=(c_s*t,sqrt(2)*c_s^2*t^2)",
+    "positive_unconstrained_results": [
+      {
+        "B": -2,
+        "mean_total_volume": 3.708061859109722,
+        "variance_total_volume": 0.2504963639100276,
+        "variance_half_volume": 0.12466210091852117,
+        "reflection_norm_centered_half_volume": 0.0005860810364926489
+      },
+      {
+        "B": 0,
+        "mean_total_volume": 2.8761959371337595,
+        "variance_total_volume": 0.49686574999225686,
+        "variance_half_volume": 0.246168138504453,
+        "reflection_norm_centered_half_volume": 0.002264736491675426
+      },
+      {
+        "B": 2,
+        "mean_total_volume": 2.1886898369146195,
+        "variance_total_volume": 0.1714401942495708,
+        "variance_half_volume": 0.08544395481859336,
+        "reflection_norm_centered_half_volume": 0.00027614230619204085
+      }
+    ],
+    "independent_Gaussian_checks": [
+      {
+        "N": "1.0",
+        "cell_volume": "1.0",
+        "error": "0.0"
+      },
+      {
+        "N": "1.0",
+        "cell_volume": "2.0",
+        "error": "0.0"
+      },
+      {
+        "N": "2.0",
+        "cell_volume": "1.0",
+        "error": "0.0"
+      },
+      {
+        "N": "2.0",
+        "cell_volume": "2.0",
+        "error": "-1.5557538e-61"
+      }
+    ]
+  },
+  "scope_limits": [
+    "Coordinate half-volumes need not be gravitational Dirac observables.",
+    "A gauge-fixed or complex gravitational contour need not define the positive measure assumed here.",
+    "At fixed background all coordinate volumes are deterministic; the theorem causes no new problem.",
+    "With a pointwise prescribed volume form, coordinate half-volumes are deterministic; relational regions require a separate algebra audit.",
+    "External volume used as an evolution parameter is different from a fluctuating volume observable.",
+    "No blanket exclusion of unimodular gravity, vacuum energy sequestering or a UV completion is claimed."
+  ],
+  "script_sha256": "bc9ee2e0f495c945c0f7779c56fbc16b99eac90e62015b560df97774a90d16b7"
+}

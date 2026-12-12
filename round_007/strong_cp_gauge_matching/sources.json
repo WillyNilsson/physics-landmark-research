@@ -1,0 +1,72 @@
+{
+  "scope": "Primary-source context and exact source uses for the neutral-SM re-embedding, scoped gauge-factorization proof and one-loop kinetic threshold. No historical-priority claim is made.",
+  "sources": [
+    {
+      "id": "schwichtenberg_tremper_ziegler_2018",
+      "authors": ["Jakob Schwichtenberg", "Paul Tremper", "Robert Ziegler"],
+      "title": "A grand-unified Nelson-Barr model",
+      "journal": "European Physical Journal C 78 (2018) 910",
+      "doi": "10.1140/epjc/s10052-018-6388-6",
+      "url": "https://link.springer.com/article/10.1140/epjc/s10052-018-6388-6",
+      "read": "Section 4, especially section 4.2, Fig. 2 and Eq. (4.11)",
+      "use": "Known charged-SM new-vector/up-Higgs danger with an explicit upstream g_qq. Its coefficient and estimate are not transferred to the changed gauging."
+    },
+    {
+      "id": "asadi_homiller_lu_reece_2023",
+      "authors": ["Pouya Asadi", "Samuel Homiller", "Qianshu Lu", "Matthew Reece"],
+      "title": "Chiral Nelson-Barr models: Quality and cosmology",
+      "journal": "Physical Review D 107 (2023) 115012",
+      "doi": "10.1103/PhysRevD.107.115012",
+      "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.107.115012",
+      "read": "Primary abstract and publication metadata; prior-round analysis also treated this framework",
+      "use": "Attribution of chiral gauge symmetry as established Nelson-Barr prior work. No claim that this paper supplied our exact charge table, operator isomorphism or benchmark calculation."
+    },
+    {
+      "id": "luo_xiao_multiple_u1",
+      "authors": ["Mingxing Luo", "Yong Xiao"],
+      "title": "Renormalization Group Equations in Gauge Theories with Multiple U(1) Groups",
+      "arxiv": "hep-ph/0212152v2",
+      "version_date": "2003-02-13",
+      "journal": "Physics Letters B 555 (2003) 279-286",
+      "url": "https://arxiv.org/pdf/hep-ph/0212152",
+      "read": "Gauge-kinetic convention in section II; section III.C, Eqs. (22)-(23)",
+      "use": "Checks the additive beta function in the noncanonical kinetic-matrix convention, using kappa=1/2 for Weyl fermions. Finite threshold projectors and integrals are derived separately here."
+    },
+    {
+      "id": "banno_hisano_kitahara_osamura_2024",
+      "authors": ["Tatsuya Banno", "Junji Hisano", "Teppei Kitahara", "Naohiro Osamura"],
+      "title": "Closer look at the matching condition for radiative QCD theta parameter",
+      "arxiv": "2311.07817v2",
+      "version_date": "2024-02-28",
+      "journal": "JHEP 02 (2024) 195",
+      "url": "https://arxiv.org/html/2311.07817v2",
+      "read": "Abstract, introduction and Nelson-Barr application, also audited in prior rounds",
+      "use": "Maintains the distinction between a mass-determinant subcalculation and independent direct topological matching."
+    },
+    {
+      "id": "martin_two_loop_potential",
+      "authors": ["Stephen P. Martin"],
+      "title": "Two-loop effective potential for a general renormalizable theory and softly broken supersymmetry",
+      "arxiv": "hep-ph/0111209v2",
+      "version_date": "2002-03-29",
+      "url": "https://arxiv.org/pdf/hep-ph/0111209",
+      "read": "Section 4, Eqs. (4.4)-(4.5), (4.14)-(4.15), and the sunset formulas (2.26)-(2.28)",
+      "use": "Independent review of the sibling charged-Goldstone potential: explicit Weyl counting, a complementary-dilogarithm numerical calculation and direct finite-phase diagonalizations. Not used to claim a theta amplitude in this directory."
+    }
+  ],
+  "prior_project_inputs": [
+    "../../round_004/strong_cp_uv/verify_gauged_embedding.py",
+    "../../round_005/strong_cp_electroweak/NEUTRAL_EXCHANGE_ZERO.md",
+    "../../round_005/strong_cp_electroweak/verify_neutral_factorization.py",
+    "../../round_006/strong_cp_matching/SM_SECTOR_FLOOR.md",
+    "../../round_006/strong_cp_gauge/CHARGE_RESOLVENT.md",
+    "../../round_006/strong_cp_spectrum/COUPLING_HOMOTHETY.md",
+    "../../round_006/strong_cp_deformation/DILATION_QUALITY_WINDOW.md"
+  ],
+  "reviewed_companion_files": [
+    "../strong_cp_irreducible/WEAK_FLAVOR_REDUCTION.md",
+    "../strong_cp_irreducible/verify_weak_flavor_reduction.py",
+    "../strong_cp_vacuum_quality/verify_phase_forces.py",
+    "../strong_cp_vacuum_quality/phase_force_results.json"
+  ]
+}

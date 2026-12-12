@@ -1,0 +1,205 @@
+{
+  "round": "007",
+  "status": "exact positive scalar mixture; conditional gravitational branch, no full solution",
+  "checks_passed": 41,
+  "checks": [
+    "specified_canonical_measure_cancels_oscillator_normalization",
+    "exact_mixture_source",
+    "exact_mixture_negative_variance_Hessian",
+    "exact_mean_source_response",
+    "posterior_odds_from_winding_action",
+    "continuous_uniform_prior_exact_source",
+    "continuous_uniform_prior_exact_variance",
+    "continuous_uniform_prior_variance_positivity_form",
+    "continuous_uniform_zero_source_limit",
+    "continuous_uniform_zero_variance_limit",
+    "full_two_variable_mixture_Hessian_00",
+    "full_two_variable_mixture_Hessian_01",
+    "full_two_variable_mixture_Hessian_10",
+    "full_two_variable_mixture_Hessian_11",
+    "reflection_Gram_determinant",
+    "two_canonical_sectors_have_positive_reflection_Gram",
+    "unconstrained_norm_variance",
+    "volume_multiplier_variation",
+    "radius_variation_includes_mixture_source",
+    "metric_variation_includes_mixture_source",
+    "off_shell_curvature_identity",
+    "bulk_shift_is_constant_at_fixed_volume",
+    "reduced_first_derivative",
+    "reduced_Hessian_negative_variance_identity",
+    "homogeneous_winding_norm_first_variation",
+    "massive_free_determinant_matches_direct_momentum_integral",
+    "massive_pressure_matches_direct_momentum_integral",
+    "massive_Hessian_matches_direct_momentum_integral",
+    "canonical_reference_has_positive_curvature_and_two_Hessians",
+    "kernel_for_uniform_radius_derivative_is_monotone",
+    "interval_certificate_canonical_derivative_above_point65_on_radius_band",
+    "open_box_mixture_force_and_variance_derivative_below_1e_minus100",
+    "opposite_endpoint_signs_and_unique_stationary_point_for_entire_open_box",
+    "local_and_fixed_volume_Hessians_positive_throughout_open_box",
+    "baseline_mixture_radius_shift_bounded_by_exp_minus_1e25",
+    "continuous_density_source_and_variance_bounds_in_same_open_box",
+    "continuous_density_open_box_unique_stationarity_and_positive_Hessians",
+    "continuous_baseline_shift_is_positive_and_below_1e_minus28",
+    "continuous_uniform_source_moments_match_direct_density_integrals",
+    "canonical_limiting_roots_and_threshold_responses_reproduced",
+    "finite_massive_thresholds_not_removed_by_constant_shift_identity"
+  ],
+  "canonical_measure": "Each real oscillator uses dphi_s=sqrt(N_s/Nref) dpi; normalized compact zero mode treated separately.",
+  "exact_identities": {
+    "source": "G_prime=mean_N/2",
+    "Hessian": "G_second=-Var_N/4",
+    "fixed_volume_radius": "L F_prime=B_local+r/2-(PhiV/L^2) Var_N at a stationary point"
+  },
+  "reflection_Gram_example": "Matrix([[1, 0, 9/16], [0, 3/16, 0], [9/16, 0, 55/128]])",
+  "massive_direct_integral_checks": {
+    "W_error": "5.659799424266695229693199556804869862926582e-73",
+    "pressure_error": "-4.5278395394133561837545596454438958903412656e-72",
+    "Hessian_error": "1.81113581576534247350182385817755835613650624e-71"
+  },
+  "reference": {
+    "N0": "0.196992651567597072993025800640551816088196957",
+    "Q0": "2.83985428764623718206749462233437252035729013",
+    "P0": "-7.52813063506873779910490209407962560881145332",
+    "r0": "0.0267795189080196446329517996127847124355787624",
+    "R0": "0.00000000000010711807563207857853180719845113884974231505",
+    "PhiV": "330297621065176630818033571123.610002744778042",
+    "local_bracket": "0.736628179811337439664611855547647455697990379",
+    "canonical_fixed_volume_Hessian": "0.75001793926534726198108775535403981191577976",
+    "kappa_squared": "0.000000000001",
+    "cutoff_L0": 100,
+    "gravity_loop_power_counting_14_kappa2_cutoff3": "0.000014"
+  },
+  "open_box_certificate": {
+    "L_interval": [
+      "0.99",
+      "1.01"
+    ],
+    "N1_interval": "N0+[-0.001,+0.001]",
+    "N2_over_N1_interval": [
+      "1.05",
+      "1.20"
+    ],
+    "prior_odds_interval": [
+      "0.5",
+      "2"
+    ],
+    "unchanged_PhiV": true,
+    "unchanged_kappa2": true,
+    "fixed_pair_mass_L0": 2,
+    "outward_rounded_canonical_derivative_lower": "0.688446147258315732863917370142273954277441955",
+    "posterior_exponent_lower": "1586508836364872005623234640.17240622396951764",
+    "mixture_variance_derivative_log_bound": "-1586508836364872005623234577.93724294439317211",
+    "endpoint_sign_margin_lower": "0.00588446147258315732863917370142273954277441955",
+    "local_radion_bracket_lower": "0.667834667586389783427699244124313880074306773",
+    "baseline_mixture_shift_bound": "0 < L_mixture-1 < exp(-1e25)"
+  },
+  "coupling_response": [
+    {
+      "N1": "0.195992651567597072993025800640551816088196957",
+      "extra_scalar_mass_L0": null,
+      "canonical_reference_L": "0.998674151543549846248250729237318183568061828",
+      "R_over_R0": "0.999336855891720750383555519211140698351283866",
+      "local_radion_bracket": "0.744110231127283223304281429593374129140995441",
+      "fixed_volume_Hessian_over_PhiV": "0.761486088863302535449542884132827817807993865",
+      "equal_prior_posterior_log_bound": "-3245395427992554586328883495.50694518830376622",
+      "scope": "canonical limiting root; mixture correction is nonzero and exponentially bounded"
+    },
+    {
+      "N1": "0.196992651567597072993025800640551816088196957",
+      "extra_scalar_mass_L0": null,
+      "canonical_reference_L": "1.0",
+      "R_over_R0": "1.0",
+      "local_radion_bracket": "0.736628179811337439664611855547647455697990379",
+      "fixed_volume_Hessian_over_PhiV": "0.75001793926534726198108775535403981191577976",
+      "equal_prior_posterior_log_bound": "-3253310209004927561062328410.28472099402841612",
+      "scope": "canonical limiting root; mixture correction is nonzero and exponentially bounded"
+    },
+    {
+      "N1": "0.197992651567597072993025800640551816088196957",
+      "extra_scalar_mass_L0": null,
+      "canonical_reference_L": "1.0013408839659368774891120499467847715966543",
+      "R_over_R0": "1.0006702173872953222605576874593218459905943",
+      "local_radion_bracket": "0.729106399878520340582660292677644014737711821",
+      "fixed_volume_Hessian_over_PhiV": "0.738571758946287101329219565039799477108504537",
+      "equal_prior_posterior_log_bound": "-3261073783649509394761575588.01694242440511454",
+      "scope": "canonical limiting root; mixture correction is nonzero and exponentially bounded"
+    }
+  ],
+  "finite_spectrum_thresholds": [
+    {
+      "N1": "0.196992651567597072993025800640551816088196957",
+      "extra_scalar_mass_L0": "0.0",
+      "canonical_reference_L": "0.59561042160966575368320327755349109233970699",
+      "R_over_R0": "0.77175800715617181971058814053987174628619866",
+      "local_radion_bracket": "2.96540356966776380020742307789168290432475667",
+      "fixed_volume_Hessian_over_PhiV": "23.5923500830959205516072480102500345289311505",
+      "equal_prior_posterior_log_bound": "-9170666489685280618258530981.42026494516446715",
+      "scope": "canonical limiting root; mixture correction is nonzero and exponentially bounded"
+    },
+    {
+      "N1": "0.196992651567597072993025800640551816088196957",
+      "extra_scalar_mass_L0": "1.0",
+      "canonical_reference_L": "0.610815998205050331126298332127141392168798753",
+      "R_over_R0": "0.781547182328137071460021203467650869445294248",
+      "local_radion_bracket": "2.69644713018550108768486548310534381452547892",
+      "fixed_volume_Hessian_over_PhiV": "19.398970498676232457528308151740246923369729",
+      "equal_prior_posterior_log_bound": "-8719762762144638275751413764.21598112047957176",
+      "scope": "canonical limiting root; mixture correction is nonzero and exponentially bounded"
+    },
+    {
+      "N1": "0.196992651567597072993025800640551816088196957",
+      "extra_scalar_mass_L0": "5.0",
+      "canonical_reference_L": "0.900162429096264137799512736423007086999636042",
+      "R_over_R0": "0.948768901838727078015834767030389261902549995",
+      "local_radion_bracket": "0.820033159508734940968730270242561427643940702",
+      "fixed_volume_Hessian_over_PhiV": "1.26463617329347961428674653102441859431264381",
+      "equal_prior_posterior_log_bound": "-4014983003663383834748681549.41265477493968398",
+      "scope": "canonical limiting root; mixture correction is nonzero and exponentially bounded"
+    }
+  ],
+  "continuous_prior": {
+    "exact_specialization": "Uniform density on [N1,N2], canonical oscillator measure.",
+    "general_theorem_assumptions": "Positive C1 density on [N1,N2], support endpoint N1>0, d(log rho)/dN <= M.",
+    "log_slope_bound_M": "100.0",
+    "minimum_classical_norm_K": "323789453058696035377128216100.847195536126857",
+    "posterior_tail_rate_lower": "161894726529348017688564107950.423597768063429",
+    "mean_source_displacement_upper": "6.17685344938472468223224599702720099421308709e-30",
+    "radius_derivative_correction_upper": "2.59755320936442202601827913315486076074498863e-29",
+    "local_radion_bracket_lower": "0.667834667586389783427699244098598103301598995",
+    "baseline_radius_displacement_upper": "8.97216648532869619095636554648905028061413427e-30",
+    "scaling": "O(1/PhiV), distinct from exponential suppression for a separated discrete sector.",
+    "independent_uniform_density_integrals": [
+      {
+        "K": "0.1",
+        "mean_N": "0.219993333333777777735449739682539254983742716",
+        "variance_N": "0.000133333306666670899470306878383838374315006143"
+      },
+      {
+        "K": "1.0",
+        "mean_N": "0.2199333337777735450158725883213615261873673",
+        "variance_N": "0.000133330666708994116409812314579761592888020449"
+      },
+      {
+        "K": "10.0",
+        "mean_N": "0.219333777354920207797094590142970017465314918",
+        "variance_N": "0.000133067089355266004067889652712843314411614122"
+      },
+      {
+        "K": "100.0",
+        "mean_N": "0.213739294290013373927276775061383043341759721",
+        "variance_N": "0.000110375335613475813436804484347763769096244664"
+      }
+    ]
+  },
+  "scope_limits": [
+    "Fixed-background RP is proved by positive mixing of canonical RP measures, not by positive covariance alone.",
+    "The scalar mixture has no hard norm constraint.",
+    "The exact bulk-shift identity still depends on a fixed-volume or pointwise volume-form ensemble.",
+    "A separate theorem audits the possible reflection-positivity cost of fixed volume.",
+    "The leading five-graviton winding count is not a full off-shell gravitational determinant.",
+    "The small curvature and prior couplings remain supplied data; no observed-value selection is claimed.",
+    "Local EFT power counting does not establish a full gravitational contour, all-loop completion, or ultraviolet theory."
+  ],
+  "script_sha256": "4208200e5627791d8160c72833c6c45854256a5f90e5d952bfa10ba1a4971e2f"
+}

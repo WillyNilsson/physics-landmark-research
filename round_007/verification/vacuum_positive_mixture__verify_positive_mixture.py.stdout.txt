@@ -1,0 +1,5 @@
+PASS 41 exact, integral and interval checks
+Positive canonical mixture: G_second=-Var(N)/4.
+Certified radius derivative lower bound: 0.688446147258315733
+Certified open-box local mass bracket lower bound: 0.667834667586389783
+The scalar positivity repair does not by itself establish the volume/gravity completion.

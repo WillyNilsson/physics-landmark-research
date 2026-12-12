@@ -1,0 +1,74 @@
+{
+  "exact": {
+    "two_real_Goldstone_Weyl_multiplicity_FFS": "yu^2+yd^2",
+    "chirality_flip_coefficient": "-2*yu*yd*mu*md",
+    "kernel_identity_exact": true,
+    "kernel_scale_derivative_exact": true,
+    "exact_down_GIM_moments_zero_through": 3,
+    "fourth_down_moment": "m1*m2*f^2*u^2*MF^2",
+    "renormalizable_eta_mix_fixed_radius_phase": "alpha=-beta=atan(m12sq/(2*kappa*U^2))/2"
+  },
+  "gaugeless_two_loop": {
+    "scheme": "MSbar gaugeless potential, zero tree H-singlet portals; g=0 charged Goldstone, mu=MF",
+    "A_GeV4": "-0.00141431376106773286982515787602202989140556138",
+    "potential_odd": "A*sin(beta-alpha)",
+    "phase_convention": "eta1=U exp(i alpha), eta2=-i U exp(i beta), chi real positive",
+    "two_loop_phase_response": [
+      {
+        "delta": 1.0,
+        "alpha_leading_two_loop": -1.4643234139506041e-21,
+        "beta_leading_two_loop": 1.4643234139506041e-21
+      },
+      {
+        "delta": 0.1,
+        "alpha_leading_two_loop": -1.464323413950604e-23,
+        "beta_leading_two_loop": 1.464323413950604e-23
+      }
+    ],
+    "dA_dlog_mu_squared_GeV4": "-0.000262690571841476332333041909166729253670772257",
+    "betaYd_insertion_into_V1_odd_amplitude_GeV4": "0.000525381143682952664666083818333458507341544513",
+    "RG_scale_cancellation_absolute_error_GeV4": 3.375961638328369e-81,
+    "direct_complex_matrix_phase_check_error_GeV4": 2.566011243413237e-75,
+    "special_I_degenerate_limit_error": 6.441984162289069e-26,
+    "special_I_massless_limit_error": 7.82446199180701e-24,
+    "up_GIM_residual": 5.772112096497067e-87,
+    "down_GIM_residuals": [
+      1.7479263782595862e-88,
+      5.94749917218134e-97,
+      6.786487635738508e-101,
+      8.572405434617062e-101
+    ],
+    "Hu12_literal_rounded_O_input": "-0.000017123690786779128761908810130778654",
+    "scope": "Two-loop scalar-potential force, not theta; W/gauge graphs and generic CP-prime-odd boundary terms excluded"
+  },
+  "dimension_five_potential_example": {
+    "operator": "(chi^dagger eta1 eta2)|chi|^2/Lambda+h.c., coefficient+1",
+    "gauge_invariant_and_CP_even": true,
+    "CP_prime_odd": true,
+    "tree_colored_theta_remains_zero": true,
+    "cases": [
+      {
+        "delta": 1.0,
+        "phase_alpha_equals_beta": "-0.000000000000423969268778868230864656357419755663015227025",
+        "leading_phase": "-0.000000000000423969268778868230864656457008085975045042321",
+        "chi_fractional_shift": "2.3857126305009172377915292200503785e-27",
+        "eta_radius_fractional_shift": "9.0471398592069335320909128803845828e-26",
+        "relative_eta_phase_remains_minus_pi_over_two": true
+      },
+      {
+        "delta": 0.1,
+        "phase_alpha_equals_beta": "-0.000000000423969268778868230765068126696056159791132284",
+        "leading_phase": "-0.000000000423969268778868230864656457008085975045042321",
+        "chi_fractional_shift": "2.3857126305009172374580059851255927e-21",
+        "eta_radius_fractional_shift": "9.0471398592069335301650288828462776e-20",
+        "relative_eta_phase_remains_minus_pi_over_two": true
+      }
+    ]
+  },
+  "not_claimed": [
+    "Complete gauge-dependent two-loop vacuum",
+    "Physical theta",
+    "Full RG flow from a UV boundary",
+    "Global potential minimum"
+  ]
+}

@@ -14,7 +14,16 @@ distinct from external expert review.
 
 ## Read the work
 
-- [Round 006 report](round_006/REPORT.md): the current continuation, with an
+- [Round 007 report](round_007/REPORT.md): the current continuation, with an
+  exact classical vacuum basin and an all-degree tree-quality bound over the
+  shifted vacuum; a neutral-SM gauge modification, completed leading gauge-class
+  zero and explicit one-loop kinetic mixing; a cross-checked two-loop phase
+  force and exact weak-flavor/mixing bounds. Positive scalar mixtures retain a
+  conditional stable radius family, while a separate volume-response and
+  reflection-positivity theorem identifies the remaining gravitational obstacle.
+- [Round 007 claim registry](round_007/claim_registry.json) and
+  [internal cross-review](round_007/REVIEW.md).
+- [Round 006 report](round_006/REPORT.md): the previous continuation, with an
   exact stationary-Higgs completion of the scoped portal/up cancellation,
   a complete one-loop local scalar curvature calculation, a mass-preserving
   deformation and local continuation for every $0<\delta\le1$ along that
@@ -60,9 +69,9 @@ distinct from external expert review.
 
 | Landmark | Checked results | What remains unresolved |
 | --- | --- | --- |
-| Cosmological constant, PC-109 | Prior conditional instability theorem; conditional fixed-sector additive-shift identity; corrected global quantum equations; scalar-composite control obstruction; exact finite-mode quadratic integral and connected hard-norm reflection-positivity counterexample | Selected flux data; matched renormalized composites; complete off-shell gravity spectrum; a Lorentzian completion resolving the hard-constraint obstruction; ultraviolet completion |
+| Cosmological constant, PC-109 | Prior conditional results and explicit corrections; positive canonical mixtures with revised variance Hessian; interval-certified leading stable radius family; exact volume-response/reflection-positivity tradeoff and complete finite counterexample | Physical gravitational measure/algebra and boundary-state prescription; selected volume/prior data; complete off-shell gravity spectrum; observed-curvature mechanism and threshold control; ultraviolet completion |
 | Quantum measurement, PC-308 | Prior finite apparatus results; established Bell law applied to arbitrary finite interacting Hamiltonians and a programmed X/Z apparatus; explicit noninvasive-feedback signalling counterexample | An original empirically discriminating or regulator-independent physical completion; the broad finite law is adopted prior art |
-| Strong CP, PC-2 | Anomaly-free tree embedding; scoped one-radiative-order zero; completed stationary-Higgs portal/up zero; complete local one-loop curvature and exact continuation at a stated boundary; conditional all-degree tree-quality window under a mass-preserving deformation; exact gauge-sensitive resolvent | Complete physical-angle matching, linked new-gauge and electroweak-suppressed terms, quality insertions and vacuum shifts, pole spectrum, running/refit, phenomenology and cosmology |
+| Strong CP, PC-2 | Anomaly-free neutral-SM gauge modification and all-degree operator transfer; completed scoped gauge/portal zeros; explicit one-loop kinetic mixing; exact classical vacuum basin and tree-quality bound over it; scoped two-loop phase force; exact weak-flavor reduction and rational heavy-mixing bounds; prior local one-loop curvature continuation | Complete physical-angle matching and actual weak/heavy kernels; regenerated higher-order gauge terms and direct topological matching; loop-corrected vacuum and radiative quality insertions; allowed renormalizable alignment-breaking boundaries; pole spectrum, running/refit, phenomenology and cosmology |
 
 The original positive vacuum-energy minimum is a result for an **assumed
 potential**. The motivating exactly projectable action does not have the
@@ -112,6 +121,19 @@ open. The new vacuum hard-norm prescription fails an exact fixed-background
 reflection-positivity test; its reduced stationary point is not promoted to a
 unitary physical solution.
 
+Round 007 removes the fixed-classical-vacuum-magnitude premise from the
+coefficient-box tree-quality bound: a rational contraction enclosure controls
+every higher-dimension potential term, and the enlarged bound remains below
+1.125219e-11 for the stated delta interval. A changed neutral-SM gauging removes
+the leading new-vector/up-Higgs class while preserving operator restrictions.
+Its one-loop kinetic mixing is calculated, and its higher-order theta effect
+remains uncomputed. The surviving weak sector has an exact spectator reduction
+and a rational heavy-admixture bound. A separately calculated two-loop scalar
+phase force is cross-checked with an independent implementation. On the vacuum
+branch, positive scalar mixtures repair the fixed-background norm failure, but
+a new theorem and complete finite example expose the separate fixed-volume
+positivity problem under stated physical-observable hypotheses.
+
 ## Reproduce
 
     python -m pip install -r requirements.txt
@@ -121,12 +143,13 @@ unitary physical solution.
     python round_004/run_all.py
     python round_005/run_all.py
     python round_006/run_all.py
+    python round_007/run_all.py
 
 The runner downloads nothing. The original published glass figure data are
 included with pinned provenance and individual hashes. Source papers are linked,
-not redistributed. The six rounds contain ten, eight, six, five, five and ten calculation
-scripts respectively. The latest local results are in the
-[round-006 verification summary](round_006/verification_summary.json).
+not redistributed. The seven rounds contain ten, eight, six, five, five, ten and nine calculation
+scripts respectively, for fifty-three programs in total. The latest local results are in the
+[round-007 verification summary](round_007/verification_summary.json).
 [GitHub Actions](https://github.com/WillyNilsson/physics-landmark-research/actions)
 records fresh combined runs and preserves their actual outputs. The
 [baseline CI record](round_002/BASELINE_CI.json) also contains the independently

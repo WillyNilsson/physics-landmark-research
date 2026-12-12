@@ -1,0 +1,142 @@
+{
+  "recorded_utc": "2026-12-12T01:23:40.665314+00:00",
+  "status": "all included scripts passed",
+  "scope": "Reproduction of explicitly scoped calculations. No official verdict, full landmark solution, Lean certificate or novelty certification is implied.",
+  "scripts": [
+    {
+      "script": "strong_cp_gauge_matching/verify_neutral_embedding.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.584,
+      "script_sha256": "2a178d18c7d7eac03a3cacf8df392f6a4bc18c619de0a1b670f5e29cad7f4a6b",
+      "stdout_file": "verification/strong_cp_gauge_matching__verify_neutral_embedding.py.stdout.txt",
+      "stdout_sha256": "9483f9b13ad4fa04fbfdf825d2f58db40ff75d82234a861a668cfce2dc9d8b6e",
+      "generated_results": [
+        {
+          "source": "strong_cp_gauge_matching/neutral_embedding_results.json",
+          "captured_file": "verification/strong_cp_gauge_matching__verify_neutral_embedding.py__neutral_embedding_results.json",
+          "sha256": "9483f9b13ad4fa04fbfdf825d2f58db40ff75d82234a861a668cfce2dc9d8b6e"
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_gauge_matching/verify_gauge_factorization.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.225,
+      "script_sha256": "5964123c676b236974871f7dedd2409980c397570b51f1241ecec1487021251b",
+      "stdout_file": "verification/strong_cp_gauge_matching__verify_gauge_factorization.py.stdout.txt",
+      "stdout_sha256": "d673b379c91f6f19b7aafbf441f66fcb954ad8d7d459ad4afcc3c78dea56adbc",
+      "generated_results": [
+        {
+          "source": "strong_cp_gauge_matching/gauge_factorization_results.json",
+          "captured_file": "verification/strong_cp_gauge_matching__verify_gauge_factorization.py__gauge_factorization_results.json",
+          "sha256": "d673b379c91f6f19b7aafbf441f66fcb954ad8d7d459ad4afcc3c78dea56adbc"
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_gauge_matching/match_kinetic_mixing.py",
+      "exit_code": 0,
+      "elapsed_seconds": 5.068,
+      "script_sha256": "1e261cc60300e0570d2e186a48067dc41e9ba50ae0c0be7f1bbfb9eeb56cd2c0",
+      "stdout_file": "verification/strong_cp_gauge_matching__match_kinetic_mixing.py.stdout.txt",
+      "stdout_sha256": "a92ef39c133759e4ea28dbaa8dbefbf67ede1eb494e97a2dda94270de5e624a0",
+      "generated_results": [
+        {
+          "source": "strong_cp_gauge_matching/kinetic_mixing_results.json",
+          "captured_file": "verification/strong_cp_gauge_matching__match_kinetic_mixing.py__kinetic_mixing_results.json",
+          "sha256": "a92ef39c133759e4ea28dbaa8dbefbf67ede1eb494e97a2dda94270de5e624a0"
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_irreducible/verify_weak_flavor_reduction.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.659,
+      "script_sha256": "82a810394d3f4bf86d3d79afc00277a9bf82a996ef4a84b5e5089f48ae680a70",
+      "stdout_file": "verification/strong_cp_irreducible__verify_weak_flavor_reduction.py.stdout.txt",
+      "stdout_sha256": "73958e5de6c00083eb6c70316554769596ebd1524733b185d14ed1a3fdfbe36b",
+      "generated_results": [
+        {
+          "source": "strong_cp_irreducible/weak_flavor_results.json",
+          "captured_file": "verification/strong_cp_irreducible__verify_weak_flavor_reduction.py__weak_flavor_results.json",
+          "sha256": "00589fb72866f0a5138ea3151e1fc365323dc901ea3aa29cebdf4515e760fa6c"
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_vacuum_quality/verify_potential_quality.py",
+      "exit_code": 0,
+      "elapsed_seconds": 2.566,
+      "script_sha256": "7222be11c77cc723fdeb9c7e3cce9b972d65acc4c28a425ce33312d6d6e5dda4",
+      "stdout_file": "verification/strong_cp_vacuum_quality__verify_potential_quality.py.stdout.txt",
+      "stdout_sha256": "fc154c55c0ca6187285d827233419292fb4cf59b26490212344c42e649042f83",
+      "generated_results": [
+        {
+          "source": "strong_cp_vacuum_quality/potential_quality_results.json",
+          "captured_file": "verification/strong_cp_vacuum_quality__verify_potential_quality.py__potential_quality_results.json",
+          "sha256": "596e669440e1d9dff0f7021a21bd5c2f45ff0708a0a39433a62f583b5c4ca217"
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_vacuum_quality/verify_phase_forces.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.886,
+      "script_sha256": "c93866fc6573fb74d1dbd2ed0d8b20fd42b48db756b3801089fecc778af2aac8",
+      "stdout_file": "verification/strong_cp_vacuum_quality__verify_phase_forces.py.stdout.txt",
+      "stdout_sha256": "fa45bdbc9873914a122cec504258eeee29d708f061fca837a0596cffa0ee3098",
+      "generated_results": [
+        {
+          "source": "strong_cp_vacuum_quality/phase_force_results.json",
+          "captured_file": "verification/strong_cp_vacuum_quality__verify_phase_forces.py__phase_force_results.json",
+          "sha256": "fa45bdbc9873914a122cec504258eeee29d708f061fca837a0596cffa0ee3098"
+        }
+      ]
+    },
+    {
+      "script": "vacuum_positive_mixture/verify_positive_mixture.py",
+      "exit_code": 0,
+      "elapsed_seconds": 3.558,
+      "script_sha256": "4208200e5627791d8160c72833c6c45854256a5f90e5d952bfa10ba1a4971e2f",
+      "stdout_file": "verification/vacuum_positive_mixture__verify_positive_mixture.py.stdout.txt",
+      "stdout_sha256": "18e0e1805cabeb6be1768c08907dfec80de450c8efada9ac28b8b1deedface37",
+      "generated_results": [
+        {
+          "source": "vacuum_positive_mixture/positive_mixture_results.json",
+          "captured_file": "verification/vacuum_positive_mixture__verify_positive_mixture.py__positive_mixture_results.json",
+          "sha256": "0d2a31302b5d9a18f22803e81f91a8b420f5369f0e579a778d70b552347ce203"
+        }
+      ]
+    },
+    {
+      "script": "vacuum_positive_mixture/verify_volume_obstruction.py",
+      "exit_code": 0,
+      "elapsed_seconds": 3.309,
+      "script_sha256": "bc9ee2e0f495c945c0f7779c56fbc16b99eac90e62015b560df97774a90d16b7",
+      "stdout_file": "verification/vacuum_positive_mixture__verify_volume_obstruction.py.stdout.txt",
+      "stdout_sha256": "fb50f154585b6a46633eb3fe35e8c07b7125423eebb56c2e014451d428cf9ca1",
+      "generated_results": [
+        {
+          "source": "vacuum_positive_mixture/volume_obstruction_results.json",
+          "captured_file": "verification/vacuum_positive_mixture__verify_volume_obstruction.py__volume_obstruction_results.json",
+          "sha256": "d4b554ede944347ec567642ae247236382884dd084f400a991513bb49f6ba525"
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_gauge_matching/audit_phase_force.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.442,
+      "script_sha256": "83f998a01e912362fc171b4c367c31411c5d5ecd538b626b765cb84140b460f5",
+      "stdout_file": "verification/strong_cp_gauge_matching__audit_phase_force.py.stdout.txt",
+      "stdout_sha256": "e3b9fd807f96076bbd572343fb026201c8050e60e249d3a3ac2ac2cd2e20cf66",
+      "generated_results": [
+        {
+          "source": "strong_cp_gauge_matching/phase_force_audit_results.json",
+          "captured_file": "verification/strong_cp_gauge_matching__audit_phase_force.py__phase_force_audit_results.json",
+          "sha256": "e3b9fd807f96076bbd572343fb026201c8050e60e249d3a3ac2ac2cd2e20cf66"
+        }
+      ]
+    }
+  ]
+}

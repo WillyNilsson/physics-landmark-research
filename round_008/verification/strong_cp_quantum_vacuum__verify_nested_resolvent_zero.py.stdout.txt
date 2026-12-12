@@ -1,0 +1,20 @@
+{
+  "status": "Exact scoped mixed nested V cancellation identities verified",
+  "mass_texture_polynomial_identity_even": true,
+  "mass_texture_polynomial_identity_odd": true,
+  "eta_chi_outer_double_vertex_zero": true,
+  "PE_PHE_EP_zero": true,
+  "all_z_polynomial_division_identity": true,
+  "generic_two_down_component_Weyl_contraction_residuals": {
+    "V1": "0",
+    "V2": "0",
+    "V4": "0"
+  },
+  "nested_trace_mapping_without_common_1_over_v2": {
+    "V1": "2 mu^2 Tr[J Df(H)[E]]",
+    "V2": "-2 Tr[(H+mu^2 I) J Df(H)[E]]",
+    "V4": "2 mu^2 Tr[H J Df(H)[E]]"
+  },
+  "scope": "All-gauge-zero aligned benchmark, mixed charged Higgs/new-singlet nested fermion-insertion class. Physical nonzero scalar masses and two global Goldstones treated by the stated scalar basis. Not direct topological matching or total theta.",
+  "proof": "See MIXED_NESTED_ZERO.md; the all-size identity follows by summing the displayed pairwise component contractions."
+}

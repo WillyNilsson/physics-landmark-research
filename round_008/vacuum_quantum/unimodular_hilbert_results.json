@@ -1,0 +1,152 @@
+{
+  "check_count": 25,
+  "checks": [
+    {
+      "detail": "B - 3*p**2/(4*M**2)",
+      "name": "exact_reduced_hamiltonian",
+      "passed": true
+    },
+    {
+      "name": "classical_friedmann_density",
+      "passed": true
+    },
+    {
+      "name": "dirichlet_sharp_square_identity",
+      "passed": true
+    },
+    {
+      "name": "neumann_square_identity",
+      "passed": true
+    },
+    {
+      "name": "gaussian_odd_normalization",
+      "passed": true
+    },
+    {
+      "detail": {
+        "p2": "3*a/2",
+        "v2": "3/(2*a)"
+      },
+      "name": "sharp_curvature_width_saturation",
+      "passed": true
+    },
+    {
+      "name": "zero_boundary_flux",
+      "passed": true
+    },
+    {
+      "name": "exact_schrodinger_equation",
+      "passed": true
+    },
+    {
+      "name": "exact_B_phase",
+      "passed": true
+    },
+    {
+      "name": "robin_bound_state_normalization",
+      "passed": true
+    },
+    {
+      "name": "robin_boundary_condition",
+      "passed": true
+    },
+    {
+      "name": "robin_p2_eigenvalue",
+      "passed": true
+    },
+    {
+      "name": "dilation_gaussian_family",
+      "passed": true
+    },
+    {
+      "name": "imaginary_time_filter_norm",
+      "passed": true
+    },
+    {
+      "name": "normalized_filter_parameter",
+      "passed": true
+    },
+    {
+      "name": "packet_quadrature_0",
+      "passed": true
+    },
+    {
+      "name": "packet_quadrature_1",
+      "passed": true
+    },
+    {
+      "name": "packet_quadrature_2",
+      "passed": true
+    },
+    {
+      "name": "sine_transform_normalization",
+      "passed": true
+    },
+    {
+      "name": "spectral_mean_matches_coordinate",
+      "passed": true
+    },
+    {
+      "name": "small_curvature_spectral_cdf",
+      "passed": true
+    },
+    {
+      "name": "spectral_probability_conserved_0.0",
+      "passed": true
+    },
+    {
+      "name": "spectral_probability_conserved_0.4",
+      "passed": true
+    },
+    {
+      "name": "spectral_probability_conserved_5.0",
+      "passed": true
+    },
+    {
+      "name": "threshold_acceleration_identity",
+      "passed": true
+    }
+  ],
+  "exact_results": {
+    "H_B": "(3/(4 M_Pl^2))*d2/dv2 + B*I",
+    "dilation_invariant_normal_state": false,
+    "dirichlet_sharp_bound": "<rho_eff>*<v^2> >= 27/(16 M_Pl^2)",
+    "normalizable_zero_curvature_eigenstate": false,
+    "rho_eff": "(3/(4 M_Pl^2))*(-d2/dv2)",
+    "small_curvature_spectral_weight": "erf(sqrt(rho_star/(alpha*a))) - (2/sqrt(pi))*sqrt(rho_star/(alpha*a))*exp(-rho_star/(alpha*a))",
+    "threshold_delta_second_derivative": "2*alpha*<F'(v)*U'(v)> at fixed smooth compact-support initial state",
+    "vacuum_curvature_bound": "<R>*<v^2> >= 27/(4 M_Pl^4)"
+  },
+  "novelty": "Unimodular unitary minisuperspace and self-adjoint extension families are established prior work; this explicit model, sharp bound, response proof and verifiers are a scoped project construction, not a certified historical novelty claim.",
+  "packet_quadratures": [
+    {
+      "B": "0.0",
+      "T": "0.0",
+      "a": "0.7",
+      "max_identity_error": "3.11150763893057085357203202689006212029512608436e-61",
+      "norm": "1.0",
+      "p2_mean": "1.05",
+      "volume_second_moment": "2.14285714285714285714285714285714285714285714286"
+    },
+    {
+      "B": "17.0",
+      "T": "1.2",
+      "a": "0.7",
+      "max_identity_error": "6.22301527786114170714406405378012424059025216872e-61",
+      "norm": "1.0",
+      "p2_mean": "1.05",
+      "volume_second_moment": "5.54485714285714285714285714285714285714285714286"
+    },
+    {
+      "B": "-9.0",
+      "T": "-0.8",
+      "a": "2.1",
+      "max_identity_error": "1.24460305557222834142881281075602484811805043374e-60",
+      "norm": "1.0",
+      "p2_mean": "3.15",
+      "volume_second_moment": "5.25028571428571428571428571428571428571428571429"
+    }
+  ],
+  "scope": "Declared 4D flat-FLRW volume-time minisuperspace, positive L2 half-line Hilbert space, fixed Dirichlet self-adjoint domain. Not full gravity or Euclidean reflection positivity.",
+  "status": "passed"
+}

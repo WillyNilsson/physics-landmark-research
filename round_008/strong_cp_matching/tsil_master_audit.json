@@ -1,0 +1,190 @@
+{
+  "status": "Actual local evaluation of independently compiled official TSIL1.45; fixtures are not simulated",
+  "source_url": "https://www.niu.edu/spmartin/tsil/tsil-1.45.tar.gz",
+  "archive_sha256": "420e389af9a77edcc373b88893bf13c9dddfea1d760219dc9a932f28ea0d5d24",
+  "build": "make -j3 libtsil.a; gcc -O2 -DTSIL_SIZE_LONG benchmark_audit.c -L. -ltsil -lm -o benchmark_audit",
+  "arithmetic": "C long double; these moderately conditioned fixtures test master formulas/conventions, not the highly cancelling complete phase sum. An exploratory I(5e-6,20500,9e6;mu2=1e10) comparison differed by1.47e-9 relative because TSIL long-double evaluation loses accuracy; it is not used as a high-precision reference.",
+  "fixtures": [
+    {
+      "kind": "I",
+      "masses_squared": [
+        "1",
+        "2",
+        "3"
+      ],
+      "mu_squared": "7",
+      "TSIL_real": "-2.774179693612677743281e+01",
+      "TSIL_imaginary": "0.000000000000000000000e+00",
+      "relative_or_absolute_tolerance": "3e-16",
+      "observed_scaled_discrepancy": "5.8062953056955213249e-20"
+    },
+    {
+      "kind": "I",
+      "masses_squared": [
+        "0",
+        "1",
+        "9"
+      ],
+      "mu_squared": "7",
+      "TSIL_real": "-3.430598569296504246270e+01",
+      "TSIL_imaginary": "0.000000000000000000000e+00",
+      "relative_or_absolute_tolerance": "3e-16",
+      "observed_scaled_discrepancy": "2.4015256381012287497e-20"
+    },
+    {
+      "kind": "I",
+      "masses_squared": [
+        "0",
+        "0",
+        "4"
+      ],
+      "mu_squared": "7",
+      "TSIL_real": "-2.168300223108945518763e+01",
+      "TSIL_imaginary": "0.000000000000000000000e+00",
+      "relative_or_absolute_tolerance": "3e-16",
+      "observed_scaled_discrepancy": "3.7017506294569406537e-20"
+    },
+    {
+      "kind": "I",
+      "masses_squared": [
+        "2",
+        "2",
+        "2"
+      ],
+      "mu_squared": "7",
+      "TSIL_real": "-2.770967907157601843419e+01",
+      "TSIL_imaginary": "0.000000000000000000000e+00",
+      "relative_or_absolute_tolerance": "3e-16",
+      "observed_scaled_discrepancy": "6.561981061578371759e-20"
+    },
+    {
+      "kind": "I",
+      "masses_squared": [
+        "10",
+        "20500",
+        "9000000"
+      ],
+      "mu_squared": "1e10",
+      "TSIL_real": "-3.866574221343099943479e+08",
+      "TSIL_imaginary": "0.000000000000000000000e+00",
+      "relative_or_absolute_tolerance": "1e-10",
+      "observed_scaled_discrepancy": "2.6000825943235320126e-15"
+    },
+    {
+      "kind": "U",
+      "masses_squared": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "mu_squared": "7",
+      "TSIL_real": "4.946469788139084243495e-01",
+      "TSIL_imaginary": "0.000000000000000000000e+00",
+      "relative_or_absolute_tolerance": "3e-16",
+      "observed_scaled_discrepancy": "1.5866890449554501753e-18"
+    },
+    {
+      "kind": "U",
+      "masses_squared": [
+        "2",
+        "2",
+        "3",
+        "4"
+      ],
+      "mu_squared": "7",
+      "TSIL_real": "3.881120810046245601607e-01",
+      "TSIL_imaginary": "0.000000000000000000000e+00",
+      "relative_or_absolute_tolerance": "3e-16",
+      "observed_scaled_discrepancy": "4.6737990145803317768e-19"
+    },
+    {
+      "kind": "U",
+      "masses_squared": [
+        "0",
+        "3",
+        "5",
+        "11"
+      ],
+      "mu_squared": "7",
+      "TSIL_real": "-1.584090899419580464325e+00",
+      "TSIL_imaginary": "0.000000000000000000000e+00",
+      "relative_or_absolute_tolerance": "3e-16",
+      "observed_scaled_discrepancy": "5.7004967645489244274e-20"
+    },
+    {
+      "kind": "U",
+      "masses_squared": [
+        "15625",
+        "20500",
+        "10",
+        "9000000"
+      ],
+      "mu_squared": "1e10",
+      "TSIL_real": "8.026953021694285174414e+01",
+      "TSIL_imaginary": "0.000000000000000000000e+00",
+      "relative_or_absolute_tolerance": "1e-10",
+      "observed_scaled_discrepancy": "5.4462765805288690951e-12"
+    },
+    {
+      "kind": "M",
+      "masses_squared": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mu_squared": "7",
+      "TSIL_real": "2.888922353192540162792e-01",
+      "TSIL_imaginary": "0.000000000000000000000e+00",
+      "relative_or_absolute_tolerance": "3e-16",
+      "observed_scaled_discrepancy": "1.4183001901607606337e-18"
+    },
+    {
+      "kind": "M",
+      "masses_squared": [
+        "1",
+        "2",
+        "1",
+        "2",
+        "5"
+      ],
+      "mu_squared": "7",
+      "TSIL_real": "4.255420174762154991721e-01",
+      "TSIL_imaginary": "0.000000000000000000000e+00",
+      "relative_or_absolute_tolerance": "3e-16",
+      "observed_scaled_discrepancy": "6.6355306292007034938e-18"
+    },
+    {
+      "kind": "M",
+      "masses_squared": [
+        "0",
+        "2",
+        "3",
+        "0",
+        "5"
+      ],
+      "mu_squared": "7",
+      "TSIL_real": "6.219325683078045930298e-01",
+      "TSIL_imaginary": "-0.000000000000000000000e+00",
+      "relative_or_absolute_tolerance": "3e-16",
+      "observed_scaled_discrepancy": "1.8664762470780153334e-19"
+    },
+    {
+      "kind": "M",
+      "masses_squared": [
+        "15625",
+        "20500",
+        "10",
+        "0",
+        "9000000"
+      ],
+      "mu_squared": "1e10",
+      "TSIL_real": "4.561988086356322842720e-06",
+      "TSIL_imaginary": "0.000000000000000000000e+00",
+      "relative_or_absolute_tolerance": "1e-10",
+      "observed_scaled_discrepancy": "3.1387018773227322077e-15"
+    }
+  ]
+}

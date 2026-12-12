@@ -1,0 +1,24 @@
+{
+  "accessed": "2026-12-12",
+  "sources": [
+    {
+      "title": "Evaluating matrix functions by resummations on graphs: the method of path-sums",
+      "authors": "P.-L. Giscard, S. J. Thwaite, D. Jaksch",
+      "url": "https://arxiv.org/abs/1112.1588",
+      "use": "Established graph interpretation of matrix functions. The five-state cofactor and integral inequalities in this note have self-contained proofs; priority is not claimed."
+    },
+    {
+      "title": "Two-loop effective potential for a general renormalizable theory and softly broken supersymmetry",
+      "author": "Stephen P. Martin",
+      "url": "https://arxiv.org/abs/hep-ph/0111209",
+      "use": "Published vacuum-integral and two-loop effective-potential conventions used by the preceding phase-force calculation."
+    },
+    {
+      "title": "Two-loop Renormalization Group Equations in the Standard Model",
+      "authors": "Mingxing Luo, Yong Xiao",
+      "url": "https://arxiv.org/abs/hep-ph/0207271",
+      "use": "One-loop up-Yukawa contribution to the down-Yukawa beta function, with matrix convention explicitly translated in the note."
+    }
+  ],
+  "novelty": "No exhaustive novelty or priority determination has been performed."
+}

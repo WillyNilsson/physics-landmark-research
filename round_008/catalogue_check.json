@@ -1,0 +1,212 @@
+{
+  "retrieved_date": "2026-12-12",
+  "catalogue_url": "https://openrsi.foundation/openrsi-physics/data/commons_founding.json",
+  "bytes": 5557707,
+  "sha256": "8920a926c97b3ade1f0756250441bed02f5bbf82975cfeaf1571fd3f749404a4",
+  "problems": [
+    {
+      "id": "PC-000002",
+      "no": 2,
+      "title": "Strong CP problem",
+      "summary": "Why is the strong interaction's CP-violating angle so tiny, as neutron dipole limits require, while weak interactions do violate CP symmetry?",
+      "statement": "Quantum chromodynamics (QCD), the theory of the strong interaction, admits a gluon topological term that violates CP, the combination of charge conjugation and spatial reflection. When all quarks are massive, the invariant angle \u03b8\u0304 combines the coefficient \u03b8 of this term with the phase of the quark mass determinant. In the conventional formulation of QCD, a small nonzero \u03b8\u0304 induces a neutron electric dipole moment proportional to \u03b8\u0304. Applying the experimental upper limit to this contribution gives |\u03b8\u0304| \u2272 10\u207b\u00b9\u2070 near zero. What explains this small angle while allowing the CP violation observed in weak interactions?",
+      "field": "high_energy",
+      "sub": "beyond-the-standard-model",
+      "also": [
+        "nuclear",
+        "mathematical_physics"
+      ],
+      "tags": [
+        "quantum chromodynamics",
+        "chiral anomaly",
+        "lattice QCD",
+        "neutron electric dipole moment",
+        "axion searches"
+      ],
+      "type": "explain_phenomenon",
+      "status": "disputed",
+      "recently_solved": false,
+      "year": 1977,
+      "evidence": "E3",
+      "tier": "landmark",
+      "checked": "2026-11-29",
+      "sources": [
+        {
+          "venue": "SLAC-PUB-10698 (5th Rencontres du Vietnam)",
+          "year": 2004,
+          "url": "https://www.slac.stanford.edu/pubs/slacpubs/10500/slac-pub-10698.pdf",
+          "role": "posed"
+        },
+        {
+          "title": "Clearing up the Strong $CP$ problem",
+          "venue": "arXiv",
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2510.18951",
+          "role": "restated as open"
+        },
+        {
+          "title": "Status of the strong $CP$ problem",
+          "venue": "arXiv review",
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2609.00620",
+          "role": "restated as open"
+        },
+        {
+          "venue": "Review of Particle Physics",
+          "year": 2026,
+          "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-axions.pdf",
+          "role": "survey"
+        },
+        {
+          "title": "Strong CP problem",
+          "venue": "Wikipedia",
+          "year": 2026,
+          "url": "https://en.wikipedia.org/wiki/Strong_CP_problem",
+          "role": "survey"
+        },
+        {
+          "title": "The Strong CP Problem and Axions",
+          "venue": "Lect.Notes Phys.741:3-17,2008",
+          "year": 2006,
+          "url": "https://arxiv.org/abs/hep-ph/0607268",
+          "role": "posed"
+        },
+        {
+          "venue": "Axions: Theory, Cosmology, and Experimental Searches",
+          "year": 2006,
+          "url": "https://arxiv.org:443/pdf/hep-ph/0607268",
+          "role": "posed"
+        },
+        {
+          "title": "Absence of $CP$ violation in the strong interactions",
+          "venue": "Phys.Lett.B 822 (2021) 136616",
+          "year": 2020,
+          "url": "https://arxiv.org/abs/2001.07152",
+          "role": "progress"
+        },
+        {
+          "venue": "Physical Review D (accepted)",
+          "year": 2026,
+          "url": "https://arxiv.org:443/pdf/2510.18951",
+          "role": "progress"
+        },
+        {
+          "venue": "arXiv review",
+          "year": 2026,
+          "url": "https://arxiv.org:443/pdf/2609.00620",
+          "role": "restated as open"
+        },
+        {
+          "title": "Theta vacuum",
+          "venue": "Wikipedia",
+          "year": 2026,
+          "url": "https://en.wikipedia.org/wiki/Theta_vacuum",
+          "role": "survey"
+        }
+      ],
+      "verification": "expert"
+    },
+    {
+      "id": "PC-000109",
+      "no": 109,
+      "title": "Cosmological constant problem",
+      "summary": "What mechanism makes the gravitating vacuum energy density far smaller than quantum field contributions and keeps it small under quantum corrections?",
+      "statement": "In general relativity the vacuum can source curvature through a constant energy density. If a cosmological constant accounts for the observed acceleration, its effective energy density is of order 10\u207b\u2074\u2077 GeV\u2074 in units with \u210f = c = 1. Quantum fields contribute constant terms to the stress-energy that can be much larger at ordinary particle-physics scales. In an effective theory with gravity these contributions add to a cosmological term in the gravitational action. What physical mechanism explains the small gravitating sum and keeps it small when quantum corrections or heavy-particle thresholds are accounted for?",
+      "field": "cosmology",
+      "sub": "dark-energy-and-expansion",
+      "also": [
+        "gravitation",
+        "high_energy"
+      ],
+      "tags": [
+        "vacuum energy",
+        "effective field theory",
+        "radiative stability",
+        "renormalization"
+      ],
+      "type": "explain_phenomenon",
+      "status": "open",
+      "recently_solved": false,
+      "year": 1968,
+      "evidence": "E3",
+      "tier": "landmark",
+      "checked": "2026-11-29",
+      "sources": [
+        {
+          "title": "The cosmological constant problem",
+          "venue": "Reviews of Modern Physics",
+          "year": 1989,
+          "url": "https://doi.org/10.1103/revmodphys.61.1",
+          "role": "posed"
+        },
+        {
+          "venue": "Soviet Physics Uspekhi",
+          "year": 1968,
+          "url": "https://users.camk.edu.pl/akr/zeldoedibiopap.grg.pdf",
+          "role": "posed"
+        },
+        {
+          "year": 2026,
+          "url": "https://arxiv.org:443/pdf/2604.08659",
+          "role": "progress"
+        },
+        {
+          "title": "Ioanna Kourkoulou, Alberto Nicolis, Guanhao Sun, A technical analog of the cosmological constant problem and a solution thereof, arXiv:2101.11620 (2021)",
+          "year": 2021,
+          "url": "https://arxiv.org/abs/2101.11620",
+          "role": "restated as open"
+        }
+      ],
+      "verification": "expert"
+    },
+    {
+      "id": "PC-000308",
+      "no": 308,
+      "title": "The quantum measurement problem",
+      "summary": "What precise, universally applicable physical rules explain how a quantum system, measuring device, and environment produce definite outcomes with Born-rule probabilities?",
+      "statement": "Suppose a measuring device interacts with a quantum system in a superposition of two eigenstates of the quantity it records. Applying linear Schr\u00f6dinger dynamics to both gives an entangled state with a distinct pointer reading correlated to each eigenstate. The usual measurement rule instead assigns a definite reading in each run, with probabilities given by the Born rule. Coupling the pointer to its surroundings can suppress interference between readings in local observations. What account of the system, device and surroundings explains definite records and their statistics using precise physical rules that also apply during the measurement?",
+      "field": "quantum_physics",
+      "sub": "foundations-and-interpretation",
+      "also": [
+        "mathematical_physics",
+        "quantum_information"
+      ],
+      "tags": [
+        "measurement",
+        "unitarity",
+        "Born rule",
+        "decoherence"
+      ],
+      "type": "explain_phenomenon",
+      "status": "disputed",
+      "recently_solved": false,
+      "year": 1935,
+      "evidence": "E3",
+      "tier": "landmark",
+      "checked": "2026-11-29",
+      "sources": [
+        {
+          "title": "Against 'measurement': John Bell on our continuing struggles with quantum mechanics \u2013 Physics World",
+          "venue": "Physics World",
+          "year": 1990,
+          "url": "https://physicsworld.com/a/against-measurement-john-bell-on-our-continuing-struggles-with-quantum-mechanics/",
+          "role": "posed"
+        },
+        {
+          "venue": "Philosophical Magazine",
+          "year": 2025,
+          "url": "https://arxiv.org:443/pdf/2502.19278",
+          "role": "restated as open"
+        },
+        {
+          "title": "V. L. Ginzburg, Nobel Lecture (2003), \"On superconductivity and superfluidity ... as well as on the physical minimum at the beginning of the XXI century\", section \"Physical minimum\"",
+          "venue": "Nobel Lecture",
+          "year": 2003,
+          "url": "https://www.nobelprize.org/uploads/2018/06/ginzburg-lecture.pdf",
+          "role": "survey"
+        }
+      ],
+      "verification": "expert"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "status": "Nonzero symmetric Weyl coefficient arrays independently match the Frechet contraction map for every singlet mass class and up mass",
+  "E_convention": "E_ab=Im(conj(V_i,a) V_i,b), matching ../strong_cp_quantum_vacuum/MIXED_NESTED_ZERO.md",
+  "predicted_contractions": {
+    "V1": "+2 mu_i^2/v^2 Tr[J Df_H(E)]",
+    "V2": "-2/v^2 Tr[(H+mu_i^2 I)J Df_H(E)]",
+    "V4": "+2 mu_i^2/v^2 Tr[H J Df_H(E)]"
+  },
+  "component_comparisons": 2268,
+  "maximum_nonzero_symmetric_CP_coefficient": {
+    "V1": "5.70307209278068417772545143021430840101122e-17",
+    "V2": "0.00000000000325811773459838008679322835166829526013735",
+    "V4": "0.0000000000160113675775625160712798846012916254755844"
+  },
+  "maximum_component_discrepancy": {
+    "V1": "3.31644935251747600308548445187971587765968e-99",
+    "V2": "1.70653242777779047542713043947278712247955e-93",
+    "V4": "8.38641209742807056595061000951656888640316e-93"
+  },
+  "reversed_nesting_CP_coefficient_maximum": "4.78944211202610704815601454586957286994518e-88",
+  "one_loop_support_residuals": {
+    "Z_Anew": "3.63657258696126526917237924884409047907941e-83",
+    "Ach_minus_Z_Ach_Z": "1.53585315891718342562666424662498961144625e-85",
+    "Ach_Anew": "1.15412626896774547140904476622428393470991e-83"
+  },
+  "scope": "Independent numerical check of the coefficient map, including nonzero entries. The exact arbitrary-coupling symbolic map and polynomial/Frechet zero proof are in the separate peer certificate.",
+  "all_checks_passed": true
+}

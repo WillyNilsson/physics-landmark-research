@@ -1,0 +1,154 @@
+{
+  "round": "008",
+  "date": "2026-12-12",
+  "full_landmark_solution": false,
+  "external_acceptance": false,
+  "lean_certificate": false,
+  "novelty_certified": false,
+  "claims": [
+    {
+      "id": "R008-CP-VACUUM",
+      "problem": "PC-2",
+      "status": "proved within declared effective-potential truncation",
+      "claim": "A unique nearby stable minimum exists for every delta in [0.1,1] and every allowed classical potential-quality coefficient in the specified unit box.",
+      "evidence": [
+        "strong_cp_quantum_vacuum/ONE_LOOP_QUALITY_BASIN.md",
+        "strong_cp_quantum_vacuum/quantum_basin_results.json",
+        "strong_cp_quantum_vacuum/quantum_basin_audit_results.json"
+      ],
+      "verification": "Exact rational contraction, matrix-order and spectral/logarithm enclosures; independent numerical full-operator transfer audit.",
+      "bound": {
+        "contraction_upper": 0.371497,
+        "self_map_upper": 0.524435,
+        "tree_quality_angle_upper": 1.125219e-11
+      },
+      "exclusions": [
+        "Quality insertions inside loops",
+        "Two-loop effective potential",
+        "Total physical strong angle",
+        "Global vacuum selection",
+        "Generic ultraviolet renormalizable boundary data"
+      ]
+    },
+    {
+      "id": "R008-CP-TRACE",
+      "problem": "PC-2",
+      "status": "proved matrix inequality",
+      "claim": "For positive Hermitian A, relative -rA<=G<=rA implies |D^3 Tr[A^2(log A-cI)](E,F,G)|<=2r||E||F||F||F.",
+      "evidence": [
+        "strong_cp_quantum_vacuum/ONE_LOOP_QUALITY_BASIN.md"
+      ],
+      "verification": "Self-contained positive-resolvent and homogeneity proof, independently reviewed internally.",
+      "exclusions": [
+        "Historical priority claim",
+        "Lean formalization"
+      ]
+    },
+    {
+      "id": "R008-CP-MASS",
+      "problem": "PC-2",
+      "status": "completed numerical diagram sum in stated subsector",
+      "claim": "The p=0 gaugeless four-Higgs-component two-loop mass-phase contribution is +6.2165914358085599530075283888813567e-27 in the stated sign convention.",
+      "evidence": [
+        "strong_cp_matching/gaugeless_mass_phase_results.json",
+        "strong_cp_matching/compute_gaugeless_mass_phase.py",
+        "strong_cp_matching/tsil_master_audit.json",
+        "strong_cp_quantum_vacuum/REVIEW.md"
+      ],
+      "verification": "50/80/110 digits, scale and symmetry checks, analytic determinant-product identity and 13 actual independent TSIL master fixtures.",
+      "exclusions": [
+        "Gauge diagrams",
+        "CP-breaking scalar fluctuations in this base calculation",
+        "Direct topological matching",
+        "Full physical strong angle",
+        "Directed interval certificate"
+      ]
+    },
+    {
+      "id": "R008-CP-MIXED-ZERO",
+      "problem": "PC-2",
+      "status": "proved nested-class cancellation and separate support zeros",
+      "claim": "In the aligned all-gauge-zero benchmark, all mixed charged-Higgs/new-singlet nested mass-phase traces vanish without an electroweak-vev expansion. Crossed and logdet-product zeros have separate support proofs.",
+      "evidence": [
+        "strong_cp_quantum_vacuum/MIXED_NESTED_ZERO.md",
+        "strong_cp_quantum_vacuum/nested_resolvent_zero_results.json",
+        "strong_cp_matching/singlet_mass_phase_results.json",
+        "strong_cp_matching/mixed_kernel_map_results.json"
+      ],
+      "verification": "Arbitrary-parameter symbolic matrix identities, generic arbitrary-entry Weyl contraction mapping, independent physical coefficient comparison, and 65/85/110-digit numerical sums.",
+      "exclusions": [
+        "Finite gauge couplings",
+        "Quality-induced misalignment",
+        "General Higgs/singlet portals",
+        "Direct topological matching",
+        "Full physical strong angle"
+      ]
+    },
+    {
+      "id": "R008-CP-RESOLVENT",
+      "problem": "PC-2",
+      "status": "proved identity and interval-certified bounds",
+      "claim": "The five-state endpoint function equals a negative positive-measure resolvent integral; -F is between 21252.6973 and 21252.6975 GeV^4 at the benchmark.",
+      "evidence": [
+        "strong_cp_resolvent/POSITIVE_RESOLVENT_CERTIFICATE.md",
+        "strong_cp_resolvent/resolvent_certificate_results.json"
+      ],
+      "verification": "Symbolic cofactor and moments, analytic Schur-complement sandwich, directed interval elementary integration and independent diagonalization/quadrature.",
+      "exclusions": [
+        "Physical theta amplitude",
+        "Uniform extension to the new quantum vacuum box",
+        "Priority of general matrix path-sum methods"
+      ]
+    },
+    {
+      "id": "R008-CC-HILBERT",
+      "problem": "PC-109",
+      "status": "proved in declared volume-time minisuperspace",
+      "claim": "Dirichlet H_B=-alpha K+B generates unitary evolution; B shifts produce only a common phase at fixed initial state. The sharp bound is <rho><v^2>>=27/(16M^2).",
+      "evidence": [
+        "vacuum_quantum/VOLUME_TIME_HILBERT.md",
+        "vacuum_quantum/unimodular_hilbert_results.json"
+      ],
+      "verification": "Self-adjoint spectral construction, completed-square proof, exact saturating packet and symbolic/numerical checks.",
+      "exclusions": [
+        "Full gravity",
+        "Positive Euclidean measure",
+        "Observed-curvature selection",
+        "Original discovery of unimodular Schroedinger evolution"
+      ]
+    },
+    {
+      "id": "R008-CC-RESPONSE",
+      "problem": "PC-109",
+      "status": "proved response in zero-derivative matter approximation",
+      "claim": "The finite periodic massive-scalar torus determinant is volume-dependent and produces Delta d2<F>/dT2 at T=0 equal to 2alpha<Fprime Uprime> for the specified common interior state.",
+      "evidence": [
+        "vacuum_quantum/CASIMIR_RESPONSE.md",
+        "vacuum_quantum/casimir_threshold_results.json"
+      ],
+      "verification": "Independent determinant representations, exact double commutator and form-domain proof; finite-grid illustration supplemental.",
+      "exclusions": [
+        "Full time-dependent matter determinant",
+        "Matter-geometry entanglement",
+        "A demonstration that all approximate radiative stability fails"
+      ]
+    },
+    {
+      "id": "R008-CC-TAIL",
+      "problem": "PC-109",
+      "status": "proved expectation asymptotic and global Gaussian bounds",
+      "claim": "For a fixed normalized density p(v)~c v^s with s>1/3, the mean finite threshold decays as an explicit positive coefficient times m^(1-3s). A regular Dirichlet Gaussian gives m^-5 with a global m^-11 error bound.",
+      "evidence": [
+        "vacuum_quantum/CASIMIR_RESPONSE.md",
+        "vacuum_quantum/quantum_decoupling_results.json"
+      ],
+      "verification": "Positive integral moments, dominated convergence, exact gamma coefficients and analytic lattice-tail inequalities; numerical quadratures are not directed intervals.",
+      "exclusions": [
+        "A state-selection principle",
+        "Automatic kinetic form-domain membership from density exponent alone",
+        "Time-dependent matter corrections",
+        "Trans-Planckian prediction"
+      ]
+    }
+  ]
+}

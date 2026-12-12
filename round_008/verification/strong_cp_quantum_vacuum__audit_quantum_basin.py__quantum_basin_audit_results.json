@@ -1,0 +1,26 @@
+{
+  "status": "Independent full-operator transfer and derivative audit passed",
+  "generic_background_value_checks": [
+    {
+      "point_sign": -1,
+      "loop_value_difference_MF4": 6.24127293281087e-34
+    },
+    {
+      "point_sign": 1,
+      "loop_value_difference_MF4": 6.241272591804251e-34
+    }
+  ],
+  "center_gradient_max_difference_MF4": 2.0869216992616924e-18,
+  "center_hessian_max_difference_MF4": 1.4007668123595015e-18,
+  "nominal_to_literal_up_gradient_change_MF4": 3.8279492159820466e-27,
+  "nominal_to_literal_up_hessian_change_MF4": 1.092070769631188e-26,
+  "exact_fraction_margin_checks": true,
+  "proof_source_sha256": "aa74fdb34b36464a14e30dad7f5b47854f3723d4c1157a4d9a7745f4ac91560c",
+  "quality_envelope_source_sha256": "904c5fb449cddef23542fcf7602735f99e73e9f6fb282b0ac4ab99d058f4909d",
+  "proof_result_sha256": "179d97e37363703e8e4174c4473cd4a12d52c474e73e1069f20a2a8dad8c8883",
+  "reference_sources": {
+    "round_006/strong_cp_spectrum/compute_spectrum.py": "3139782859d214281596c7217a7396bbccb70f4a3c15c975824be446c7bd363b",
+    "round_006/strong_cp_spectrum/verify_zero_mixing_continuation.py": "3e5c053e01d02d3c3eee19fd665e69f6f872c61b4b6b530dcc77d461d65206a4"
+  },
+  "scope": "Numerical implementation audit supplements the rational certificate; no new loop orders or quality insertions"
+}

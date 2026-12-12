@@ -1,0 +1,33 @@
+singlet_scalars certified
+new_vectors_transverse certified
+new_longitudinal_ghost certified
+down_active certified
+exotic_E certified
+H_radial certified
+H_charged certified
+H_neutral_goldstone certified
+W_transverse certified
+Z_transverse certified
+W_longitudinal_ghost certified
+Z_longitudinal_ghost certified
+up_literal_Yu certified
+leptons_0 certified
+leptons_1 certified
+leptons_2 certified
+bottom_0 certified
+weighted contraction [0.00028756098131835054, 0.37149602122328423, 0.014413478386309029, 0.12320659269440001, 0.025954179382242863, 0.025954179382242863, 0.12320659269502801]
+self mapping [0.5244345654631849, 0.37559091969579783, 0.014489424748933923, 0.12834100236134216, 0.031486269125196385, 0.031486269125196385, 0.12834100236197016]
+{
+  "envelope": [
+    5.242217867904262e-06,
+    6.251173552478656e-10,
+    7.841045189697633e-12,
+    5.804131030819429e-10,
+    5.679470590551935e-10,
+    5.679470590551936e-10,
+    5.804131031191163e-10
+  ],
+  "contraction": 0.37149602122328423,
+  "mapping": 0.5244345654631849,
+  "quality": 1.1252183087652681e-11
+}

@@ -1,0 +1,179 @@
+{
+  "status": "Scoped positive-integral/radiative-potential certificate; not a strong-angle solution",
+  "exact_parameters": {
+    "mf": "100000",
+    "f": "10000",
+    "u2": "55927098156093113218307498230734286669844728594307431728266089305000000000/113814580368781377356338500353853142666031054281138513654346782139",
+    "d2": "17532709780334623585398120338111250000000000000000000000000000000000000/113814580368781377356338500353853142666031054281138513654346782139",
+    "a1": "21271232500731772455259726570064541789/125000000000000000000000000000000000000000",
+    "a2": "18612358044145052099780630482298468109/5000000000000000000000000000000000000000",
+    "path": "222561125140203715244684123360682322423519836177902762080330565172955334856750783880590765395783774889/569072901843906886781692501769265713330155271405692568271733910695000000000000",
+    "b": "10100000000",
+    "c": "111871729021966561060200394581806684589689457188614863456532178610000000000/113814580368781377356338500353853142666031054281138513654346782139",
+    "off2": "1118541963121862264366149964614685733396894571886148634565321786100000000000000000000/113814580368781377356338500353853142666031054281138513654346782139",
+    "Hu12": "-33444708567927985863103144786677059075807668404666527987218360661418792561993237/1953125000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "symbolic": {
+    "five_site_cofactor": "prod(e0,e1,e2,e3)",
+    "endpoint_moments_zero_through": 3,
+    "fourth_endpoint_moment_exact": true,
+    "logarithm_division_identity": true,
+    "proof": "Cofactor plus the logarithm resolvent integral; polynomial degree <=3 has zero endpoint entry."
+  },
+  "baseline_certificate": {
+    "minus_F12_lower_certificate": {
+      "lower_display": "21252.6974486101458429051707373392649758557976189",
+      "upper_display": "21252.6974486101458429051707373392649758557976189",
+      "precision_decimal_digits": 65,
+      "exact_binary_endpoints": [
+        [
+          0,
+          "546428289172761923961252204142920894376250915514598265843387873229",
+          -204,
+          219
+        ],
+        [
+          0,
+          "546428289172761923961252204142920894376250915514598265843387904081",
+          -204,
+          219
+        ]
+      ]
+    },
+    "minus_F12_upper_certificate": {
+      "lower_display": "21252.6974812075658535870205990155902125394850339",
+      "upper_display": "21252.6974812075658535870205990155902125394850339",
+      "precision_decimal_digits": 65,
+      "exact_binary_endpoints": [
+        [
+          0,
+          "136607072502718618429728913889919766890228342795447364876255794665",
+          -202,
+          217
+        ],
+        [
+          0,
+          "68303536251359309214864456944959883445114171397723682438127897835",
+          -201,
+          216
+        ]
+      ]
+    },
+    "simple_certified_GeV4_interval": [
+      "21252.6973",
+      "21252.6975"
+    ],
+    "F12_sign": "strictly negative for positive nonzero path parameters",
+    "absolute_two_loop_phase_force_scale_slope_lower": {
+      "lower_display": "0.000262690571656273313892941270180252671706443427815",
+      "upper_display": "0.000262690571656273313892941270180252671706443427815",
+      "precision_decimal_digits": 65,
+      "exact_binary_endpoints": [
+        [
+          0,
+          "226627961658126145673737875748733606023227009020676663362974817897",
+          -229,
+          218
+        ],
+        [
+          0,
+          "453255923316252291347475751497467212046454018041353326725949661395",
+          -230,
+          219
+        ]
+      ]
+    },
+    "absolute_two_loop_phase_force_scale_slope_upper": {
+      "lower_display": "0.000262690572059188516437531743493727696920427894052",
+      "upper_display": "0.000262690572059188516437531743493727696920427894052",
+      "precision_decimal_digits": 65,
+      "exact_binary_endpoints": [
+        [
+          0,
+          "7082123812679014424290665530415034544032462012217571498849786801",
+          -224,
+          213
+        ],
+        [
+          0,
+          "453255924011456923154602593946562210818077568781924575926386358609",
+          -230,
+          219
+        ]
+      ]
+    },
+    "scale_variable": "log(mu^2); fixed tree parameters; gaugeless g=0 phase slice",
+    "slope_sign": "negative at literal Yu benchmark",
+    "absolute_slope_certified_upper_GeV4": "0.000262691",
+    "sharp_chiral_limit": "As both endpoint masses scale to zero, (-F12)/path approaches integral_0^infty dt/det(C+tI)."
+  },
+  "uniform_classical_box": {
+    "classical_basin_result_sha256": "596e669440e1d9dff0f7021a21bd5c2f45ff0708a0a39433a62f583b5c4ca217",
+    "fractional_radius_envelopes": {
+      "H": "52431/10000000000",
+      "X": "20481/50000000000000",
+      "eta_each": "667/625000000000"
+    },
+    "heavy_block_perturbation_norm_GeV2_upper_exact": "30362264183479017653631016605171006685288888367711780104012390242028236740962429/4445882045655522552981972670072388385391838057856973189622921177304687500000000",
+    "heavy_block_perturbation_norm_GeV2_upper_display": "6.82930043390349489088114210884",
+    "minus_F12_upper_entire_box": {
+      "lower_display": "21252.9230534980044993051439068785311709281778072",
+      "upper_display": "21252.9230534980044993051439068785311709281778072",
+      "precision_decimal_digits": 65,
+      "exact_binary_endpoints": [
+        [
+          0,
+          "273217044850999128845713390820189524249325869516617670965041288521",
+          -203,
+          218
+        ],
+        [
+          0,
+          "273217044850999128845713390820189524249325869516617670965041291483",
+          -203,
+          218
+        ]
+      ]
+    },
+    "certified_minus_F12_box_upper_GeV4": "21252.94",
+    "beta_Yd_insertion_into_V1_odd_sine_coefficient_absolute_upper": {
+      "lower_display": "0.000525386720418897795041275861457231250621811224624",
+      "upper_display": "0.000525386720418897795041275861457231250621811224624",
+      "precision_decimal_digits": 65,
+      "exact_binary_endpoints": [
+        [
+          0,
+          "453260734787925395229483952483605661438791323832024409148027370205",
+          -229,
+          219
+        ],
+        [
+          0,
+          "453260734787925395229483952483605661438791323832024409148027375129",
+          -229,
+          219
+        ]
+      ]
+    },
+    "certified_beta_insertion_box_upper_GeV4": "0.000525388",
+    "scope": "Renormalizable down fermion mass texture evaluated over the round007 classical-quality vacuum box, with fixed Yukawa couplings. This bounds the stated beta_Yd insertion into V1 only. It is not a full off-shell V2 Hessian, a quality-in-loop calculation, an RG trajectory, or theta."
+  },
+  "independent_numerical_checks": {
+    "literal_full_mass_model_sha256": "82a810394d3f4bf86d3d79afc00277a9bf82a996ef4a84b5e5089f48ae680a70",
+    "F12_spectral_GeV4": "-21252.6974635937963510288698923644518858893328654",
+    "minus_F12_positive_integral_GeV4": "21252.6974635937963510288698923644518858893328654",
+    "scale_slope_GeV4": "-0.000262690571841476332333041909166729253670772256643",
+    "heavy_only_upper_relative_excess": "0.00000000082877806606576947512860385522866484",
+    "resolvent_identity_relative_residual": "2.79162296877e-83",
+    "spectral_vs_positive_quadrature_absolute_residual": "1.82749001346e-78",
+    "log_scale_independence_residual": "1.0204847609e-78",
+    "methods": "Full 85-digit mass diagonalization, exact cofactor at seven Euclidean momenta, signed spectral sum, and independent positive quadrature. Numerical checks supplement the interval certificate."
+  },
+  "limitations": [
+    "No full two-loop theta or gauge-complete weak amplitude.",
+    "No assertion that arbitrary physical loop kernels have positive Stieltjes density.",
+    "No quality insertions into propagators or Yukawa vertices.",
+    "No full RG evolution or nonlinear quantum vacuum certificate.",
+    "Interval mpmath elementary arithmetic is not Lean formal verification."
+  ]
+}

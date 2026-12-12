@@ -1,0 +1,294 @@
+{
+  "check_count": 49,
+  "checks": [
+    {
+      "detail": {
+        "difference": "8.210733189403225024943728027089352e-48"
+      },
+      "name": "independent_heat_kernel_vs_bessel",
+      "passed": true
+    },
+    {
+      "name": "bessel_tail_bound_1_3.0",
+      "passed": true
+    },
+    {
+      "name": "bessel_tail_bound_1_9.0",
+      "passed": true
+    },
+    {
+      "name": "bessel_tail_bound_1_45.0",
+      "passed": true
+    },
+    {
+      "name": "bessel_tail_bound_2_3.0",
+      "passed": true
+    },
+    {
+      "name": "bessel_tail_bound_2_9.0",
+      "passed": true
+    },
+    {
+      "name": "bessel_tail_bound_2_45.0",
+      "passed": true
+    },
+    {
+      "name": "cube_shell_count_1",
+      "passed": true
+    },
+    {
+      "name": "cube_shell_count_2",
+      "passed": true
+    },
+    {
+      "name": "cube_shell_count_3",
+      "passed": true
+    },
+    {
+      "name": "cube_shell_count_4",
+      "passed": true
+    },
+    {
+      "name": "cube_shell_count_5",
+      "passed": true
+    },
+    {
+      "name": "cube_shell_count_6",
+      "passed": true
+    },
+    {
+      "name": "cube_shell_count_7",
+      "passed": true
+    },
+    {
+      "name": "cube_shell_count_8",
+      "passed": true
+    },
+    {
+      "name": "cube_shell_count_9",
+      "passed": true
+    },
+    {
+      "name": "cube_shell_count_10",
+      "passed": true
+    },
+    {
+      "name": "cube_shell_count_11",
+      "passed": true
+    },
+    {
+      "name": "cube_shell_count_12",
+      "passed": true
+    },
+    {
+      "name": "cube_shell_count_13",
+      "passed": true
+    },
+    {
+      "name": "cube_shell_count_14",
+      "passed": true
+    },
+    {
+      "name": "cube_shell_count_15",
+      "passed": true
+    },
+    {
+      "name": "cube_shell_count_16",
+      "passed": true
+    },
+    {
+      "name": "cube_shell_count_17",
+      "passed": true
+    },
+    {
+      "name": "cube_shell_count_18",
+      "passed": true
+    },
+    {
+      "name": "cube_shell_count_19",
+      "passed": true
+    },
+    {
+      "name": "threshold_negative_and_increasing_1.0",
+      "passed": true
+    },
+    {
+      "name": "derivative_independent_difference_1.0",
+      "passed": true
+    },
+    {
+      "name": "full_lattice_tail_small_1.0",
+      "passed": true
+    },
+    {
+      "name": "threshold_negative_and_increasing_1.5",
+      "passed": true
+    },
+    {
+      "name": "derivative_independent_difference_1.5",
+      "passed": true
+    },
+    {
+      "name": "full_lattice_tail_small_1.5",
+      "passed": true
+    },
+    {
+      "name": "threshold_negative_and_increasing_2.0",
+      "passed": true
+    },
+    {
+      "name": "derivative_independent_difference_2.0",
+      "passed": true
+    },
+    {
+      "name": "full_lattice_tail_small_2.0",
+      "passed": true
+    },
+    {
+      "name": "threshold_negative_and_increasing_4.0",
+      "passed": true
+    },
+    {
+      "name": "derivative_independent_difference_4.0",
+      "passed": true
+    },
+    {
+      "name": "full_lattice_tail_small_4.0",
+      "passed": true
+    },
+    {
+      "name": "threshold_negative_and_increasing_8.0",
+      "passed": true
+    },
+    {
+      "name": "derivative_independent_difference_8.0",
+      "passed": true
+    },
+    {
+      "name": "full_lattice_tail_small_8.0",
+      "passed": true
+    },
+    {
+      "name": "single_compact_axis_massless_normalization",
+      "passed": true
+    },
+    {
+      "name": "finite_unitary_norm",
+      "passed": true
+    },
+    {
+      "name": "finite_constant_threshold_is_phase",
+      "passed": true
+    },
+    {
+      "name": "finite_nonconstant_threshold_changes_state",
+      "passed": true
+    },
+    {
+      "name": "finite_nonconstant_threshold_changes_observable",
+      "passed": true
+    },
+    {
+      "name": "strict_positive_continuum_threshold_response",
+      "passed": true
+    },
+    {
+      "name": "response_converges_to_continuum",
+      "passed": true
+    },
+    {
+      "name": "response_finest_relative_error",
+      "passed": true
+    }
+  ],
+  "exact_response_theorem": "A scalar B shifts H by B*I and changes only the global phase at fixed initial state and domain. A nonconstant U(v) cannot give the same Heisenberg evolution for every observable and state. For smooth compact-support initial states, Delta d2<F>/dT2 = 2*alpha*<Fprime*Uprime>.",
+  "finite_unitary_illustration": {
+    "B_shift": 17.0,
+    "T": 0.35,
+    "alpha": 0.75,
+    "expectation_change": 0.0001807891918536031,
+    "expectation_with_threshold": 0.67470658461184,
+    "expectation_without_threshold": 0.6745257954199864,
+    "grid_points": 140,
+    "max_norm_error": 8.881784197001252e-16,
+    "observable_F": "v/(1+v)",
+    "phase_residual": 7.939697797886116e-14,
+    "state_trace_distance": 0.0039061612608445495,
+    "volume_interval": [
+      1.0,
+      4.0
+    ]
+  },
+  "instantaneous_threshold_response": {
+    "F": "v/(1+v)",
+    "grid_convergence": [
+      {
+        "continuum_error": 5.353664515550093e-05,
+        "exact_discrete_commutator": 0.007512254530333936,
+        "points": 100
+      },
+      {
+        "continuum_error": 1.3551307845335696e-05,
+        "exact_discrete_commutator": 0.007552239867644101,
+        "points": 200
+      },
+      {
+        "continuum_error": 3.4068867801346353e-06,
+        "exact_discrete_commutator": 0.007562384288709302,
+        "points": 400
+      }
+    ],
+    "initial_packet": "normalized ((v-1.2)*(2.4-v))^5 on (1.2,2.4), zero elsewhere",
+    "second_derivative_difference": 0.007565791175489437
+  },
+  "lattice_cutoff_cube": 14,
+  "lattice_points": 24388,
+  "novelty": "Casimir torus determinants and unimodular time are established. The exact combined threshold-response test is a scoped project construction; no historical novelty or full landmark claim.",
+  "proper_time_independent_check": {
+    "a": "1.25",
+    "bessel": "-0.02454560624853506793924030331592453",
+    "cube": 3,
+    "difference": "8.210733189403225024943728027089352e-48",
+    "m": "3.0",
+    "proper_time": "-0.02454560624853506793924030331592453"
+  },
+  "scope": "Exact static massive free-scalar Casimir density on R x cubic T^3; its homogeneous volume-time dynamics is the declared zero-derivative adiabatic truncation. Full time-dependent determinant, shape modes and inhomogeneous gravity are not included.",
+  "status": "passed",
+  "thresholds": [
+    {
+      "density": -0.10635023783854346,
+      "density_derivative": 0.2219522276140394,
+      "density_tail_bound": "3.48770028736283682863950810545563e-20",
+      "derivative_tail_bound": "5.533903989370681836814662018946072e-19",
+      "volume": 1.0
+    },
+    {
+      "density": -0.044524308797684195,
+      "density_derivative": 0.06562858676521156,
+      "density_tail_bound": "3.607684528604366457952745133071972e-23",
+      "derivative_tail_bound": "4.336385022763082512637600109425845e-22",
+      "volume": 1.5
+    },
+    {
+      "density": -0.023238840884816363,
+      "density_derivative": 0.02685415891470081,
+      "density_tail_bound": "1.569807172193516069526134146363704e-25",
+      "derivative_tail_bound": "1.550423021467556039055965242506943e-24",
+      "volume": 2.0
+    },
+    {
+      "density": -0.004252617785674085,
+      "density_derivative": 0.0027658539475234408,
+      "density_tail_bound": "3.431643029896176508480959093351207e-32",
+      "derivative_tail_bound": "2.115287249374899109316017142947298e-31",
+      "volume": 4.0
+    },
+    {
+      "density": -0.0006185794302332547,
+      "density_derivative": 0.00023019903129881713,
+      "density_tail_bound": "1.644221319683544886534488188001008e-40",
+      "derivative_tail_bound": "6.338456907053124962196013643956071e-40",
+      "volume": 8.0
+    }
+  ]
+}

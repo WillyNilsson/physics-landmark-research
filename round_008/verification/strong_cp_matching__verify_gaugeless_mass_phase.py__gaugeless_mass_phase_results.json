@@ -1,0 +1,99 @@
+{
+  "status": "Completed finite scalar-Yukawa p=0 mass-phase calculation; not total QCD theta matching",
+  "scope": {
+    "theory": "SM Higgs doublet plus three down-singlet VLQs in the fixed renormalizable mass benchmark; electroweak and new gauge couplings set to zero for this coefficient; singlet-scalar fluctuations excluded",
+    "scheme": "MSbar, zero external momentum, fixed stationary vev, tree masses in loops",
+    "mu_GeV": "100000",
+    "higgs_mass_parameter_GeV": "125",
+    "phase_convention": "theta minus arg det four-component Dirac mass; the symmetric Weyl mass is its complex conjugate",
+    "included": "Both up and full six-state down chirality-flip traces, all four real Higgs components; all M and nested V terms, scalar cubic terms, exact one-loop determinant product zero",
+    "scalar_insertions": "All permitted scalar two-point insertions have real inverse-mass trace by the stated coupling identities; off-diagonal fermion bubbles vanish",
+    "not_included": [
+      "Finite-momentum/pole matching",
+      "W/Z/new-vector diagrams",
+      "CP-breaking singlet scalar fluctuations",
+      "Direct G tilde G and higher-dimensional matching",
+      "Running/refitted quark masses",
+      "A total strong-angle bound"
+    ]
+  },
+  "physical_result": {
+    "mass_phase": "6.21659143580855995300752838888135670728322e-27",
+    "parts": {
+      "M1": "7.31388816813212283676164364299964955543499e-27",
+      "M2": "-1.09729673232356288375411525411829284815177e-27",
+      "M4": "-3.20233247508994581918390292022778385690883e-102",
+      "V1": "-6.05562495483013106021304993164674088614593e-97",
+      "V2": "1.38910400505587265481456884086469511448188e-94",
+      "V4": "3.01746069070389775388037542062867565449012e-97",
+      "T1": "4.34808100677578372575356831167799993600479e-96",
+      "T2": "-7.57276259951083719948336505820534580162337e-97"
+    },
+    "absolute_sums": {
+      "M1": "2.39170972306065125246276306527862676230047e-16",
+      "M2": "6.08404519326997970470017900066256451359739e-15",
+      "M4": "3.31904688504027801415619504680188661291734e-102",
+      "V1": "2.71948276864035131435217057171571305417211e-15",
+      "V2": "1.3613900620872658267051167172167918153231e-15",
+      "V4": "1.31121251674813796705243408337796721171605e-95",
+      "T1": "1.27247961423303462295086077681798532141971e-95",
+      "T2": "7.57396878569601552852393878935315993844184e-97"
+    },
+    "kernel_absolute_maxima": {
+      "M1": "35.6415528782217095000093382269397159810649",
+      "M2": "712.077634768738082647939845825591596314487",
+      "M4": "1095892.94112309213776239839631114653290716",
+      "V1": "714.794063352580989236169218782396222160219",
+      "V2": "357.719498709714607836320816974521123674719",
+      "V4": "36013701.6763923316934382156590908269878532",
+      "T1": "14.8692234389894237458356492337398326692362",
+      "T2": "0.0353123155251357888835506425356088264776003"
+    },
+    "discarded_CP_coefficient_l1": {
+      "M1": "0.0",
+      "M2": "0.0",
+      "M4": "0.0",
+      "V1": "0.0",
+      "V2": "0.0",
+      "V4": "0.0",
+      "T1": "0.0",
+      "T2": "0.0"
+    },
+    "coefficient_cutoff": "0.0",
+    "one_loop_audit": {
+      "one_loop_left_factor_Hermiticity_residual": "8.04305873354379518459211277104951401345059e-87",
+      "one_loop_mass_trace_imaginary": "4.97878948268160062148977178273113260712898e-91",
+      "one_loop_logdet_square_imaginary": "1.74630951453403753052182350437925050797535e-89"
+    },
+    "omitted_scalar_insertion_coefficient_audit": {
+      "M_three_mass_insertions_CP_max": "5.07813943989642931456199767902134049597246e-95",
+      "V_three_mass_insertions_CP_max": "2.55442618487227467378862937056932500496586e-88",
+      "cubic_CP_max_with_common_mh2_over_v_removed": "3.05719419022300232379817575531286710217848e-90",
+      "offdiagonal_scalar_fermion_bubble_real_coefficient_max": "5.99064382758824653756477291521460453620464e-95",
+      "diagonal_scalar_insertion_outer_CP_max": "3.93071088852613329262722151287534186623534e-92"
+    }
+  },
+  "precision_scan": {
+    "50": "6.21659143580855995300752839122883392478312e-27",
+    "80": "6.21659143580855995300752838888135670728322e-27",
+    "110": "6.21659143580855995300752838888135670728322e-27"
+  },
+  "scale_scan_mu_GeV": {
+    "1000": "6.21659143580855995300752838888135670728322e-27",
+    "1000000": "6.21659143580855995300752838888135670728322e-27"
+  },
+  "symmetry_checks": {
+    "conjugate": "-6.21659143580855995300752838888135670728322e-27",
+    "rephased": "6.21659143580855995300752838888135670728322e-27",
+    "unitary": "1.6564526784464316138158198589567578654664e-94",
+    "real": "0.0",
+    "degenerate_up": "1.57212724801867441257303960583589750700126e-90"
+  },
+  "independent_Tsil_master_checks": {
+    "fixture_count": 13,
+    "maximum_scaled_discrepancy": "0.00000000000544627658052886909514782264464577473568049",
+    "fixture_source": "tsil_master_audit.json"
+  },
+  "all_checks_passed": true,
+  "verification_kind": "High-precision independent-precision and symmetry checks, analytic identities, and independent official TSIL master-integral fixtures; not interval arithmetic or Lean"
+}

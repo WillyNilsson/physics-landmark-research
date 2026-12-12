@@ -1,0 +1,121 @@
+{
+  "status": "Numerically tested mixed scalar mass-phase zero; analytic nested cancellation established in the separate exact certificate",
+  "theory_scope": "Same renormalizable benchmark with all electroweak and both new U(1) gauge couplings set to zero; two new physical global Goldstone modes remain massless. Tree scalar Hessian, zero tree H-singlet portals; all EW vevs retained in exact fermion masses.",
+  "included": "Every M/V fermion-selfenergy term with one charged-Higgs line and one new neutral-singlet line, and corresponding one-loop logdet cross term. Purely neutral sectors have the down-sector CP-prime symmetry; no mixed scalar cubic exists at zero tree portals.",
+  "excluded": [
+    "Finite-new-gauge Rxi Goldstone masses and vector/ghost graphs",
+    "General portal or quality perturbations",
+    "Direct gluonic/topological matching",
+    "Full total strong angle"
+  ],
+  "scalar_audit": {
+    "new_scalar_masses_squared": [
+      "0.0",
+      "0.0",
+      "200000000.0",
+      "982775633.400895339760378895580601393459662",
+      "1006921832.04105861555438464428784445610363",
+      "1964237290.31479572220463476969414243243127",
+      "1965551266.80179067952075779116120278691932",
+      "20025460175.127158233110128770174303417132"
+    ],
+    "CP_prime_parities": [
+      "odd",
+      "odd",
+      "even",
+      "odd",
+      "odd",
+      "even",
+      "even",
+      "even"
+    ],
+    "neutral_CP_prime_vertex_residual": "0.0",
+    "delta": "1.0",
+    "new_global_Goldstone_count": 2
+  },
+  "physical_delta_one_result": {
+    "mass_phase_mixed": "-1.74007473589550118667985566678431886752092e-94",
+    "parts": {
+      "M1": "0.0",
+      "M2": "0.0",
+      "M4": "0.0",
+      "V1": "1.66747098356584394910736594978514439120595e-100",
+      "V2": "-3.43522527522380378162496345229583989657643e-99",
+      "V4": "-7.32581173587391679247482424754575161845258e-101",
+      "one_loop_logdet_cross": "-1.74004131853255892709430927703332093969119e-94"
+    },
+    "absolute_sums": {
+      "M1": "0.0",
+      "M2": "0.0",
+      "M4": "0.0",
+      "V1": "2.95287997820830306797554283804656406836015e-19",
+      "V2": "1.22018152023767233603990611542920236946461e-14",
+      "V4": "5.87617343538445183034570769443675689840905e-20"
+    },
+    "kernel_absolute_maxima": {
+      "M1": "0.0",
+      "M2": "0.0",
+      "M4": "0.0",
+      "V1": "657.744173858081826142489842416465142500855",
+      "V2": "329.016610052621995403531597643033219641232",
+      "V4": "7346759.35287827350996914231768982501306898"
+    },
+    "mu_GeV": "100000.0",
+    "CP_coefficient_maxima": {
+      "M1": "0.0",
+      "M2": "0.0",
+      "M4": "0.0",
+      "V1": "2.85153604639034208886272571510715420050561e-17",
+      "V2": "0.00000000000325811773454226705519543623633654632594183",
+      "V4": "0.00000000000800568378878125803563994230064581273779218"
+    }
+  },
+  "precision_scan": {
+    "65": {
+      "sum": "-2.72656053080955438267402397918081351339679e-74",
+      "parts": {
+        "M1": "0.0",
+        "M2": "0.0",
+        "M4": "0.0",
+        "V1": "1.06931132496903675621588890036193316709543e-79",
+        "V2": "3.30599741387846699694382252185231397814361e-80",
+        "V4": "-4.95055266277341309314984905491228434524625e-81",
+        "one_loop_logdet_cross": "-2.726574034864951674167273766907433493814e-74"
+      }
+    },
+    "85": {
+      "sum": "-1.74007473589550118667985566678431886752092e-94",
+      "parts": {
+        "M1": "0.0",
+        "M2": "0.0",
+        "M4": "0.0",
+        "V1": "1.66747098356584394910736594978514439120595e-100",
+        "V2": "-3.43522527522380378162496345229583989657643e-99",
+        "V4": "-7.32581173587391679247482424754575161845258e-101",
+        "one_loop_logdet_cross": "-1.74004131853255892709430927703332093969119e-94"
+      }
+    },
+    "110": {
+      "sum": "1.24828575886492261484004950021258574045484e-119",
+      "parts": {
+        "M1": "0.0",
+        "M2": "0.0",
+        "M4": "0.0",
+        "V1": "-1.33904843249391187359734552535919123588899e-124",
+        "V2": "-6.61314060634721183323601590516575033178416e-124",
+        "V4": "-6.74310972196995579124140314676642160947093e-125",
+        "one_loop_logdet_cross": "1.24837202386503299603290907523003775629212e-119"
+      }
+    }
+  },
+  "scale_scan_mu_GeV": {
+    "1000": "4.55634468606542819648141465296813494571952e-94",
+    "1000000": "-1.07469763026780212169392318975137040308952e-93"
+  },
+  "delta_one_tenth_result": "-9.51566413722412015231525294232747604978819e-97",
+  "delta_squared_coefficient_scaling_residual": "7.54036756269730798555510572285891938760993e-88",
+  "interpretation": "The nonzero nested coefficients are up to about3.26e-12 before loop kernels. Their numerical sums tend to zero with working precision. The separate polynomial/Frechet certificate proves the cancellation; these outputs remain numerical evidence.",
+  "analytic_certificate": "../strong_cp_quantum_vacuum/MIXED_NESTED_ZERO.md",
+  "analytic_certificate_verifier": "../strong_cp_quantum_vacuum/verify_nested_resolvent_zero.py",
+  "all_checks_passed": true
+}

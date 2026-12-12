@@ -1,0 +1,408 @@
+{
+  "round": "008",
+  "date": "2026-12-12",
+  "scope": "Curated research snapshot, including actual local verification outputs. The manifest excludes itself. Reproduction timestamps and elapsed times may differ on another host.",
+  "algorithm": "sha256",
+  "files": [
+    {
+      "path": "NEXT_STEPS.md",
+      "bytes": 4610,
+      "sha256": "f8ad33e3e80a58f20b66455c42feebba4764ebcc8dce2c41e655170a5ef0ea70"
+    },
+    {
+      "path": "PRIOR_ART.md",
+      "bytes": 3062,
+      "sha256": "f79b7ad297edede16bbace20dc48a147d8e442e99485c949a1f0d06ca5d71a86"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "bytes": 2075,
+      "sha256": "1114638870d46a49d1620f30ae0fafd3e87c8de9dd5c9c15ea02c51dfba20492"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 19375,
+      "sha256": "1f271e5a37e42c1901636ddf0e70754dcf43533251d7821288f6a81e6abca597"
+    },
+    {
+      "path": "REVIEW.md",
+      "bytes": 5015,
+      "sha256": "56d64b6b62b476d87d9f8a91daec1731e2abb6ed98c40d198b23daf0f454cccf"
+    },
+    {
+      "path": "catalogue_check.json",
+      "bytes": 8913,
+      "sha256": "89127ee4cd1a59ead806d15b60c9fd5537a2f4cf7a1758f7bf2da86c8b1ae085"
+    },
+    {
+      "path": "claim_registry.json",
+      "bytes": 7193,
+      "sha256": "f6deb81d37b071837e3e2da753e1b482d4f6d06b4e678d8f462d8ecff167a029"
+    },
+    {
+      "path": "log.md",
+      "bytes": 2639,
+      "sha256": "afd3ee97d5434fdf5faf93379458bb4f4c4c09466e3e6509abd731b036341ce0"
+    },
+    {
+      "path": "run_all.py",
+      "bytes": 4791,
+      "sha256": "d8ae40ac38fae20b4dff178311d43cd7172bf83ef843fec21c6858dc7acf01b4"
+    },
+    {
+      "path": "source_access_20261212.json",
+      "bytes": 419,
+      "sha256": "8effd16a4a19931dfb3a0761865d05be26b118a615503781e4f35f9d7fa5520f"
+    },
+    {
+      "path": "strong_cp_matching/GAUGELESS_MASS_PHASE.md",
+      "bytes": 13834,
+      "sha256": "5358667379d7422e3c5b25f34f2394ecaa3589b05f5748c41f98d676abe29e38"
+    },
+    {
+      "path": "strong_cp_matching/MIXED_SINGLET_SCALARS.md",
+      "bytes": 7259,
+      "sha256": "8791576365fd915a3a95e22e2fa40dadb0e8578230a014b9842e1b7413807994"
+    },
+    {
+      "path": "strong_cp_matching/REPORT.md",
+      "bytes": 2771,
+      "sha256": "a1bd50f1121f74de807059ab383cef0aa2ba43bb2eacbd1e1877c15fac9b8255"
+    },
+    {
+      "path": "strong_cp_matching/TSIL_REPRODUCTION.md",
+      "bytes": 1966,
+      "sha256": "869e76189586c277cc134df4fc4acaa0bb8404790010afa9cdc355844ed6a0cd"
+    },
+    {
+      "path": "strong_cp_matching/WORKLOG.md",
+      "bytes": 2572,
+      "sha256": "4b8196c1162305bf2d1c8bc58a5ae53def6754a6a48bd886f1f55dbbc0070e09"
+    },
+    {
+      "path": "strong_cp_matching/compute_gaugeless_mass_phase.py",
+      "bytes": 11155,
+      "sha256": "1c008c6fbf1a5d88124f0c650a1570f0335d8dcd07d8c5b45956d6a7811b1434"
+    },
+    {
+      "path": "strong_cp_matching/compute_singlet_mass_phase.py",
+      "bytes": 6435,
+      "sha256": "33ea447b0eeaef2c75e082d019557e26a6392226693f9ed6364b1862d101ce35"
+    },
+    {
+      "path": "strong_cp_matching/gaugeless_mass_phase_results.json",
+      "bytes": 5147,
+      "sha256": "36fb425dc28711eb6c82c6b4a554a49f217c5495946117f0e51b0e836ee6406d"
+    },
+    {
+      "path": "strong_cp_matching/mixed_kernel_map_results.json",
+      "bytes": 1505,
+      "sha256": "45fcbc18b14a03bff71c830abe64b97d7315124d61ab3730c7120ad3b269d38d"
+    },
+    {
+      "path": "strong_cp_matching/requirements.txt",
+      "bytes": 28,
+      "sha256": "96464f405b58137236b9c10c698be08a780ff7d062dd918ac40c0460f1b0831f"
+    },
+    {
+      "path": "strong_cp_matching/singlet_mass_phase_results.json",
+      "bytes": 5057,
+      "sha256": "c0399de7070d5031c2ac27c9b6155e500d825c081d80042cda8938358fd6f488"
+    },
+    {
+      "path": "strong_cp_matching/sources.json",
+      "bytes": 2559,
+      "sha256": "08f401f29094a29a88717718851135999e7a9b55900764d2a079f88d7fce2021"
+    },
+    {
+      "path": "strong_cp_matching/tsil_fixture_driver.c",
+      "bytes": 515,
+      "sha256": "3753418fd080c4482dfad30c6783260e9ad110f52d5be91e148729bafbd2016c"
+    },
+    {
+      "path": "strong_cp_matching/tsil_master_audit.json",
+      "bytes": 5484,
+      "sha256": "ce7e92a74efdb22fca7ae7f9152de84eb882e62edb5f3aa05fb28a37a5cdbcfc"
+    },
+    {
+      "path": "strong_cp_matching/verify_gaugeless_mass_phase.py",
+      "bytes": 4520,
+      "sha256": "c69ef3a5756a5696bd304502d6f5e3c0939a124dbf47abb750162e5fcb55339b"
+    },
+    {
+      "path": "strong_cp_matching/verify_mixed_kernel_map.py",
+      "bytes": 3832,
+      "sha256": "3fce490307fa5d01da552b52fbb982fcbb1ce0ef5b841dd49806f333c52b2d83"
+    },
+    {
+      "path": "strong_cp_matching/verify_singlet_mass_phase.py",
+      "bytes": 3503,
+      "sha256": "ee72470a11ad09d3ae3b99c0ea9f9cded6f743f48a4e371c869ae53ec0254355"
+    },
+    {
+      "path": "strong_cp_quantum_vacuum/MIXED_NESTED_ZERO.md",
+      "bytes": 9986,
+      "sha256": "9ad0feafdb1e9d7cdb19018e6019457e1c1897cc591a0a5d9b0dbda0291b4300"
+    },
+    {
+      "path": "strong_cp_quantum_vacuum/ONE_LOOP_QUALITY_BASIN.md",
+      "bytes": 17518,
+      "sha256": "5d5b1efc34351f2624f4395133cca18c1f88fd3abe150d410cdb4a9db5d872ed"
+    },
+    {
+      "path": "strong_cp_quantum_vacuum/REPORT.md",
+      "bytes": 4493,
+      "sha256": "1eb8c47666621efafe9352a56505232d3378b90f35a8761ea2afac208e88182b"
+    },
+    {
+      "path": "strong_cp_quantum_vacuum/REVIEW.md",
+      "bytes": 5788,
+      "sha256": "4e463f3441f44a7ac0c39d98e08b420b982577290bfa41bb9364ab9b7123df28"
+    },
+    {
+      "path": "strong_cp_quantum_vacuum/WORKLOG.md",
+      "bytes": 2260,
+      "sha256": "20b04b1cad84907d201bcdc6c3510d69cc43e7dff74294f6367c957100105cdc"
+    },
+    {
+      "path": "strong_cp_quantum_vacuum/audit_quantum_basin.py",
+      "bytes": 5187,
+      "sha256": "80bbab5d1bcf2beea576d98b1caeb7202eb3e0c0373bc507292d626e40012280"
+    },
+    {
+      "path": "strong_cp_quantum_vacuum/nested_resolvent_zero_results.json",
+      "bytes": 954,
+      "sha256": "8cc9883d59e79bd4b6f13dfcf86e958c38debf6eb4a7b1cfdc7ca2c4e0228664"
+    },
+    {
+      "path": "strong_cp_quantum_vacuum/quality_envelope.py",
+      "bytes": 5751,
+      "sha256": "904c5fb449cddef23542fcf7602735f99e73e9f6fb282b0ac4ab99d058f4909d"
+    },
+    {
+      "path": "strong_cp_quantum_vacuum/quantum_basin_audit_results.json",
+      "bytes": 1323,
+      "sha256": "fcaa02ad2005259486adcabd3c50786ef7fe5f06fd9be83c314247cb2d0f16b2"
+    },
+    {
+      "path": "strong_cp_quantum_vacuum/quantum_basin_results.json",
+      "bytes": 50756,
+      "sha256": "179d97e37363703e8e4174c4473cd4a12d52c474e73e1069f20a2a8dad8c8883"
+    },
+    {
+      "path": "strong_cp_quantum_vacuum/requirements.txt",
+      "bytes": 28,
+      "sha256": "96464f405b58137236b9c10c698be08a780ff7d062dd918ac40c0460f1b0831f"
+    },
+    {
+      "path": "strong_cp_quantum_vacuum/sources.json",
+      "bytes": 1478,
+      "sha256": "1c2453eba7174a6f7c9dd0a4a34f1bd8affc4a7802cfd8d640c44cfa577e2bcb"
+    },
+    {
+      "path": "strong_cp_quantum_vacuum/verify_nested_resolvent_zero.py",
+      "bytes": 4640,
+      "sha256": "4320d8303325d381ace6eaaa6a47a83f1eda28c2a01a929a3b71a46c209836f6"
+    },
+    {
+      "path": "strong_cp_quantum_vacuum/verify_quantum_basin.py",
+      "bytes": 20818,
+      "sha256": "aa74fdb34b36464a14e30dad7f5b47854f3723d4c1157a4d9a7745f4ac91560c"
+    },
+    {
+      "path": "strong_cp_resolvent/POSITIVE_RESOLVENT_CERTIFICATE.md",
+      "bytes": 12018,
+      "sha256": "75523756899b6370f545a989b38a858c4f3769269b40edfedc8accaa2d0bd4c6"
+    },
+    {
+      "path": "strong_cp_resolvent/requirements.txt",
+      "bytes": 41,
+      "sha256": "cfac625af08e0156498906ce41429c97a7fba4f102ea9013b762b2c852b05c24"
+    },
+    {
+      "path": "strong_cp_resolvent/resolvent_certificate_results.json",
+      "bytes": 7975,
+      "sha256": "e66cbcb3305efc4d7118583ceb304bb0cba728b9cd00a34f72e08bb6016dcf4e"
+    },
+    {
+      "path": "strong_cp_resolvent/sources.json",
+      "bytes": 1218,
+      "sha256": "aa0e0f46ef4027d1e2a7ceaa716fdc92cceddfad984de2dadfea2822d25d94fb"
+    },
+    {
+      "path": "strong_cp_resolvent/verify_resolvent_certificate.py",
+      "bytes": 11808,
+      "sha256": "19be50d94711054b3b16a57f04d85b10db81209a4c1ea4e8ab826d9d03500b6a"
+    },
+    {
+      "path": "vacuum_quantum/CASIMIR_RESPONSE.md",
+      "bytes": 14577,
+      "sha256": "7d810ac1658b26a0d77501be781c4eddd9b4d456ba89d359ad073310108a20c5"
+    },
+    {
+      "path": "vacuum_quantum/README.md",
+      "bytes": 2811,
+      "sha256": "1f179bc2f002de83d64aaff1c645056fd3d2c745dca45392978f8853e1e9130a"
+    },
+    {
+      "path": "vacuum_quantum/REVIEW.md",
+      "bytes": 5027,
+      "sha256": "268ac4cf64225ddeefc32615873461d38dd5208299998db4a19d325fe686e8a0"
+    },
+    {
+      "path": "vacuum_quantum/SOURCES.json",
+      "bytes": 3228,
+      "sha256": "cc7883beff9a2e86c992abe11ecb9c761ab35fcd027e34a8d19af24e6340225f"
+    },
+    {
+      "path": "vacuum_quantum/VOLUME_TIME_HILBERT.md",
+      "bytes": 12244,
+      "sha256": "749ca34748cae18a1f7f8ba116bdffb981acb6ad0811ca6555cded2da61c114e"
+    },
+    {
+      "path": "vacuum_quantum/WORKLOG.md",
+      "bytes": 1813,
+      "sha256": "a38d993011874c91139fc578da6d5b6f3f23189c9c9215f8af7da8c41a0597d2"
+    },
+    {
+      "path": "vacuum_quantum/casimir_threshold_results.json",
+      "bytes": 7661,
+      "sha256": "a804adc1ae7aa54f7d05806bfd4841fd188a05584200727fd6459a048c7c4754"
+    },
+    {
+      "path": "vacuum_quantum/quantum_decoupling_results.json",
+      "bytes": 4503,
+      "sha256": "a66fcaca33d9073f2476e6dda8e59bd4ae69ce6951a08487646f4e47b2e941e2"
+    },
+    {
+      "path": "vacuum_quantum/requirements.txt",
+      "bytes": 55,
+      "sha256": "68a798d14ab7ceac5f914897b07fd7053ddfd40acabcd6c79e6ba7677e874b13"
+    },
+    {
+      "path": "vacuum_quantum/unimodular_hilbert_results.json",
+      "bytes": 4029,
+      "sha256": "b8931f7d7d4f02404c11afaf2c97eb5db8d7e41b364fc3b28e1560b3a428f8bf"
+    },
+    {
+      "path": "vacuum_quantum/verify_casimir_threshold.py",
+      "bytes": 7928,
+      "sha256": "07426bc2b1547ede786fda300d291c0539698fb9e9589189d05c68b579c1ff94"
+    },
+    {
+      "path": "vacuum_quantum/verify_quantum_decoupling.py",
+      "bytes": 5981,
+      "sha256": "2eec09c49b10f97b135f7975aa2266438f0717171f2a578da63ff25060342693"
+    },
+    {
+      "path": "vacuum_quantum/verify_unimodular_hilbert.py",
+      "bytes": 7301,
+      "sha256": "82ba4c195bcd9b608ae3ee19989d3c4eac7aa03884e591c39f794f715a7b03ad"
+    },
+    {
+      "path": "verification/strong_cp_matching__verify_gaugeless_mass_phase.py.stdout.txt",
+      "bytes": 5147,
+      "sha256": "36fb425dc28711eb6c82c6b4a554a49f217c5495946117f0e51b0e836ee6406d"
+    },
+    {
+      "path": "verification/strong_cp_matching__verify_gaugeless_mass_phase.py__gaugeless_mass_phase_results.json",
+      "bytes": 5147,
+      "sha256": "36fb425dc28711eb6c82c6b4a554a49f217c5495946117f0e51b0e836ee6406d"
+    },
+    {
+      "path": "verification/strong_cp_matching__verify_mixed_kernel_map.py.stdout.txt",
+      "bytes": 1505,
+      "sha256": "45fcbc18b14a03bff71c830abe64b97d7315124d61ab3730c7120ad3b269d38d"
+    },
+    {
+      "path": "verification/strong_cp_matching__verify_mixed_kernel_map.py__mixed_kernel_map_results.json",
+      "bytes": 1505,
+      "sha256": "45fcbc18b14a03bff71c830abe64b97d7315124d61ab3730c7120ad3b269d38d"
+    },
+    {
+      "path": "verification/strong_cp_matching__verify_singlet_mass_phase.py.stdout.txt",
+      "bytes": 5057,
+      "sha256": "c0399de7070d5031c2ac27c9b6155e500d825c081d80042cda8938358fd6f488"
+    },
+    {
+      "path": "verification/strong_cp_matching__verify_singlet_mass_phase.py__singlet_mass_phase_results.json",
+      "bytes": 5057,
+      "sha256": "c0399de7070d5031c2ac27c9b6155e500d825c081d80042cda8938358fd6f488"
+    },
+    {
+      "path": "verification/strong_cp_quantum_vacuum__audit_quantum_basin.py.stdout.txt",
+      "bytes": 1323,
+      "sha256": "fcaa02ad2005259486adcabd3c50786ef7fe5f06fd9be83c314247cb2d0f16b2"
+    },
+    {
+      "path": "verification/strong_cp_quantum_vacuum__audit_quantum_basin.py__quantum_basin_audit_results.json",
+      "bytes": 1323,
+      "sha256": "fcaa02ad2005259486adcabd3c50786ef7fe5f06fd9be83c314247cb2d0f16b2"
+    },
+    {
+      "path": "verification/strong_cp_quantum_vacuum__verify_nested_resolvent_zero.py.stdout.txt",
+      "bytes": 954,
+      "sha256": "8cc9883d59e79bd4b6f13dfcf86e958c38debf6eb4a7b1cfdc7ca2c4e0228664"
+    },
+    {
+      "path": "verification/strong_cp_quantum_vacuum__verify_nested_resolvent_zero.py__nested_resolvent_zero_results.json",
+      "bytes": 954,
+      "sha256": "8cc9883d59e79bd4b6f13dfcf86e958c38debf6eb4a7b1cfdc7ca2c4e0228664"
+    },
+    {
+      "path": "verification/strong_cp_quantum_vacuum__verify_quantum_basin.py.stdout.txt",
+      "bytes": 1071,
+      "sha256": "b3ea462b7ce2e8c08e52a2516d7dcf0c0755556d8d309a44de4c23161561b868"
+    },
+    {
+      "path": "verification/strong_cp_quantum_vacuum__verify_quantum_basin.py__quantum_basin_results.json",
+      "bytes": 50756,
+      "sha256": "179d97e37363703e8e4174c4473cd4a12d52c474e73e1069f20a2a8dad8c8883"
+    },
+    {
+      "path": "verification/strong_cp_resolvent__verify_resolvent_certificate.py.stdout.txt",
+      "bytes": 7975,
+      "sha256": "e66cbcb3305efc4d7118583ceb304bb0cba728b9cd00a34f72e08bb6016dcf4e"
+    },
+    {
+      "path": "verification/strong_cp_resolvent__verify_resolvent_certificate.py__resolvent_certificate_results.json",
+      "bytes": 7975,
+      "sha256": "e66cbcb3305efc4d7118583ceb304bb0cba728b9cd00a34f72e08bb6016dcf4e"
+    },
+    {
+      "path": "verification/vacuum_quantum__verify_casimir_threshold.py.stdout.txt",
+      "bytes": 7661,
+      "sha256": "a804adc1ae7aa54f7d05806bfd4841fd188a05584200727fd6459a048c7c4754"
+    },
+    {
+      "path": "verification/vacuum_quantum__verify_casimir_threshold.py__casimir_threshold_results.json",
+      "bytes": 7661,
+      "sha256": "a804adc1ae7aa54f7d05806bfd4841fd188a05584200727fd6459a048c7c4754"
+    },
+    {
+      "path": "verification/vacuum_quantum__verify_quantum_decoupling.py.stdout.txt",
+      "bytes": 4503,
+      "sha256": "a66fcaca33d9073f2476e6dda8e59bd4ae69ce6951a08487646f4e47b2e941e2"
+    },
+    {
+      "path": "verification/vacuum_quantum__verify_quantum_decoupling.py__quantum_decoupling_results.json",
+      "bytes": 4503,
+      "sha256": "a66fcaca33d9073f2476e6dda8e59bd4ae69ce6951a08487646f4e47b2e941e2"
+    },
+    {
+      "path": "verification/vacuum_quantum__verify_unimodular_hilbert.py.stdout.txt",
+      "bytes": 4029,
+      "sha256": "b8931f7d7d4f02404c11afaf2c97eb5db8d7e41b364fc3b28e1560b3a428f8bf"
+    },
+    {
+      "path": "verification/vacuum_quantum__verify_unimodular_hilbert.py__unimodular_hilbert_results.json",
+      "bytes": 4029,
+      "sha256": "b8931f7d7d4f02404c11afaf2c97eb5db8d7e41b364fc3b28e1560b3a428f8bf"
+    },
+    {
+      "path": "verification_summary.json",
+      "bytes": 7853,
+      "sha256": "ac4780ab0c64b5c08e80848c1d00e70aedd302c6027a9ea08a5b3f9e242f24ca"
+    }
+  ]
+}

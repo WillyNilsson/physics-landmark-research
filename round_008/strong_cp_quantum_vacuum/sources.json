@@ -1,0 +1,27 @@
+{
+  "access_date": "2026-12-12",
+  "primary_sources": [
+    {
+      "url": "https://arxiv.org/html/1808.07615v1",
+      "title": "Two-loop effective potential for generalized gauge fixing",
+      "authors": "Stephen P. Martin and Hiren H. Patel",
+      "scope_used": "Background-field R_xi convention, scalar/vector/ghost one-loop determinant and standard scalar functions; sections II and III. The rational basin certificate is derived in this work.",
+      "read": true
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2633548/",
+      "title": "A matrix convexity approach to some celebrated quantum inequalities",
+      "authors": "Edward G. Effros",
+      "scope_used": "Section 2: standard operator convexity of x log x. The particular positive derivative integral and resulting relative-third-derivative inequality are proved self-contained in the note; no priority claim for the matrix tools.",
+      "read": true
+    },
+    {
+      "url": "https://arxiv.org/html/2506.03257v2",
+      "title": "Effective description of Nelson-Barr models and the theta parameter",
+      "authors": "Gustavo H. S. Alves and Celso C. Nishi",
+      "scope_used": "Abstract, introduction and model/matching setup inspected as a separate route for quality-insertion theta matching. Those results are not imported as a proof of the present total strong angle or included in the certified potential.",
+      "read": true
+    }
+  ],
+  "historical_novelty_certified": false
+}

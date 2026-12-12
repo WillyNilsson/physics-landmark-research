@@ -1,0 +1,45 @@
+{
+  "access_date": "2026-12-12",
+  "sources": [
+    {
+      "title": "Fermion self-energies and pole masses at two-loop order in a general renormalizable theory with massless gauge bosons",
+      "authors": "Stephen P. Martin",
+      "url": "https://arxiv.org/abs/hep-ph/0509115",
+      "version": "v2",
+      "used": "Two-component definitions, one-loop chirality-flip sign and complete no-vector self-energy equation4.5 with finite M/V/cubic functions",
+      "access": "arXiv abstract through web tool; actual PDF and originalTeX downloaded/read",
+      "pdf_sha256": "7a3f989d144451a87097f114e9dceb8ad25081815d9a5f9920dae2e16120a08a",
+      "tex_sha256": "1be8b4b0266262dbc8723eb3574b932ec7ba0de5bb722fd7b4675af18b90054b"
+    },
+    {
+      "title": "TSIL official1.45 source distribution",
+      "authors": "Stephen P. Martin and David G. Robertson",
+      "url": "https://www.niu.edu/spmartin/tsil/tsil-1.45.tar.gz",
+      "used": "Independent compiled master-integral fixtures and inspection of p=0 analyticU/M divided differences",
+      "archive_sha256": "420e389af9a77edcc373b88893bf13c9dddfea1d760219dc9a932f28ea0d5d24",
+      "access": "Actual download, build, and driver run; thirdparty source remains scratch-only"
+    },
+    {
+      "title": "The CKM Phase and theta-bar in Nelson-Barr Models",
+      "authors": "Alessandro Valenti and Luca Vecchi",
+      "url": "https://arxiv.org/html/2105.09122v2",
+      "used": "AppendixB complete massbasisweak-flavor context and caution that estimatefunctions notmodel-specific kernels",
+      "access": "Primary HTML appendixread"
+    },
+    {
+      "title": "Closer look at the matching condition for radiative QCD theta parameter",
+      "authors": "Banno, Hisano, Kitahara and Osamura",
+      "url": "https://arxiv.org/html/2311.07817v2",
+      "used": "Explicit physical limitation that selected massphase doesnotexhaustdirecttopologicalmatching",
+      "access": "Primary HTML abstract/introduction andsection4read"
+    },
+    {
+      "title": "Effective description of Nelson-Barr models and the theta parameter",
+      "authors": "Gustavo H. S. Alves and Celso C. Nishi",
+      "url": "https://arxiv.org/html/2506.03257v2",
+      "used": "EFTthresholdandone-loopSMEFTrunning boundary; not importedascomputedtwo-loopweakmatching",
+      "access": "Primary HTML relevantsectionsread"
+    }
+  ],
+  "priority_status": "No historical novelty certification; the generalselfenergyformula andmasterfunctions are establishedprimaryliterature. This report computes their benchmark-specific coefficient."
+}

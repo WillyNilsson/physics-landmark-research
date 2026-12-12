@@ -1,0 +1,157 @@
+{
+  "recorded_utc": "2026-12-12T14:05:24.730664+00:00",
+  "status": "all included scripts passed",
+  "scope": "Reproduction of explicitly scoped calculations. No official verdict, full landmark solution, Lean certificate or novelty certification is implied.",
+  "scripts": [
+    {
+      "script": "strong_cp_quantum_vacuum/verify_quantum_basin.py",
+      "exit_code": 0,
+      "elapsed_seconds": 23.844,
+      "script_sha256": "aa74fdb34b36464a14e30dad7f5b47854f3723d4c1157a4d9a7745f4ac91560c",
+      "stdout_file": "verification/strong_cp_quantum_vacuum__verify_quantum_basin.py.stdout.txt",
+      "stdout_sha256": "b3ea462b7ce2e8c08e52a2516d7dcf0c0755556d8d309a44de4c23161561b868",
+      "generated_results": [
+        {
+          "source": "strong_cp_quantum_vacuum/quantum_basin_results.json",
+          "captured_file": "verification/strong_cp_quantum_vacuum__verify_quantum_basin.py__quantum_basin_results.json",
+          "sha256": "179d97e37363703e8e4174c4473cd4a12d52c474e73e1069f20a2a8dad8c8883"
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_matching/verify_gaugeless_mass_phase.py",
+      "exit_code": 0,
+      "elapsed_seconds": 26.514,
+      "script_sha256": "c69ef3a5756a5696bd304502d6f5e3c0939a124dbf47abb750162e5fcb55339b",
+      "stdout_file": "verification/strong_cp_matching__verify_gaugeless_mass_phase.py.stdout.txt",
+      "stdout_sha256": "36fb425dc28711eb6c82c6b4a554a49f217c5495946117f0e51b0e836ee6406d",
+      "generated_results": [
+        {
+          "source": "strong_cp_matching/gaugeless_mass_phase_results.json",
+          "captured_file": "verification/strong_cp_matching__verify_gaugeless_mass_phase.py__gaugeless_mass_phase_results.json",
+          "sha256": "36fb425dc28711eb6c82c6b4a554a49f217c5495946117f0e51b0e836ee6406d"
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_matching/verify_singlet_mass_phase.py",
+      "exit_code": 0,
+      "elapsed_seconds": 32.297,
+      "script_sha256": "ee72470a11ad09d3ae3b99c0ea9f9cded6f743f48a4e371c869ae53ec0254355",
+      "stdout_file": "verification/strong_cp_matching__verify_singlet_mass_phase.py.stdout.txt",
+      "stdout_sha256": "c0399de7070d5031c2ac27c9b6155e500d825c081d80042cda8938358fd6f488",
+      "generated_results": [
+        {
+          "source": "strong_cp_matching/singlet_mass_phase_results.json",
+          "captured_file": "verification/strong_cp_matching__verify_singlet_mass_phase.py__singlet_mass_phase_results.json",
+          "sha256": "c0399de7070d5031c2ac27c9b6155e500d825c081d80042cda8938358fd6f488"
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_matching/verify_mixed_kernel_map.py",
+      "exit_code": 0,
+      "elapsed_seconds": 3.2,
+      "script_sha256": "3fce490307fa5d01da552b52fbb982fcbb1ce0ef5b841dd49806f333c52b2d83",
+      "stdout_file": "verification/strong_cp_matching__verify_mixed_kernel_map.py.stdout.txt",
+      "stdout_sha256": "45fcbc18b14a03bff71c830abe64b97d7315124d61ab3730c7120ad3b269d38d",
+      "generated_results": [
+        {
+          "source": "strong_cp_matching/mixed_kernel_map_results.json",
+          "captured_file": "verification/strong_cp_matching__verify_mixed_kernel_map.py__mixed_kernel_map_results.json",
+          "sha256": "45fcbc18b14a03bff71c830abe64b97d7315124d61ab3730c7120ad3b269d38d"
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_quantum_vacuum/verify_nested_resolvent_zero.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.762,
+      "script_sha256": "4320d8303325d381ace6eaaa6a47a83f1eda28c2a01a929a3b71a46c209836f6",
+      "stdout_file": "verification/strong_cp_quantum_vacuum__verify_nested_resolvent_zero.py.stdout.txt",
+      "stdout_sha256": "8cc9883d59e79bd4b6f13dfcf86e958c38debf6eb4a7b1cfdc7ca2c4e0228664",
+      "generated_results": [
+        {
+          "source": "strong_cp_quantum_vacuum/nested_resolvent_zero_results.json",
+          "captured_file": "verification/strong_cp_quantum_vacuum__verify_nested_resolvent_zero.py__nested_resolvent_zero_results.json",
+          "sha256": "8cc9883d59e79bd4b6f13dfcf86e958c38debf6eb4a7b1cfdc7ca2c4e0228664"
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_resolvent/verify_resolvent_certificate.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.035,
+      "script_sha256": "19be50d94711054b3b16a57f04d85b10db81209a4c1ea4e8ab826d9d03500b6a",
+      "stdout_file": "verification/strong_cp_resolvent__verify_resolvent_certificate.py.stdout.txt",
+      "stdout_sha256": "e66cbcb3305efc4d7118583ceb304bb0cba728b9cd00a34f72e08bb6016dcf4e",
+      "generated_results": [
+        {
+          "source": "strong_cp_resolvent/resolvent_certificate_results.json",
+          "captured_file": "verification/strong_cp_resolvent__verify_resolvent_certificate.py__resolvent_certificate_results.json",
+          "sha256": "e66cbcb3305efc4d7118583ceb304bb0cba728b9cd00a34f72e08bb6016dcf4e"
+        }
+      ]
+    },
+    {
+      "script": "vacuum_quantum/verify_unimodular_hilbert.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.944,
+      "script_sha256": "82ba4c195bcd9b608ae3ee19989d3c4eac7aa03884e591c39f794f715a7b03ad",
+      "stdout_file": "verification/vacuum_quantum__verify_unimodular_hilbert.py.stdout.txt",
+      "stdout_sha256": "b8931f7d7d4f02404c11afaf2c97eb5db8d7e41b364fc3b28e1560b3a428f8bf",
+      "generated_results": [
+        {
+          "source": "vacuum_quantum/unimodular_hilbert_results.json",
+          "captured_file": "verification/vacuum_quantum__verify_unimodular_hilbert.py__unimodular_hilbert_results.json",
+          "sha256": "b8931f7d7d4f02404c11afaf2c97eb5db8d7e41b364fc3b28e1560b3a428f8bf"
+        }
+      ]
+    },
+    {
+      "script": "vacuum_quantum/verify_casimir_threshold.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.092,
+      "script_sha256": "07426bc2b1547ede786fda300d291c0539698fb9e9589189d05c68b579c1ff94",
+      "stdout_file": "verification/vacuum_quantum__verify_casimir_threshold.py.stdout.txt",
+      "stdout_sha256": "a804adc1ae7aa54f7d05806bfd4841fd188a05584200727fd6459a048c7c4754",
+      "generated_results": [
+        {
+          "source": "vacuum_quantum/casimir_threshold_results.json",
+          "captured_file": "verification/vacuum_quantum__verify_casimir_threshold.py__casimir_threshold_results.json",
+          "sha256": "a804adc1ae7aa54f7d05806bfd4841fd188a05584200727fd6459a048c7c4754"
+        }
+      ]
+    },
+    {
+      "script": "vacuum_quantum/verify_quantum_decoupling.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.251,
+      "script_sha256": "2eec09c49b10f97b135f7975aa2266438f0717171f2a578da63ff25060342693",
+      "stdout_file": "verification/vacuum_quantum__verify_quantum_decoupling.py.stdout.txt",
+      "stdout_sha256": "a66fcaca33d9073f2476e6dda8e59bd4ae69ce6951a08487646f4e47b2e941e2",
+      "generated_results": [
+        {
+          "source": "vacuum_quantum/quantum_decoupling_results.json",
+          "captured_file": "verification/vacuum_quantum__verify_quantum_decoupling.py__quantum_decoupling_results.json",
+          "sha256": "a66fcaca33d9073f2476e6dda8e59bd4ae69ce6951a08487646f4e47b2e941e2"
+        }
+      ]
+    },
+    {
+      "script": "strong_cp_quantum_vacuum/audit_quantum_basin.py",
+      "exit_code": 0,
+      "elapsed_seconds": 5.637,
+      "script_sha256": "80bbab5d1bcf2beea576d98b1caeb7202eb3e0c0373bc507292d626e40012280",
+      "stdout_file": "verification/strong_cp_quantum_vacuum__audit_quantum_basin.py.stdout.txt",
+      "stdout_sha256": "fcaa02ad2005259486adcabd3c50786ef7fe5f06fd9be83c314247cb2d0f16b2",
+      "generated_results": [
+        {
+          "source": "strong_cp_quantum_vacuum/quantum_basin_audit_results.json",
+          "captured_file": "verification/strong_cp_quantum_vacuum__audit_quantum_basin.py__quantum_basin_audit_results.json",
+          "sha256": "fcaa02ad2005259486adcabd3c50786ef7fe5f06fd9be83c314247cb2d0f16b2"
+        }
+      ]
+    }
+  ]
+}

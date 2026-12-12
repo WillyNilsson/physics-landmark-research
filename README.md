@@ -14,7 +14,16 @@ distinct from external expert review.
 
 ## Read the work
 
-- [Round 007 report](round_007/REPORT.md): the current continuation, with an
+- [Round 008 report](round_008/REPORT.md): a rationally certified stable vacuum
+  for the complete renormalizable one-loop potential plus all classical
+  potential-quality operators in the stated box; an explicit finite gaugeless
+  two-loop scalar mass phase and an exact mixed-scalar nested cancellation;
+  a positive-resolvent interval certificate; and a
+  unitary volume-time model with an exact finite-threshold response and a
+  general state-tail-dependent heavy-mass decoupling theorem.
+- [Round 008 claim registry](round_008/claim_registry.json) and
+  [internal cross-review](round_008/REVIEW.md).
+- [Round 007 report](round_007/REPORT.md): the previous continuation, with an
   exact classical vacuum basin and an all-degree tree-quality bound over the
   shifted vacuum; a neutral-SM gauge modification, completed leading gauge-class
   zero and explicit one-loop kinetic mixing; a cross-checked two-loop phase
@@ -69,9 +78,9 @@ distinct from external expert review.
 
 | Landmark | Checked results | What remains unresolved |
 | --- | --- | --- |
-| Cosmological constant, PC-109 | Prior conditional results and explicit corrections; positive canonical mixtures with revised variance Hessian; interval-certified leading stable radius family; exact volume-response/reflection-positivity tradeoff and complete finite counterexample | Physical gravitational measure/algebra and boundary-state prescription; selected volume/prior data; complete off-shell gravity spectrum; observed-curvature mechanism and threshold control; ultraviolet completion |
+| Cosmological constant, PC-109 | Explicit self-adjoint volume-time minisuperspace; constant-shift identity and sharp curvature/volume-state inequality; finite Casimir-threshold response; general state-tail-dependent decoupling theorem; prior conditional results and corrections | Physical state and boundary selection; observed curvature; full time-dependent matter response and matter-geometry entanglement; inhomogeneous gravity and ultraviolet completion |
 | Quantum measurement, PC-308 | Prior finite apparatus results; established Bell law applied to arbitrary finite interacting Hamiltonians and a programmed X/Z apparatus; explicit noninvasive-feedback signalling counterexample | An original empirically discriminating or regulator-independent physical completion; the broad finite law is adopted prior art |
-| Strong CP, PC-2 | Anomaly-free neutral-SM gauge modification and all-degree operator transfer; completed scoped gauge/portal zeros; explicit one-loop kinetic mixing; exact classical vacuum basin and tree-quality bound over it; scoped two-loop phase force; exact weak-flavor reduction and rational heavy-mixing bounds; prior local one-loop curvature continuation | Complete physical-angle matching and actual weak/heavy kernels; regenerated higher-order gauge terms and direct topological matching; loop-corrected vacuum and radiative quality insertions; allowed renormalizable alignment-breaking boundaries; pole spectrum, running/refit, phenomenology and cosmology |
+| Strong CP, PC-2 | Rational finite-radius stable vacuum for the renormalizable one-loop plus classical-quality potential; explicit gaugeless four-Higgs two-loop mass phase and exact mixed-scalar nested zero; positive-integral radiative-potential certificate; prior gauge embedding, scoped zeros and kinetic mixing | Complete scalar/gauge and direct topological matching; quality insertions inside loops; higher-loop vacuum; allowed renormalized boundary conditions under running; pole spectrum, phenomenology and cosmology |
 
 The original positive vacuum-energy minimum is a result for an **assumed
 potential**. The motivating exactly projectable action does not have the
@@ -134,6 +143,17 @@ branch, positive scalar mixtures repair the fixed-background norm failure, but
 a new theorem and complete finite example expose the separate fixed-volume
 positivity problem under stated physical-observable hypotheses.
 
+Round 008 proves a uniform nearby local minimum for the declared renormalizable
+one-loop potential plus classical all-degree quality terms. The all-degree
+**tree-quality** bound over that vacuum remains below 1.125219e-11. The actual
+four-Higgs-component gaugeless two-loop **mass-phase** contribution is
+6.2165914358e-27. Neither is the total physical angle. A positive resolvent
+identity certifies a separate radiative potential coefficient without a
+light-mass cancellation problem. The vacuum-energy branch now states an
+explicit self-adjoint minisuperspace prescription and shows how a finite
+particle threshold survives constant-shift cancellation. Its mean heavy-mass
+suppression is controlled by the state's small-volume probability tail.
+
 ## Reproduce
 
     python -m pip install -r requirements.txt
@@ -144,12 +164,13 @@ positivity problem under stated physical-observable hypotheses.
     python round_005/run_all.py
     python round_006/run_all.py
     python round_007/run_all.py
+    python round_008/run_all.py
 
 The runner downloads nothing. The original published glass figure data are
 included with pinned provenance and individual hashes. Source papers are linked,
-not redistributed. The seven rounds contain ten, eight, six, five, five, ten and nine calculation
-scripts respectively, for fifty-three programs in total. The latest local results are in the
-[round-007 verification summary](round_007/verification_summary.json).
+not redistributed. The first seven rounds contain fifty-three calculation programs. Round 008 adds
+ten programs, for sixty-three in total. The latest local results are in the
+[round-008 verification summary](round_008/verification_summary.json).
 [GitHub Actions](https://github.com/WillyNilsson/physics-landmark-research/actions)
 records fresh combined runs and preserves their actual outputs. The
 [baseline CI record](round_002/BASELINE_CI.json) also contains the independently

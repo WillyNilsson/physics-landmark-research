@@ -1,0 +1,55 @@
+{
+  "access_date": "2026-12-12",
+  "sources": [
+    {
+      "id": "buchmuller_dragon_2022",
+      "authors": "Wilfried Buchmuller; Norbert Dragon",
+      "title": "The cosmological constant as a boundary term",
+      "url": "https://arxiv.org/abs/2203.15714",
+      "full_text_read_url": "https://arxiv.org/pdf/2203.15714",
+      "sections_read": "Sections 4 and 5, boundary-state and fixed-volume-form discussion",
+      "role": "Established distinction between Schr\u00f6dinger evolution with prescribed volume form and a covariant three-form boundary-state construction. Small curvature remains state data.",
+      "root_open_required_before_web_citation": true
+    },
+    {
+      "id": "daughton_louko_sorkin_1993",
+      "authors": "Alan Daughton; Jorma Louko; Rafael D. Sorkin",
+      "title": "Initial conditions and unitarity in unimodular quantum cosmology",
+      "url": "https://arxiv.org/abs/gr-qc/9305016",
+      "full_text_read_url": "https://arxiv.org/html/gr-qc/9305016v1",
+      "sections_read": "Action, Hamiltonian, scalar product, equations (3)-(7), self-adjoint extensions and Lorentzian-volume qualification",
+      "role": "Established unitary volume-time minisuperspace and self-adjoint extension family; different positive-spatial-curvature model. No novelty claimed for this framework.",
+      "root_open_required_before_web_citation": true
+    },
+    {
+      "id": "padilla_saltas_2014",
+      "authors": "Antonio Padilla; Ippocratis D. Saltas",
+      "title": "A note on classical and quantum unimodular gravity",
+      "url": "https://arxiv.org/abs/1409.3573",
+      "sections_read": "Abstract and scope; previous-round full discussion already recorded",
+      "role": "Boundary-prescription and quantum-equivalence caution. Not used to prove an equation here.",
+      "root_open_required_before_web_citation": true
+    },
+    {
+      "id": "yamashita_2026",
+      "authors": "Shinji Yamashita",
+      "title": "Unimodular quantum cosmology in the connection representation: A minimal model",
+      "url": "https://arxiv.org/abs/2602.19704",
+      "full_text_read_url": "https://arxiv.org/html/2602.19704v1",
+      "sections_read": "Introduction, action and classical reduction; representation and regularity qualifications",
+      "role": "Primary contemporary alternative quantization. Its spectrum/regularity claims are not transferred to our metric-volume quantization.",
+      "root_open_required_before_web_citation": true
+    },
+    {
+      "id": "fornal_wise_2011",
+      "authors": "Bartosz Fornal; Mark B. Wise",
+      "title": "Standard model with compactified spatial dimensions",
+      "url": "https://arxiv.org/abs/1106.0890",
+      "full_text_read_url": "https://arxiv.org/pdf/1106.0890",
+      "sections_read": "Equations (11)-(14), massive periodic three-torus determinant, appendix Schwinger/Bessel representation",
+      "role": "Established torus Casimir determinant and potential. Cubic Poisson expression and state-average bounds are derived explicitly in this branch.",
+      "root_open_required_before_web_citation": true
+    }
+  ],
+  "novelty": "No certified historical novelty. Primary-framework results credited; exact scoped project derivations separately identified."
+}

@@ -109,17 +109,14 @@ Take the round006 zero-Ymix boundary, with the neutral-SM charge modification an
 
 $$
 g_Y=.36,\qquad g_{A'}=g_T=.01,
-\qquad K_{A'T}=.01,\qquad\mu=M_F=100000\ {
-m GeV}.
+\qquad K_{A'T}=.01,\qquad\mu=M_F=100000\ {\rm GeV}.
 $$
 
 The fermion masses remain fixed under the interaction scaling:
 
 $$
-m_{D_i}=(3002.53040881,100498.756211,105232.668363)\ {
-m GeV},
-\qquad m_E=10000\ {
-m GeV}.
+m_{D_i}=(3002.53040881,100498.756211,105232.668363)\ {\rm GeV},
+\qquad m_E=10000\ {\rm GeV}.
 $$
 
 The actual one-loop local thresholds are
